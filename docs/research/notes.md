@@ -19,14 +19,14 @@ No firmware binaries are published here. The private dump's ISN is redacted.
 ## Method
 
 1. **Fingerprinting and diffs** of every dump: MD5, idents, UIF records, region-by-region diffs (see `data/dumps.json`).
-2. **Checksums**: the nfsx implementation was ported to `tools/ms43_checksum.py` and checked on every dump. A sixth checksum (word sum over `0x8000–0xBFF7` at `0xBFF8`) was found that nfsx doesn't check.
+2. **Checksums**: the nfsx implementation was ported to `tools/ms43_checksum.py` and checked on every dump. A sixth checksum (word sum over `0x8000–0xBFF7` at `0xBFF8`) was found here and has been added to nfsx (`d745a3b`).
 3. **Disassembly** with an independent C166 disassembler (to be published separately). It was validated on 68 known test vectors and decodes 97.9% of the program area with zero invalid opcodes. A recursive walk from the vectors and switch tables, plus heuristic entry points, gives 1,763 functions.
 4. **Addressing model**: DPP0 is fixed at the calibration page and DPP1 at the program constants. The interpolation library at `0x0D0002–0x0D10EB` takes far or near descriptors. From this, every lookup call site, axis and scalar read in the calibration area was extracted to `data/code_refs.json`.
 5. **Coverage**: code references were compared with the 430069 XDF item by item and byte by byte (`data/coverage.json`, see [XDF coverage](/research/coverage)).
 
 ## Open questions
 
-- **A 430066 XDF.** 430066 is the same program family (identical lookup library), but most maps and axes in `0x74000–0x7BFFF` sit a few bytes away from their 430069 addresses. The two calibrations are already aligned (`research/2026-11-29/layout/`), so a rebased XDF is the next step.
+- **430066 XDF: done (rebased).** See [430066 XDF](/tuning/xdf-430066): 3691/3703 items placed from code references, 12 430069-only items left out. Not yet checked on a car.
 - **45 code-read items missing from the XDF**, mostly scalars plus a few maps and curves. Their functions are guesses (see [coverage](/research/coverage)).
 - **The 16 unresolved lookup sites and the 33 tables of unknown size** are reached through records the analysis doesn't follow yet.
 - **The RAM copy of the calibration** at `0x50000`: it is copied at init but no reader was found.

@@ -12,8 +12,9 @@ own repo, **not yet published**: the owner will publish it separately).
 | Area | State |
 |---|---|
 | Memory map, idents, UIF/ISN areas | Done, verified on every dump |
-| Checksums | 6 checksums, `tools/ms43_checksum.py` verify/fix, all dumps pass. The 6th (`0xBFF8` word sum over `0x8000–0xBFF7`) is **missing in nfsx** |
-| Variants | 430066 = same family as 430069; cal maps shifted by a few bytes → **no XDF fits 430066 as is** |
+| Checksums | 6 checksums, `tools/ms43_checksum.py` verify/fix, all dumps pass. The 6th (`0xBFF8` word sum over `0x8000–0xBFF7`) was found here; added to nfsx in `d745a3b` |
+| Variants | 430066 = same family as 430069; cal maps shifted by a few bytes → no community XDF fits 430066 |
+| 430066 XDF | **Rebased** from 430069 (`tools/rebase_xdf.py`): 3691/3703 placed (3579 high, 112 medium), 12 left out (430069-only TIA/ES items), round trip 0 errors. **Not tested on a car** |
 | XDFs | 430069 512K/64K, 430064, Patchlist 2.9.2 vendored with MS4x credit (licence not stated) |
 | Map catalogue | 3703 items from the 430069 XDF, generated, with per-item code status |
 | Coverage (430069) | 45 code-read items not in the XDF (229 B), 6 XDF size/axis mismatches, 7 XDF items with no reference, 42 reached only via pointer tables |
@@ -37,8 +38,7 @@ redacted**. Never commit `*.bin` or the raw ISN area.
 
 ## Next steps
 
-1. **Rebased 430066 XDF** (owner's car). The alignment data is in `research/2026-11-29/layout/`.
+1. **Bench/car check of the 430066 XDF**, starting with the 112 medium items, and the extra 430066 map at `0x786FE`, which has no XDF item.
 2. Add the 45 uncovered items and the 6 fixes as an "addendum" XDF, or report them upstream to ms4x.net.
-3. Add the `0xBFF8` checksum to nfsx (`packages/flash-data/src/ms4x-checksum.ts`).
 4. Resolve the 16 unresolved lookups and the 33 tables of unknown size.
 5. Publish c166dis (owner) and then link it from `docs/research/coverage.md`.

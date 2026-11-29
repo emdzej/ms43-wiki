@@ -4,7 +4,7 @@
 512 KB files, four of them distinct, and one 64 KB calibration in three copies;
 see [results](#results)). Five were known (MS4x community documentation, ported
 from nfsx `ms4x-checksum.ts`). The sixth, a word sum over boot block 2, was
-found while building this wiki.
+found while building this wiki and is now also checked by nfsx.
 
 All values are **little-endian**. Region tables store **ECU bus addresses**
 as (lo u16, hi u16) pairs. Segments `0x09–0x0E` map to file `0x1–0x6`
@@ -45,7 +45,7 @@ Notes:
 - **Ordering:** the Calibration add-32 result (`0x72FFC`) sits inside the
   Calibration CRC range. Recompute the add-32 first. The Program add-32 result
   (`0x6FDAE`) is **outside** every Program CRC range, so there the order does not
-  matter. (nfsx's comment says otherwise.)
+  matter. (Older nfsx comments said otherwise; fixed in `d745a3b`.)
 - Not covered by any checksum: `0x308E–0x3FFF` (UIF, ISN, factory idents),
   `0x4000–0x7FFF`, `0xBFF8–0xFFFF`, the `FF` tails of each program block, `0x6F000–0x6FFFF`
   (checksum tables, HW numbers, program ident, trailer), `0x73000–0x73FFF`

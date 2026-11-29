@@ -39,6 +39,7 @@ export default defineConfig({
       { text: 'Tools & tuning', items: [
         { text: 'Reading / writing with nfsx', link: '/tools/nfsx' },
         { text: 'TunerPro XDF', link: '/tuning/xdf' },
+        { text: '430066 XDF (rebased)', link: '/tuning/xdf-430066' },
         { text: 'Community Patchlist', link: '/tuning/patchlist' },
       ] },
       { text: 'Research', items: [

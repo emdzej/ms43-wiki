@@ -21,7 +21,7 @@ which follows the MS4x community documentation):
   Program (add)  add-32  result u32 @ 0x6FDAE, init @ 0x6FDB2, 2 regions @ 0x6FDBE
   Calibration (add) add-32 result u32 @ 0x72FFC, init @ 0x6FDB8, 2 regions @ 0x6FDCE
   Boot block (add) add-32 result u32 @ 0x0BFF8, init 0, over 0x08000-0x0BFF7
-                   (not in nfsx; found by this wiki, matches every dump)
+                   (found by this wiki, matches every dump; in nfsx since d745a3b)
 
 CRC-16: reflected polynomial 0xA001 (CRC-16/ARC table), init = seed read
 from the image, no final XOR, stored little-endian. Chained over all
