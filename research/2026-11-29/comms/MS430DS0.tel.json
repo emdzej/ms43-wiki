@@ -1,0 +1,1759 @@
+{
+ "INFO": {
+  "sent": [],
+  "origins": []
+ },
+ "INITIALISIERUNG": {
+  "sent": [],
+  "origins": []
+ },
+ "STATUS_AN_LUFTTEMPERATUR_ADC": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 00"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_L_SONDE": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 01"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_LS_VKAT_SIGNAL_1": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 01"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_L_SONDE_2": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 02"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_LS_VKAT_SIGNAL_2": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 02"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_MOTORTEMPERATUR_ADC": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 03"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_ZSI": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 04"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_OEL_TEMPERATUR_ADC": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 05"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_LMM_SPANNUNG": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 06"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_UBATT_ADC": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 07"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_PWG_POTI_SPANNUNG": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 08",
+   "12 09 0B 02 0E 00 00 09"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_MDK_POTI_SPANNUNG": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 0A",
+   "12 09 0B 02 0E 00 00 0B"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_KUEHLW_AUSL_TEMPERATUR_ADC": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 10"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_KLOPF_ADC1": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 17"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_KLOPF_ADC2": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 18"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_L_SONDE_H": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 19"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_LS_NKAT_SIGNAL_1": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 19"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_L_SONDE_2_H": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 1A"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_LS_NKAT_SIGNAL_2": {
+  "sent": [
+   "12 09 0B 02 0E 00 00 1A"
+  ],
+  "origins": [
+   "12 09 0B 02 0E 00 00 00"
+  ]
+ },
+ "STATUS_MOTORDREHZAHL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_GESCHWINDIGKEIT": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_PWG_WINKEL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DKP_WINKEL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LMM_MASSE": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LMM": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LL_LUFTBEDARF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_AN_LUFTTEMPERATUR_MWB": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_AN_LUFTTEMPERATUR": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_MOTORTEMPERATUR_MWB": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_MOTORTEMPERATUR": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_OEL_TEMPERATUR_MWB": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_OEL_TEMPERATUR": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_KUEHLW_AUSL_TEMPERATUR_MWB": {
+  "sent": [
+   "12 04 00",
+   "12 09 06 00 04 03 F0 xx",
+   "?"
+  ],
+  "origins": [
+   "12 04 00",
+   "12 09 06 00 00 00 00 01"
+  ]
+ },
+ "STATUS_KUEHLW_AUSL_TEMPERATUR": {
+  "sent": [
+   "12 04 00",
+   "12 09 06 00 04 03 F0 xx",
+   "?"
+  ],
+  "origins": [
+   "12 04 00",
+   "12 09 06 00 00 00 00 01"
+  ]
+ },
+ "STATUS_ZUENDWINKEL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_EINSPRITZZEIT": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LL_INTEGRATOR": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LL_STELLER_TV": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_VANOS_NW_LAGE_EINLASS": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_VANOS_NW_LAGE_AUSLASS": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_KL15": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LAMBDA_INTEGRATOR_1": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_INT": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LAMBDA_INTEGRATOR_2": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_INT_2": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LS_VKAT_HEIZUNG_TV_1": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LS_VKAT_HEIZUNG_TV_2": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LS_NKAT_HEIZUNG_TV_1": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LS_NKAT_HEIZUNG_TV_2": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LAST": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_K_MW_2": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_K_MW_5": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DREHZAHL_E_LUEFTER_VON_AC": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LUFTDRUCK": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_UBATT": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_MESSWERTEBLOCK": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DIGITAL": {
+  "sent": [
+   "12 05 0B 04"
+  ],
+  "origins": [
+   "12 05 0B 04"
+  ]
+ },
+ "STATUS_FGR_ABSCHALTUNG": {
+  "sent": [
+   "12 05 0B 05"
+  ],
+  "origins": [
+   "12 05 0B 05"
+  ]
+ },
+ "STATUS_VANOS_NW_LAGE_IST_SOLL_REF_EINLASS": {
+  "sent": [
+   "?",
+   "?",
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_VANOS_NW_FLANKENADAPTION": {
+  "sent": [
+   "?",
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_VANOS_NW_ROHWERT": {
+  "sent": [
+   "?",
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_VANOS_NW_LAGE_IST_SOLL_REF_AUSLASS": {
+  "sent": [
+   "?",
+   "?",
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_ADD": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LAMBDA_ADD_1": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_MUL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LAMBDA_MUL_1": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_ADD_2": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LAMBDA_ADD_2": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_MUL_2": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LAMBDA_MUL_2": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_ADAP_AKTIV": {
+  "sent": [
+   "12 05 0B 91"
+  ],
+  "origins": [
+   "12 05 0B 91"
+  ]
+ },
+ "STATUS_LL_ADAPTION": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LL_FS_ADAPTION": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LL_KK_ADAPTION": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_PWG1_WINKEL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_PWG2_WINKEL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DK1_WINKEL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DK2_WINKEL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DK_ADAP_UMA_MECH": {
+  "sent": [
+   "?",
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DK_ADAP_UMA_EL": {
+  "sent": [
+   "?",
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DK_ADAP_LIH": {
+  "sent": [
+   "?",
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DK_ADAP_BEDARF": {
+  "sent": [
+   "12 05 0B 92"
+  ],
+  "origins": [
+   "12 05 0B 92"
+  ]
+ },
+ "STATUS_KR": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "ECU_CONFIG": {
+  "sent": [
+   "12 05 0B 94",
+   "12 04 00",
+   "12 09 06 00 07 09 47 xx"
+  ],
+  "origins": [
+   "12 05 0B 94",
+   "12 04 00",
+   "12 09 06 00 00 00 00 01"
+  ]
+ },
+ "ABGAS_VARIANTE_LESEN": {
+  "sent": [
+   "12 05 0B 94"
+  ],
+  "origins": [
+   "12 05 0B 94"
+  ]
+ },
+ "STATUS_PROG_STAT_EWS": {
+  "sent": [
+   "12 05 0B 95"
+  ],
+  "origins": [
+   "12 05 0B 95"
+  ]
+ },
+ "STATUS_FREIGABEZAEHLER_DMTL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_MESS_ABBRUCH_DMTL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_GROBLECKMESSUNG_DMTL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_FEINLECKMESSUNG_DMTL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DMTL_EOL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_FUSSHEBELFEHLBETAETIGUNG": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DIAGNOSEWERTE_KAT_LS_SEK": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DIGITAL_OBDII": {
+  "sent": [
+   "12 05 0B A3"
+  ],
+  "origins": [
+   "12 05 0B A3"
+  ]
+ },
+ "STATUS_KM_MIL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "PRUEFSTEMPEL_LESEN": {
+  "sent": [
+   "12 04 0E"
+  ],
+  "origins": [
+   "12 04 0E"
+  ]
+ },
+ "PRUEFSTEMPEL_SCHREIBEN": {
+  "sent": [
+   "12 07 0F xx xx xx"
+  ],
+  "origins": [
+   "12 07 0F 00 00 00"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_TEV": {
+  "sent": [
+   "12 05 2B 01"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_SEK_LUFT_SAF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_SYSTEMCHECK_SEK_LUFT": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "LESEN_SYSTEMCHECK_SEK_LUFT": {
+  "sent": [
+   "12 05 2B 02"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_DMTL": {
+  "sent": [
+   "12 04 00",
+   "?"
+  ],
+  "origins": [
+   "12 04 00"
+  ]
+ },
+ "LESEN_SYSTEMCHECK_TANK_LECK": {
+  "sent": [
+   "12 04 00",
+   "12 05 2B 03"
+  ],
+  "origins": [
+   "12 04 00",
+   "12 05 2B 03"
+  ]
+ },
+ "LESEN_SYSTEMCHECK_DMTL": {
+  "sent": [
+   "12 04 00",
+   "12 05 2B 03"
+  ],
+  "origins": [
+   "12 04 00",
+   "12 05 2B 03"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_SONDENHEIZUNG": {
+  "sent": [
+   "12 05 2B 04"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_LAUFUNRUHE": {
+  "sent": [
+   "12 05 2B 05"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "LESEN_SYSTEMCHECK_LAUFUNRUHE": {
+  "sent": [
+   "12 05 2B 05"
+  ],
+  "origins": [
+   "12 05 2B 05"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_VERTAUSCHT_LAMBDASONDEN": {
+  "sent": [
+   "12 05 2B 06"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_SEK_LUFT_PUMPE": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_SYSTEMCHECK_KENNFELDTHERMOSTAT": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_SYSTEMCHECK_DMTL_MOTOR": {
+  "sent": [
+   "12 05 2B 86"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_DK_WINKEL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_SYSTEMCHECK_LSH_VKAT_BANK1": {
+  "sent": [
+   "12 05 2B 9A"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_LSH_VKAT_BANK2": {
+  "sent": [
+   "12 05 2B 9B"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_LSH_NKAT_BANK1": {
+  "sent": [
+   "12 05 2B 9C"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_LSH_NKAT_BANK2": {
+  "sent": [
+   "12 05 2B 9D"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_VERSTELLZEIT_MESS_VANOS_E": {
+  "sent": [
+   "12 05 2B A0"
+  ],
+  "origins": [
+   "12 05 2B A0"
+  ]
+ },
+ "STATUS_VERSTELLZEIT_MESS_VANOS_A": {
+  "sent": [
+   "12 05 2B A1"
+  ],
+  "origins": [
+   "12 05 2B A1"
+  ]
+ },
+ "STATUS_DICHTHEIT_MESS_VANOS_E": {
+  "sent": [
+   "?",
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DICHTHEIT_MESS_VANOS_A": {
+  "sent": [
+   "?",
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_SYSTEMCHECK_NWG_IST_EINLASS": {
+  "sent": [
+   "12 05 2B A4"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_NWG_IST_AUSLASS": {
+  "sent": [
+   "12 05 2B A5"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "STATUS_SYSTEMCHECK_SEK_LUFT_VENTIL": {
+  "sent": [
+   "12 05 2B BA"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "START_SYSTEMCHECK_TEV_FUNC": {
+  "sent": [
+   "12 05 22 01"
+  ],
+  "origins": [
+   "12 05 22 01"
+  ]
+ },
+ "LESEN_SYSTEMCHECK_TEV_FUNC": {
+  "sent": [
+   "12 05 2B 01"
+  ],
+  "origins": [
+   "12 05 2B 01"
+  ]
+ },
+ "START_SYSTEMCHECK_SEK_LUFT": {
+  "sent": [
+   "12 05 22 02"
+  ],
+  "origins": [
+   "12 05 22 01"
+  ]
+ },
+ "STOP_SYSTEMCHECK_SEK_LUFT": {
+  "sent": [
+   "12 05 23 02"
+  ],
+  "origins": [
+   "12 05 23 01"
+  ]
+ },
+ "START_SYSTEMCHECK_TANK_LECK": {
+  "sent": [
+   "12 05 22 03"
+  ],
+  "origins": [
+   "12 05 22 01"
+  ]
+ },
+ "TEST_SYSTEMCHECK_DMTL": {
+  "sent": [
+   "12 05 22 03"
+  ],
+  "origins": [
+   "12 05 22 01"
+  ]
+ },
+ "START_SYSTEMCHECK_DMTL": {
+  "sent": [
+   "12 05 22 03"
+  ],
+  "origins": [
+   "12 05 22 01"
+  ]
+ },
+ "START_SYSTEMCHECK_DMTL_ECOS": {
+  "sent": [
+   "12 04 00",
+   "12 05 23 03",
+   "12 06 41 0A xx",
+   "12 04 9F",
+   "12 05 22 03",
+   "12 05 2B 03"
+  ],
+  "origins": [
+   "12 04 00",
+   "12 05 23 00",
+   "12 06 41 0A 00",
+   "12 04 9F",
+   "12 05 22 01",
+   "12 05 2B 03"
+  ]
+ },
+ "START_SYSTEMCHECK_SONDENHEIZUNG": {
+  "sent": [
+   "12 05 22 04"
+  ],
+  "origins": [
+   "12 05 22 01"
+  ]
+ },
+ "START_SYSTEMCHECK_LAUFUNRUHE": {
+  "sent": [
+   "12 05 22 05"
+  ],
+  "origins": [
+   "12 05 22 01"
+  ]
+ },
+ "START_SYSTEMCHECK_VERTAUSCHT_LAMBDASONDEN": {
+  "sent": [
+   "12 05 22 06"
+  ],
+  "origins": [
+   "12 05 22 01"
+  ]
+ },
+ "STEUERN_SEK_PUMPE": {
+  "sent": [
+   "12 06 22 81 xx"
+  ],
+  "origins": [
+   "12 06 22 81 00"
+  ]
+ },
+ "STEUERN_EV_SELEKTIV_AUSBLENDEN": {
+  "sent": [
+   "12 06 22 82 xx"
+  ],
+  "origins": [
+   "12 06 22 82 00"
+  ]
+ },
+ "STEUERN_EV_1_AUS": {
+  "sent": [
+   "12 06 22 82 01"
+  ],
+  "origins": [
+   "12 06 22 82 00"
+  ]
+ },
+ "STEUERN_EV_2_AUS": {
+  "sent": [
+   "12 06 22 82 02"
+  ],
+  "origins": [
+   "12 06 22 82 00"
+  ]
+ },
+ "STEUERN_EV_3_AUS": {
+  "sent": [
+   "12 06 22 82 04"
+  ],
+  "origins": [
+   "12 06 22 82 00"
+  ]
+ },
+ "STEUERN_EV_4_AUS": {
+  "sent": [
+   "12 06 22 82 08"
+  ],
+  "origins": [
+   "12 06 22 82 00"
+  ]
+ },
+ "STEUERN_EV_5_AUS": {
+  "sent": [
+   "12 06 22 82 10"
+  ],
+  "origins": [
+   "12 06 22 82 00"
+  ]
+ },
+ "STEUERN_EV_6_AUS": {
+  "sent": [
+   "12 06 22 82 20"
+  ],
+  "origins": [
+   "12 06 22 82 00"
+  ]
+ },
+ "STEUERN_KF_THERMOSTAT": {
+  "sent": [
+   "12 06 22 83 xx"
+  ],
+  "origins": [
+   "12 06 22 83 50"
+  ]
+ },
+ "STEUERN_EKP": {
+  "sent": [
+   "12 06 22 84 xx"
+  ],
+  "origins": [
+   "12 06 22 84 00"
+  ]
+ },
+ "STEUERN_DMTL_MOTOR": {
+  "sent": [
+   "12 06 22 86 xx"
+  ],
+  "origins": [
+   "12 06 22 86 00"
+  ]
+ },
+ "STEUERN_DMTL_VENTIL": {
+  "sent": [
+   "12 06 22 87 xx"
+  ],
+  "origins": [
+   "12 06 22 87 00"
+  ]
+ },
+ "STEUERN_DISA": {
+  "sent": [
+   "12 06 22 88 xx"
+  ],
+  "origins": [
+   "12 06 22 88 FF"
+  ]
+ },
+ "STEUERN_DMTL_HEIZUNG": {
+  "sent": [
+   "12 06 22 8B 00"
+  ],
+  "origins": [
+   "12 06 22 8B 00"
+  ]
+ },
+ "STEUERN_ABGASKLAPPE": {
+  "sent": [
+   "12 06 22 8A xx"
+  ],
+  "origins": [
+   "12 06 22 8A 00"
+  ]
+ },
+ "STEUERN_E_LUEFTER": {
+  "sent": [
+   "12 06 22 8E xx"
+  ],
+  "origins": [
+   "12 06 22 8E 00"
+  ]
+ },
+ "STEUERN_E_LUEFTER_ECOS": {
+  "sent": [
+   "12 04 00",
+   "12 06 22 8E xx"
+  ],
+  "origins": [
+   "12 04 00",
+   "12 06 22 8E 00"
+  ]
+ },
+ "STEUERN_LL_DREHZAHL_VERSTELLEN": {
+  "sent": [
+   "12 06 22 90 xx"
+  ],
+  "origins": [
+   "12 06 22 90 00"
+  ]
+ },
+ "STEUERN_MIL": {
+  "sent": [
+   "12 06 22 91 xx"
+  ],
+  "origins": [
+   "12 06 22 91 FF"
+  ]
+ },
+ "STEUERN_TEMP_ANZEIGE_KOMBI": {
+  "sent": [
+   "12 07 22 92 xx xx"
+  ],
+  "origins": [
+   "12 07 22 92 00 00"
+  ]
+ },
+ "STEUERN_KO": {
+  "sent": [
+   "12 06 22 94 xx"
+  ],
+  "origins": [
+   "12 06 22 94 00"
+  ]
+ },
+ "STEUERN_DK_WINKEL": {
+  "sent": [
+   "12 07 22 95 xx xx"
+  ],
+  "origins": [
+   "12 07 22 95 00 00"
+  ]
+ },
+ "STEUERN_LS_HEIZUNG_VKAT_BANK1": {
+  "sent": [
+   "12 06 22 9A xx"
+  ],
+  "origins": [
+   "12 06 22 9A 00"
+  ]
+ },
+ "STEUERN_LS_HEIZUNG_VKAT_BANK2": {
+  "sent": [
+   "12 06 22 9B xx"
+  ],
+  "origins": [
+   "12 06 22 9B 00"
+  ]
+ },
+ "STEUERN_LS_HEIZUNG_NKAT_BANK1": {
+  "sent": [
+   "12 06 22 9C xx"
+  ],
+  "origins": [
+   "12 06 22 9C 00"
+  ]
+ },
+ "STEUERN_LS_HEIZUNG_NKAT_BANK2": {
+  "sent": [
+   "12 06 22 9D xx"
+  ],
+  "origins": [
+   "12 06 22 9D 00"
+  ]
+ },
+ "STEUERN_VANOS_E_VERSTELLZEIT": {
+  "sent": [
+   "12 07 22 A0 xx xx"
+  ],
+  "origins": [
+   "12 07 22 A0 00 00"
+  ]
+ },
+ "STEUERN_VANOS_A_VERSTELLZEIT": {
+  "sent": [
+   "12 07 22 A1 xx xx"
+  ],
+  "origins": [
+   "12 07 22 A1 00 00"
+  ]
+ },
+ "STEUERN_VANOS_E_DICHTHEIT": {
+  "sent": [
+   "12 07 22 A2 xx xx"
+  ],
+  "origins": [
+   "12 07 22 A2 00"
+  ]
+ },
+ "STEUERN_VANOS_A_DICHTHEIT": {
+  "sent": [
+   "12 07 22 A3 xx xx"
+  ],
+  "origins": [
+   "12 07 22 A3 00"
+  ]
+ },
+ "STEUERN_VANOS_E_SOLLWERT": {
+  "sent": [
+   "12 06 22 A4 xx"
+  ],
+  "origins": [
+   "12 06 22 A4 00"
+  ]
+ },
+ "STEUERN_VANOS_A_SOLLWERT": {
+  "sent": [
+   "12 06 22 A5 xx"
+  ],
+  "origins": [
+   "12 06 22 A5 00"
+  ]
+ },
+ "STEUERN_VANOS_E_VENTIL": {
+  "sent": [
+   "12 06 22 A6 xx"
+  ],
+  "origins": [
+   "12 06 22 A6 00"
+  ]
+ },
+ "STEUERN_VANOS_A_VENTIL": {
+  "sent": [
+   "12 06 22 A7 xx"
+  ],
+  "origins": [
+   "12 06 22 A7 00"
+  ]
+ },
+ "STEUERN_EV_1_ARG": {
+  "sent": [
+   "12 07 22 B1 xx xx"
+  ],
+  "origins": [
+   "12 07 22 B1 5D 0A"
+  ]
+ },
+ "STEUERN_EV_2_ARG": {
+  "sent": [
+   "12 07 22 B2 xx xx"
+  ],
+  "origins": [
+   "12 07 22 B2 5D 0A"
+  ]
+ },
+ "STEUERN_EV_3_ARG": {
+  "sent": [
+   "12 07 22 B3 xx xx"
+  ],
+  "origins": [
+   "12 07 22 B3 5D 0A"
+  ]
+ },
+ "STEUERN_EV_4_ARG": {
+  "sent": [
+   "12 07 22 B4 xx xx"
+  ],
+  "origins": [
+   "12 07 22 B4 5D 0A"
+  ]
+ },
+ "STEUERN_EV_5_ARG": {
+  "sent": [
+   "12 07 22 B5 xx xx"
+  ],
+  "origins": [
+   "12 07 22 B5 5D 0A"
+  ]
+ },
+ "STEUERN_EV_6_ARG": {
+  "sent": [
+   "12 07 22 B6 xx xx"
+  ],
+  "origins": [
+   "12 07 22 B6 5D 0A"
+  ]
+ },
+ "STEUERN_EV_1": {
+  "sent": [
+   "12 07 22 B1 5D 0A"
+  ],
+  "origins": [
+   "12 07 22 B1 5D 0A"
+  ]
+ },
+ "STEUERN_EV_2": {
+  "sent": [
+   "12 07 22 B2 5D 0A"
+  ],
+  "origins": [
+   "12 07 22 B2 5D 0A"
+  ]
+ },
+ "STEUERN_EV_3": {
+  "sent": [
+   "12 07 22 B3 5D 0A"
+  ],
+  "origins": [
+   "12 07 22 B3 5D 0A"
+  ]
+ },
+ "STEUERN_EV_4": {
+  "sent": [
+   "12 07 22 B4 5D 0A"
+  ],
+  "origins": [
+   "12 07 22 B4 5D 0A"
+  ]
+ },
+ "STEUERN_EV_5": {
+  "sent": [
+   "12 07 22 B5 5D 0A"
+  ],
+  "origins": [
+   "12 07 22 B5 5D 0A"
+  ]
+ },
+ "STEUERN_EV_6": {
+  "sent": [
+   "12 07 22 B6 5D 0A"
+  ],
+  "origins": [
+   "12 07 22 B6 5D 0A"
+  ]
+ },
+ "STEUERN_LL_STELLER": {
+  "sent": [
+   "12 06 22 B7 xx"
+  ],
+  "origins": [
+   "12 06 22 B7 80"
+  ]
+ },
+ "STEUERN_SEK_VENTIL": {
+  "sent": [
+   "12 06 22 BA xx"
+  ],
+  "origins": [
+   "12 06 22 BA FF"
+  ]
+ },
+ "STEUERN_TEV": {
+  "sent": [
+   "12 06 22 BB xx"
+  ],
+  "origins": [
+   "12 06 22 BB 80"
+  ]
+ },
+ "STEUERN_DMTL_TEV": {
+  "sent": [
+   "12 06 22 BB xx",
+   "12 06 22 87 xx",
+   "12 06 22 86 xx"
+  ],
+  "origins": [
+   "12 06 22 BB 80",
+   "12 06 22 87 00",
+   "12 06 22 86 00"
+  ]
+ },
+ "CO_ABGLEICH_LESEN": {
+  "sent": [
+   "12 05 40 01"
+  ],
+  "origins": [
+   "12 05 40 01"
+  ]
+ },
+ "LL_ABGLEICH_LESEN": {
+  "sent": [
+   "12 05 40 02"
+  ],
+  "origins": [
+   "12 05 40 02"
+  ]
+ },
+ "VERBRAUCH_ABGLEICH_LESEN": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "CO_ABGLEICH_VERSTELLEN": {
+  "sent": [
+   "12 06 41 01 xx"
+  ],
+  "origins": [
+   "12 06 41 01 00"
+  ]
+ },
+ "LL_ABGLEICH_VERSTELLEN": {
+  "sent": [
+   "xx 06 41 02 00"
+  ],
+  "origins": [
+   "12 06 41 02 00"
+  ]
+ },
+ "VERBRAUCH_ABGLEICH_VERSTELLEN": {
+  "sent": [
+   "12 06 41 0A xx"
+  ],
+  "origins": [
+   "12 06 41 0A 00"
+  ]
+ },
+ "VERBRAUCH_ABGLEICH_VERWERFEN": {
+  "sent": [
+   "12 06 41 0A xx"
+  ],
+  "origins": [
+   "12 06 41 0A 00"
+  ]
+ },
+ "CO_ABGLEICH_PROGRAMMIEREN": {
+  "sent": [
+   "12 05 42 01"
+  ],
+  "origins": [
+   "12 05 42 01"
+  ]
+ },
+ "LL_ABGLEICH_PROGRAMMIEREN": {
+  "sent": [
+   "12 05 42 02"
+  ],
+  "origins": [
+   "12 05 42 02"
+  ]
+ },
+ "VERBRAUCH_ABGLEICH_PROGRAMMIEREN": {
+  "sent": [],
+  "origins": []
+ },
+ "ADAPT_LOESCHEN": {
+  "sent": [
+   "12 06 43 FF FF"
+  ],
+  "origins": [
+   "12 06 43 FF FF"
+  ]
+ },
+ "ADAPT_LAUFUNRUHE_LOESCHEN": {
+  "sent": [
+   "12 06 43 80 00"
+  ],
+  "origins": [
+   "12 06 43 00 00"
+  ]
+ },
+ "ADAPT_SCHLIESSZEIT_LOESCHEN": {
+  "sent": [
+   "12 06 43 40 00"
+  ],
+  "origins": [
+   "12 06 43 00 00"
+  ]
+ },
+ "ADAPT_LM_SENSOR_LOESCHEN": {
+  "sent": [
+   "12 06 43 10 00"
+  ],
+  "origins": [
+   "12 06 43 00 00"
+  ]
+ },
+ "ADAPT_DROSSELKLAPPE_LOESCHEN": {
+  "sent": [
+   "12 06 43 08 00"
+  ],
+  "origins": [
+   "12 06 43 00 00"
+  ]
+ },
+ "ADAPT_LAMBDA_LOESCHEN": {
+  "sent": [
+   "12 06 43 04 00"
+  ],
+  "origins": [
+   "12 06 43 00 00"
+  ]
+ },
+ "ADAPT_LEERLAUF_LOESCHEN": {
+  "sent": [
+   "12 06 43 02 00"
+  ],
+  "origins": [
+   "12 06 43 00 00"
+  ]
+ },
+ "ADAPT_KLOPFREGELUNG_LOESCHEN": {
+  "sent": [
+   "12 06 43 01 00"
+  ],
+  "origins": [
+   "12 06 43 00 00"
+  ]
+ },
+ "ADAPT_VARIANTEN_LOESCHEN": {
+  "sent": [
+   "12 06 43 00 01"
+  ],
+  "origins": [
+   "12 06 43 00 00"
+  ]
+ },
+ "SPEICHER_LIN_LESEN": {
+  "sent": [
+   "12 09 06 00 xx xx xx xx"
+  ],
+  "origins": [
+   "12 09 06 00 00 00 00 01"
+  ]
+ },
+ "KW_GEBER_FEHLER_RUECKSETZEN": {
+  "sent": [
+   "12 08 90 42 4D 57 xx",
+   "12 09 07 12 00 00 00 00",
+   "12 08 90 xx xx xx xx",
+   "12 09 07 12 00 00 00 00"
+  ],
+  "origins": [
+   "12 08 90 42 4D 57 05",
+   "12 09 07 12 00 00 00 00"
+  ]
+ },
+ "MEHRFACHSTARTWERTABGLEICH": {
+  "sent": [
+   "12 09 07 27 00 00 00 00"
+  ],
+  "origins": [
+   "12 09 07 27 00 00 00 00"
+  ]
+ },
+ "AIF_LESEN": {
+  "sent": [
+   "12 04 0D",
+   "12 09 06 00 xx xx xx 2E",
+   "12 09 06 00 xx xx xx 2E"
+  ],
+  "origins": [
+   "12 04 0D",
+   "12 09 06 00 00 00 00 01"
+  ]
+ },
+ "IDENT": {
+  "sent": [
+   "12 04 00"
+  ],
+  "origins": [
+   "12 04 00"
+  ]
+ },
+ "IDENT_AIF": {
+  "sent": [
+   "12 04 00",
+   "12 04 0D",
+   "12 09 06 00 xx xx xx 2E",
+   "12 09 06 00 xx xx xx 2E"
+  ],
+  "origins": [
+   "12 04 00",
+   "12 04 0D",
+   "12 09 06 00 00 00 00 01"
+  ]
+ },
+ "PRUEFCODE_LESEN": {
+  "sent": [
+   "12 04 00",
+   "12 04 0D",
+   "12 09 06 00 xx xx xx 2E",
+   "12 09 06 00 xx xx xx 2E",
+   "12 05 04 00",
+   "12 05 04 01"
+  ],
+  "origins": [
+   "12 04 00",
+   "12 04 0D",
+   "12 09 06 00 00 00 00 01",
+   "12 05 04 00",
+   "12 05 04 01"
+  ]
+ },
+ "FS_LESEN": {
+  "sent": [
+   "12 04 00",
+   "12 05 04 00",
+   "12 05 04 01"
+  ],
+  "origins": [
+   "12 04 00",
+   "12 05 04 00",
+   "12 05 04 01"
+  ]
+ },
+ "FS_SELEKTIV_LOESCHEN": {
+  "sent": [
+   "12 05 04 00",
+   "12 05 04 01",
+   "12 04 05"
+  ],
+  "origins": [
+   "12 05 04 00",
+   "12 05 04 01",
+   "12 04 05"
+  ]
+ },
+ "FS_QUICK_LESEN": {
+  "sent": [
+   "12 05 04 00"
+  ],
+  "origins": [
+   "12 05 04 00"
+  ]
+ },
+ "FS_SHADOW_LESEN": {
+  "sent": [
+   "12 05 14 01"
+  ],
+  "origins": [
+   "12 05 14 01"
+  ]
+ },
+ "FS_LOESCHEN": {
+  "sent": [
+   "12 04 05"
+  ],
+  "origins": [
+   "12 04 05"
+  ]
+ },
+ "DIAGNOSE_STOP": {
+  "sent": [
+   "12 05 23 xx"
+  ],
+  "origins": [
+   "12 05 23 00"
+  ]
+ },
+ "FUSSHEBELFEHLBEDIENUNG_LOESCHEN": {
+  "sent": [
+   "12 05 44 02"
+  ],
+  "origins": [
+   "12 05 44 02"
+  ]
+ },
+ "ABSCHALTBEDINGUNG_FGR_LOESCHEN": {
+  "sent": [
+   "12 05 44 03"
+  ],
+  "origins": [
+   "12 05 44 03"
+  ]
+ },
+ "STEUERN_SYNC_MODE": {
+  "sent": [
+   "12 05 6C 01"
+  ],
+  "origins": [
+   "12 05 6C 00"
+  ]
+ },
+ "STATUS_SYNC_MODE": {
+  "sent": [
+   "12 04 6D"
+  ],
+  "origins": [
+   "12 04 6D"
+  ]
+ },
+ "SEED_KEY": {
+  "sent": [
+   "12 08 90 42 4D 57 xx",
+   "12 08 90 xx xx xx xx"
+  ],
+  "origins": [
+   "12 08 90 42 4D 57 05"
+  ]
+ },
+ "DIAGNOSE_AUFRECHT": {
+  "sent": [
+   "12 04 9E"
+  ],
+  "origins": [
+   "12 04 9E"
+  ]
+ },
+ "DIAGNOSE_ENDE": {
+  "sent": [
+   "12 06 41 0A xx",
+   "12 04 9F"
+  ],
+  "origins": [
+   "12 06 41 0A 00",
+   "12 04 9F"
+  ]
+ },
+ "STATUS_CODIER_CHECKSUMME": {
+  "sent": [
+   "12 04 0A"
+  ],
+  "origins": [
+   "12 04 0A"
+  ]
+ },
+ "STATUS_GEBERRAD_ADAPTION": {
+  "sent": [
+   "12 05 0B 04"
+  ],
+  "origins": [
+   "12 05 0B 04"
+  ]
+ },
+ "KW_GEBER_FEHLER_LESEN": {
+  "sent": [
+   "12 09 06 00 xx xx xx xx"
+  ],
+  "origins": [
+   "12 09 06 00 00 00 00 01"
+  ]
+ },
+ "STATUS_DATENSATZ": {
+  "sent": [
+   "12 09 06 00 07 00 00 08"
+  ],
+  "origins": [
+   "12 09 06 00 07 00 00 08"
+  ]
+ },
+ "STEUERN_LL_MANIPULATION": {
+  "sent": [
+   "12 06 22 90 xx",
+   "?"
+  ],
+  "origins": [
+   "12 06 22 90 00"
+  ]
+ }
+}

@@ -1,0 +1,5706 @@
+{
+ "counts": {
+  "xdf_items": 3703,
+  "xdf_items_in_cal": 3703,
+  "code_refs_in_cal": 4295,
+  "code_refs_strong": 3704,
+  "uncovered": 45,
+  "uncovered_by_kind": {
+   "pointer-arg": 5,
+   "scalar": 21,
+   "dtc-code": 4,
+   "indexed": 4,
+   "axis": 6,
+   "curve": 3,
+   "map": 2
+  },
+  "uncovered_bytes": 229,
+  "partially_covered": 2,
+  "mismatches": 6,
+  "xdf_unreferenced": 7,
+  "xdf_weak_only": 42
+ },
+ "byte_coverage": {
+  "cal_area": "0x70000-0x7FFFF",
+  "total": 65536,
+  "non_ff": 49241,
+  "xdf": {
+   "bytes": 45242,
+   "non_ff": 44285
+  },
+  "code": {
+   "bytes": 40540,
+   "non_ff": 39561
+  },
+  "xdf_and_code": {
+   "bytes": 39514,
+   "non_ff": 38599
+  },
+  "xdf_only": {
+   "bytes": 5728,
+   "non_ff": 5686
+  },
+  "code_only": {
+   "bytes": 1026,
+   "non_ff": 962
+  },
+  "neither": {
+   "bytes": 19268,
+   "non_ff": 3994
+  },
+  "neither_but_weak_pointer": {
+   "bytes": 21,
+   "non_ff": 19
+  }
+ },
+ "uncovered": [
+  {
+   "file": "0x7BB8E",
+   "kind": "map",
+   "size": 48,
+   "elem": 2,
+   "nx": 6,
+   "ny": 4,
+   "code": [
+    "0x0B7D22",
+    "0x0B7D4E"
+   ],
+   "functions": [
+    "0x0B7B40"
+   ],
+   "routines": [
+    "0D049A"
+   ],
+   "neighbours": [
+    "ip_pvs_tqi__n__tqi",
+    "ip_saf_cor_vb__vb"
+   ],
+   "same_function_uses": [
+    "c_lshpwm_min_diag",
+    "c_maf_kgh_max_lsh_diag",
+    "c_nr_r_fac_max",
+    "c_obd_vb_min",
+    "c_r_fac_max",
+    "c_r_ls_min_diag",
+    "c_sum_r_ls_mes_diag",
+    "c_temp_cur_on_down_ls_max"
+   ]
+  },
+  {
+   "file": "0x7BBBE",
+   "kind": "map",
+   "size": 48,
+   "elem": 2,
+   "nx": 6,
+   "ny": 4,
+   "code": [
+    "0x0B7CF6",
+    "0x0B7F3A"
+   ],
+   "functions": [
+    "0x0B7B40"
+   ],
+   "routines": [
+    "0D049A"
+   ],
+   "neighbours": [
+    "ip_pvs_tqi__n__tqi",
+    "ip_saf_cor_vb__vb"
+   ],
+   "same_function_uses": [
+    "c_lshpwm_min_diag",
+    "c_maf_kgh_max_lsh_diag",
+    "c_nr_r_fac_max",
+    "c_obd_vb_min",
+    "c_r_fac_max",
+    "c_r_ls_min_diag",
+    "c_sum_r_ls_mes_diag",
+    "c_temp_cur_on_down_ls_max"
+   ]
+  },
+  {
+   "file": "0x7EB74",
+   "kind": "curve",
+   "size": 16,
+   "elem": 2,
+   "nx": 8,
+   "ny": 1,
+   "code": [
+    "0x0BDDFA"
+   ],
+   "functions": [
+    "0x0BDD88"
+   ],
+   "routines": [
+    "0D022A"
+   ],
+   "neighbours": [
+    "ip_vol_im_neg_is__n__maf_mes",
+    "id_map_grd_iga_tra__n"
+   ],
+   "same_function_uses": [
+    "c_dly_er_rr",
+    "c_vs_fac",
+    "c_vs_max_rr",
+    "c_vs_min_rr",
+    "c_wheel_grd_crlc_rr",
+    "ldp_vs__wheel_grd_thd_rr"
+   ]
+  },
+  {
+   "file": "0x754F6",
+   "kind": "axis",
+   "size": 14,
+   "elem": 2,
+   "n": 6,
+   "code": [
+    "0x0B7D22",
+    "0x0B7D4E"
+   ],
+   "functions": [
+    "0x0B7B40"
+   ],
+   "routines": [
+    "0D049A"
+   ],
+   "neighbours": [
+    "ldpm_tqi_1",
+    "ldp_t_es__rest"
+   ],
+   "same_function_uses": [
+    "c_lshpwm_min_diag",
+    "c_maf_kgh_max_lsh_diag",
+    "c_nr_r_fac_max",
+    "c_obd_vb_min",
+    "c_r_fac_max",
+    "c_r_ls_min_diag",
+    "c_sum_r_ls_mes_diag",
+    "c_temp_cur_on_down_ls_max"
+   ]
+  },
+  {
+   "file": "0x7550E",
+   "kind": "axis",
+   "size": 14,
+   "elem": 2,
+   "n": 6,
+   "code": [
+    "0x0B7CF6",
+    "0x0B7F3A"
+   ],
+   "functions": [
+    "0x0B7B40"
+   ],
+   "routines": [
+    "0D049A"
+   ],
+   "neighbours": [
+    "ldpm_tqi_1",
+    "ldp_t_es__rest"
+   ],
+   "same_function_uses": [
+    "c_lshpwm_min_diag",
+    "c_maf_kgh_max_lsh_diag",
+    "c_nr_r_fac_max",
+    "c_obd_vb_min",
+    "c_r_fac_max",
+    "c_r_ls_min_diag",
+    "c_sum_r_ls_mes_diag",
+    "c_temp_cur_on_down_ls_max"
+   ]
+  },
+  {
+   "file": "0x75504",
+   "kind": "axis",
+   "size": 10,
+   "elem": 2,
+   "n": 4,
+   "code": [
+    "0x0B7D22",
+    "0x0B7D4E"
+   ],
+   "functions": [
+    "0x0B7B40"
+   ],
+   "routines": [
+    "0D049A"
+   ],
+   "neighbours": [
+    "ldpm_tqi_1",
+    "ldp_t_es__rest"
+   ],
+   "same_function_uses": [
+    "c_lshpwm_min_diag",
+    "c_maf_kgh_max_lsh_diag",
+    "c_nr_r_fac_max",
+    "c_obd_vb_min",
+    "c_r_fac_max",
+    "c_r_ls_min_diag",
+    "c_sum_r_ls_mes_diag",
+    "c_temp_cur_on_down_ls_max"
+   ]
+  },
+  {
+   "file": "0x7551C",
+   "kind": "axis",
+   "size": 10,
+   "elem": 2,
+   "n": 4,
+   "code": [
+    "0x0B7CF6",
+    "0x0B7F3A"
+   ],
+   "functions": [
+    "0x0B7B40"
+   ],
+   "routines": [
+    "0D049A"
+   ],
+   "neighbours": [
+    "ldpm_tqi_1",
+    "ldp_t_es__rest"
+   ],
+   "same_function_uses": [
+    "c_lshpwm_min_diag",
+    "c_maf_kgh_max_lsh_diag",
+    "c_nr_r_fac_max",
+    "c_obd_vb_min",
+    "c_r_fac_max",
+    "c_r_ls_min_diag",
+    "c_sum_r_ls_mes_diag",
+    "c_temp_cur_on_down_ls_max"
+   ]
+  },
+  {
+   "file": "0x74833",
+   "kind": "axis",
+   "size": 7,
+   "elem": 1,
+   "n": 6,
+   "code": [
+    "0x0C2C82"
+   ],
+   "functions": [
+    "0x0C2B2C"
+   ],
+   "routines": [
+    "0D0060"
+   ],
+   "neighbours": [
+    "ldpm_n_32_1",
+    "ldp_ecfpwm_ecf__temp_ecf_up_1"
+   ],
+   "same_function_uses": [
+    "c_abc_inc_ect_mec",
+    "c_abc_inc_tco",
+    "c_abc_max_ect_mec",
+    "c_abc_max_tco",
+    "c_n_min_ect_plaus_diag",
+    "c_t_es_tco_plaus_max",
+    "c_t_puc_tco_ex_plaus_diag",
+    "c_t_tco_sub_is_1"
+   ]
+  },
+  {
+   "file": "0x749D1",
+   "kind": "axis",
+   "size": 6,
+   "elem": 1,
+   "n": 5,
+   "code": [
+    "0x0BCDE6"
+   ],
+   "functions": [
+    "0x0BCC5C"
+   ],
+   "routines": [
+    "0D05B2"
+   ],
+   "neighbours": [
+    "ldpm_n_32_47",
+    "ldp_fac_pvs_mdres_pl__toil_pl_mr"
+   ],
+   "same_function_uses": [
+    "c_pvs_mres_pl_dec",
+    "c_pvs_mres_pl_inc",
+    "c_tco_pl_mres_on",
+    "c_tco_st_pl_mres_on",
+    "c_thr_is",
+    "c_thr_is_hys",
+    "c_vs_pl_mres",
+    "ip_amp_fac_mres__n__fac_pvs_mdres_pl"
+   ]
+  },
+  {
+   "file": "0x78481",
+   "kind": "curve",
+   "size": 6,
+   "elem": 1,
+   "nx": 6,
+   "ny": 1,
+   "code": [
+    "0x0C2CA0"
+   ],
+   "functions": [
+    "0x0C2B2C"
+   ],
+   "routines": [
+    "0D0262"
+   ],
+   "neighbours": [
+    "ip_tco_raw__v_tco",
+    "ip_tco_sub_inc__maf_kgh"
+   ],
+   "same_function_uses": [
+    "c_abc_inc_ect_mec",
+    "c_abc_inc_tco",
+    "c_abc_max_ect_mec",
+    "c_abc_max_tco",
+    "c_n_min_ect_plaus_diag",
+    "c_t_es_tco_plaus_max",
+    "c_t_puc_tco_ex_plaus_diag",
+    "c_t_tco_sub_is_1"
+   ]
+  },
+  {
+   "file": "0x78487",
+   "kind": "curve",
+   "size": 6,
+   "elem": 1,
+   "nx": 6,
+   "ny": 1,
+   "code": [
+    "0x0C2C8E"
+   ],
+   "functions": [
+    "0x0C2B2C"
+   ],
+   "routines": [
+    "0D0262"
+   ],
+   "neighbours": [
+    "ip_tco_raw__v_tco",
+    "ip_tco_sub_inc__maf_kgh"
+   ],
+   "same_function_uses": [
+    "c_abc_inc_ect_mec",
+    "c_abc_inc_tco",
+    "c_abc_max_ect_mec",
+    "c_abc_max_tco",
+    "c_n_min_ect_plaus_diag",
+    "c_t_es_tco_plaus_max",
+    "c_t_puc_tco_ex_plaus_diag",
+    "c_t_tco_sub_is_1"
+   ]
+  },
+  {
+   "file": "0x704CE",
+   "kind": "dtc-code",
+   "size": 2,
+   "code": [
+    "0x0EDE0E"
+   ],
+   "neighbours": [
+    "c_dtc_tam_can_3",
+    "c_dtc_tco_0"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x704D0",
+   "kind": "dtc-code",
+   "size": 2,
+   "code": [
+    "0x0EDE10"
+   ],
+   "neighbours": [
+    "c_dtc_tam_can_3",
+    "c_dtc_tco_0"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x704D2",
+   "kind": "dtc-code",
+   "size": 2,
+   "code": [
+    "0x0EDE12"
+   ],
+   "neighbours": [
+    "c_dtc_tam_can_3",
+    "c_dtc_tco_0"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x704D4",
+   "kind": "dtc-code",
+   "size": 2,
+   "code": [
+    "0x0EDE14"
+   ],
+   "neighbours": [
+    "c_dtc_tam_can_3",
+    "c_dtc_tco_0"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x70A32",
+   "kind": "scalar",
+   "size": 2,
+   "code": [
+    "0x092734",
+    "0x0997EA"
+   ],
+   "functions": [
+    "0x09229A",
+    "0x09965C"
+   ],
+   "neighbours": [
+    "c_wheel_grd_crlc_rr",
+    "schw_auss_b1"
+   ],
+   "same_function_uses": [
+    "c_mtcpwm_add_fil",
+    "c_mtcpwm_close",
+    "c_mtcpwm_close_max",
+    "c_mtcpwm_hys",
+    "c_mtcpwm_i_add",
+    "c_mtcpwm_i_ini",
+    "c_mtcpwm_i_max_neg",
+    "c_mtcpwm_i_max_pos"
+   ]
+  },
+  {
+   "file": "0x73FE4",
+   "kind": "scalar",
+   "size": 2,
+   "code": [
+    "0x0E3540",
+    "0x0E355C"
+   ],
+   "functions": [
+    "0x0E3354"
+   ],
+   "neighbours": [
+    "cal_cks",
+    "ldpm_tst_rec_idx_mon2"
+   ],
+   "same_function_uses": [
+    "cal_cks"
+   ]
+  },
+  {
+   "file": "0x73FE6",
+   "kind": "scalar",
+   "size": 2,
+   "code": [
+    "0x0E3544",
+    "0x0E3560"
+   ],
+   "functions": [
+    "0x0E3354"
+   ],
+   "neighbours": [
+    "cal_cks",
+    "ldpm_tst_rec_idx_mon2"
+   ],
+   "same_function_uses": [
+    "cal_cks"
+   ]
+  },
+  {
+   "file": "0x73FFE",
+   "kind": "scalar",
+   "size": 2,
+   "code": [
+    "0x0E3552"
+   ],
+   "functions": [
+    "0x0E3354"
+   ],
+   "neighbours": [
+    "cal_cks",
+    "ldpm_tst_rec_idx_mon2"
+   ],
+   "same_function_uses": [
+    "cal_cks"
+   ]
+  },
+  {
+   "file": "0x7F000",
+   "kind": "scalar",
+   "size": 2,
+   "code": [
+    "0x0E3064",
+    "0x0E3086"
+   ],
+   "functions": [
+    "0x0E3050"
+   ],
+   "neighbours": [
+    "ip_maf_max_isa_mon"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x7F002",
+   "kind": "scalar",
+   "size": 2,
+   "code": [
+    "0x0E30A4"
+   ],
+   "functions": [
+    "0x0E3050"
+   ],
+   "neighbours": [
+    "ip_maf_max_isa_mon"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x70002",
+   "kind": "pointer-arg",
+   "code": [
+    "0x09A8E6",
+    "0x09A932",
+    "0x09A96E",
+    "0x09A9B8",
+    "0x09AA04",
+    "0x09AA40"
+   ],
+   "functions": [
+    "0x09A8BA",
+    "0x09B3FC",
+    "0x0A2842",
+    "0x0AC08E"
+   ],
+   "routines": [
+    "0AB27C",
+    "0AB666"
+   ],
+   "neighbours": [
+    "-----Softwareversion-----"
+   ],
+   "same_function_uses": [
+    "c_abc_inc_cps",
+    "c_abc_inc_dmtl",
+    "c_abc_inc_ecf",
+    "c_abc_inc_ect",
+    "c_abc_inc_ef",
+    "c_abc_inc_igcfb",
+    "c_abc_inc_isa_1",
+    "c_abc_inc_isa_2"
+   ]
+  },
+  {
+   "file": "0x70003",
+   "kind": "pointer-arg",
+   "code": [
+    "0x095296",
+    "0x09533A",
+    "0x0B49A6",
+    "0x0B4B86",
+    "0x0BA4F6",
+    "0x0BA600"
+   ],
+   "functions": [
+    "0x09525A",
+    "0x0952E4",
+    "0x0B496E",
+    "0x0B4AE8"
+   ],
+   "routines": [
+    "0C9CF8"
+   ],
+   "neighbours": [
+    "-----Softwareversion-----"
+   ],
+   "same_function_uses": [
+    "c_cam_ini_ex",
+    "c_cam_ini_in",
+    "c_cor_cam_in_ref",
+    "ip_t_dly_add_ivvt_rtd_ex__toil"
+   ]
+  },
+  {
+   "file": "0x70008",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x09DACE"
+   ],
+   "functions": [
+    "0x09DACE"
+   ],
+   "neighbours": [
+    "-----Softwareversion-----"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x70009",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x09DAD8"
+   ],
+   "functions": [
+    "0x09DACE"
+   ],
+   "neighbours": [
+    "-----Softwareversion-----"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x7000A",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x09DAE2"
+   ],
+   "functions": [
+    "0x09DACE"
+   ],
+   "neighbours": [
+    "-----Softwareversion-----"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x7000B",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x09DAEC"
+   ],
+   "functions": [
+    "0x09DACE"
+   ],
+   "neighbours": [
+    "-----Softwareversion-----"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x7000C",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x09DAF6",
+    "0x0E3576"
+   ],
+   "functions": [
+    "0x09DACE",
+    "0x0E3354"
+   ],
+   "neighbours": [
+    "-----Softwareversion-----"
+   ],
+   "same_function_uses": [
+    "cal_cks"
+   ]
+  },
+  {
+   "file": "0x7000D",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x09DB00"
+   ],
+   "functions": [
+    "0x09DACE"
+   ],
+   "neighbours": [
+    "-----Softwareversion-----"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x70B46",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x0B5D6C",
+    "0x0B6244"
+   ],
+   "functions": [
+    "0x0B5C84"
+   ],
+   "neighbours": [
+    "c_cycnr_supp_st",
+    "c_delta_tia"
+   ],
+   "same_function_uses": [
+    "c_cam_dif_ad_max_knk",
+    "c_cycnr_fac_ron",
+    "c_fac_tra_knk",
+    "c_iga_ad_dif_max",
+    "c_iga_dif_cycnr_er",
+    "c_iga_dif_max_er",
+    "c_iga_knk_ad_max",
+    "c_iga_knk_ad_max_ron"
+   ]
+  },
+  {
+   "file": "0x70C5C",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x0C1210"
+   ],
+   "functions": [
+    "0x0C120A"
+   ],
+   "neighbours": [
+    "c_sum_cyc_cam_ex_diag",
+    "c_sum_diagcps_max"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x70DF0",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x0922EE",
+    "0x09272C",
+    "0x0996F6"
+   ],
+   "functions": [
+    "0x09229A",
+    "0x09965C"
+   ],
+   "neighbours": [
+    "c_write_ad_ena",
+    "lc_dhp_ltc"
+   ],
+   "same_function_uses": [
+    "c_mtcpwm_add_fil",
+    "c_mtcpwm_close",
+    "c_mtcpwm_close_max",
+    "c_mtcpwm_hys",
+    "c_mtcpwm_i_add",
+    "c_mtcpwm_i_ini",
+    "c_mtcpwm_i_max_neg",
+    "c_mtcpwm_i_max_pos"
+   ]
+  },
+  {
+   "file": "0x70DF1",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x09D556",
+    "0x09D730",
+    "0x09D886",
+    "0x09D8E8"
+   ],
+   "functions": [
+    "0x09D342",
+    "0x09D63E",
+    "0x09D872",
+    "0x09D8BE"
+   ],
+   "neighbours": [
+    "c_write_ad_ena",
+    "lc_dhp_ltc"
+   ],
+   "same_function_uses": [
+    "c_conf_aj_maf",
+    "c_fac_iga_aj_2",
+    "c_fac_iga_aj_3",
+    "c_maf_min_aj",
+    "c_n_max_aj",
+    "c_n_min_aj",
+    "c_n_thd_aj",
+    "c_sum_trig_aj"
+   ]
+  },
+  {
+   "file": "0x70DF2",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x09D56C",
+    "0x09D742",
+    "0x09D898",
+    "0x09D8FA"
+   ],
+   "functions": [
+    "0x09D342",
+    "0x09D63E",
+    "0x09D872",
+    "0x09D8BE"
+   ],
+   "neighbours": [
+    "c_write_ad_ena",
+    "lc_dhp_ltc"
+   ],
+   "same_function_uses": [
+    "c_conf_aj_maf",
+    "c_fac_iga_aj_2",
+    "c_fac_iga_aj_3",
+    "c_maf_min_aj",
+    "c_n_max_aj",
+    "c_n_min_aj",
+    "c_n_thd_aj",
+    "c_sum_trig_aj"
+   ]
+  },
+  {
+   "file": "0x70E0A",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x0D71BA"
+   ],
+   "functions": [
+    "0x0D6AD0"
+   ],
+   "neighbours": [
+    "c_maf_ftl_max",
+    "c_state_cc_open"
+   ],
+   "same_function_uses": [
+    "c_abc_inc_t_seg_diag",
+    "c_abc_max_mis",
+    "c_abc_max_t_seg_diag",
+    "c_crk_dif_max_er",
+    "c_dif_max_t_seg_ad_er",
+    "c_dyn_max_t_seg_ad_er",
+    "c_maf_ftl_max",
+    "c_mis_a_min_nr"
+   ]
+  },
+  {
+   "file": "0x73135",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x0EFFC4"
+   ],
+   "functions": [
+    "0x0EEE28"
+   ],
+   "neighbours": [
+    "cal_mon_cks_2",
+    "cal_cks"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x73335",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x0EFFD0",
+    "0x0EFFDC",
+    "0x0EFFE8"
+   ],
+   "functions": [
+    "0x0EFFCC"
+   ],
+   "neighbours": [
+    "cal_mon_cks_2",
+    "cal_cks"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x73FE2",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x0E35F8"
+   ],
+   "functions": [
+    "0x0E3354"
+   ],
+   "neighbours": [
+    "cal_cks",
+    "ldpm_tst_rec_idx_mon2"
+   ],
+   "same_function_uses": [
+    "cal_cks"
+   ]
+  },
+  {
+   "file": "0x73FE4",
+   "kind": "indexed",
+   "elem": 2,
+   "code": [
+    "0x0E3604"
+   ],
+   "functions": [
+    "0x0E3354"
+   ],
+   "neighbours": [
+    "cal_cks",
+    "ldpm_tst_rec_idx_mon2"
+   ],
+   "same_function_uses": [
+    "cal_cks"
+   ]
+  },
+  {
+   "file": "0x73FE6",
+   "kind": "indexed",
+   "elem": 2,
+   "code": [
+    "0x0E3608"
+   ],
+   "functions": [
+    "0x0E3354"
+   ],
+   "neighbours": [
+    "cal_cks",
+    "ldpm_tst_rec_idx_mon2"
+   ],
+   "same_function_uses": [
+    "cal_cks"
+   ]
+  },
+  {
+   "file": "0x73FE8",
+   "kind": "indexed",
+   "elem": 2,
+   "code": [
+    "0x0E35B8"
+   ],
+   "functions": [
+    "0x0E3354"
+   ],
+   "neighbours": [
+    "cal_cks",
+    "ldpm_tst_rec_idx_mon2"
+   ],
+   "same_function_uses": [
+    "cal_cks"
+   ]
+  },
+  {
+   "file": "0x73FEA",
+   "kind": "indexed",
+   "elem": 2,
+   "code": [
+    "0x0E35BC"
+   ],
+   "functions": [
+    "0x0E3354"
+   ],
+   "neighbours": [
+    "cal_cks",
+    "ldpm_tst_rec_idx_mon2"
+   ],
+   "same_function_uses": [
+    "cal_cks"
+   ]
+  },
+  {
+   "file": "0x781A8",
+   "kind": "pointer-arg",
+   "code": [
+    "0x095274",
+    "0x09534C"
+   ],
+   "functions": [
+    "0x09525A",
+    "0x0952E4"
+   ],
+   "routines": [
+    "0BD7B0",
+    "0BD918"
+   ],
+   "neighbours": [
+    "ip_sum_ign_mpl_st__tco",
+    "ip_t_dly_add_ivvt_adc_ex__toil"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x78304",
+   "kind": "pointer-arg",
+   "code": [
+    "0x0BA4D4",
+    "0x0BA612"
+   ],
+   "functions": [
+    "0x0BA4C0",
+    "0x0BA57C"
+   ],
+   "routines": [
+    "0BD7B0",
+    "0BD918"
+   ],
+   "neighbours": [
+    "ip_t_on_dew_up__tam_dew",
+    "ip_t_sum_min_ivvt_adc_ex__n__toi"
+   ],
+   "same_function_uses": []
+  },
+  {
+   "file": "0x7F004",
+   "kind": "pointer-arg",
+   "code": [
+    "0x0E3096",
+    "0x0E32D8"
+   ],
+   "functions": [
+    "0x0E3050",
+    "0x0E3234"
+   ],
+   "routines": [
+    "0C9CF8"
+   ],
+   "neighbours": [
+    "ip_maf_max_isa_mon"
+   ],
+   "same_function_uses": []
+  }
+ ],
+ "partially_covered": [
+  {
+   "file": "0x70884",
+   "kind": "scalar",
+   "size": 2,
+   "code": [
+    "0x0C8C32"
+   ],
+   "functions": [
+    "0x0C89AA"
+   ],
+   "covered_bytes": 1,
+   "xdf": [
+    "c_t_dly_fuc_can_off"
+   ]
+  },
+  {
+   "file": "0x70886",
+   "kind": "scalar",
+   "size": 2,
+   "code": [
+    "0x0C8C0C",
+    "0x0C8C58"
+   ],
+   "functions": [
+    "0x0C89AA"
+   ],
+   "covered_bytes": 1,
+   "xdf": [
+    "c_t_dly_fuc_can_on"
+   ]
+  }
+ ],
+ "mismatches": [
+  {
+   "file": "0x7011C",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x0B5BB6",
+    "0x0B6B5C",
+    "0x0B6B82",
+    "0x0B6B98"
+   ],
+   "functions": [
+    "0x0B5B78",
+    "0x0B69DA"
+   ],
+   "xdf_title": "c_cycnr_ad_adc_knk",
+   "xdf_type": "constant",
+   "xdf_shape": "1x1 e2",
+   "issues": [
+    "size xdf=2 code=1 (code reads only part)"
+   ]
+  },
+  {
+   "file": "0x7011E",
+   "kind": "scalar",
+   "size": 1,
+   "code": [
+    "0x0B5BBE",
+    "0x0B6B34",
+    "0x0B6B7A",
+    "0x0B6B90"
+   ],
+   "functions": [
+    "0x0B5B78",
+    "0x0B69DA"
+   ],
+   "xdf_title": "c_cycnr_ad_rtd_knk",
+   "xdf_type": "constant",
+   "xdf_shape": "1x1 e2",
+   "issues": [
+    "size xdf=2 code=1 (code reads only part)"
+   ]
+  },
+  {
+   "file": "0x70884",
+   "kind": "scalar",
+   "size": 2,
+   "code": [
+    "0x0C8C32"
+   ],
+   "functions": [
+    "0x0C89AA"
+   ],
+   "covered_bytes": 1,
+   "xdf": [
+    "c_t_dly_fuc_can_off"
+   ],
+   "xdf_title": "c_t_dly_fuc_can_off",
+   "xdf_type": "constant",
+   "xdf_shape": "1x1 e1",
+   "issues": [
+    "size xdf=1 code=2 (code reads more)"
+   ]
+  },
+  {
+   "file": "0x70886",
+   "kind": "scalar",
+   "size": 2,
+   "code": [
+    "0x0C8C0C",
+    "0x0C8C58"
+   ],
+   "functions": [
+    "0x0C89AA"
+   ],
+   "covered_bytes": 1,
+   "xdf": [
+    "c_t_dly_fuc_can_on"
+   ],
+   "xdf_title": "c_t_dly_fuc_can_on",
+   "xdf_type": "constant",
+   "xdf_shape": "1x1 e1",
+   "issues": [
+    "size xdf=1 code=2 (code reads more)"
+   ]
+  },
+  {
+   "file": "0x746FB",
+   "kind": "axis",
+   "size": 13,
+   "elem": 1,
+   "n": 12,
+   "code": [
+    "0x0BCDAA"
+   ],
+   "functions": [
+    "0x0BCC5C"
+   ],
+   "routines": [
+    "0D0888"
+   ],
+   "xdf_title": "ldp_toil__toil_pl_mres",
+   "xdf_type": "table",
+   "xdf_shape": "5x1 e1",
+   "issues": [
+    "count xdf=5 code=12"
+   ]
+  },
+  {
+   "file": "0x79048",
+   "kind": "map",
+   "size": 25,
+   "elem": 1,
+   "nx": 5,
+   "ny": 5,
+   "code": [
+    "0x0BCDE6"
+   ],
+   "functions": [
+    "0x0BCC5C"
+   ],
+   "routines": [
+    "0D05B2"
+   ],
+   "xdf_title": "ip_toil_pl_mres__toil__fac_pvs_mdres_pl",
+   "xdf_type": "table",
+   "xdf_shape": "5x5 e1",
+   "issues": [
+    "x_axis: code 0x749D1, xdf y-axis 0x746FC"
+   ]
+  }
+ ],
+ "xdf_unreferenced": [
+  {
+   "title": "c_dtc_sav_1",
+   "type": "constant",
+   "file": "0x70498",
+   "size": 2,
+   "categories": [
+    "Diagnostic Trouble Codes"
+   ]
+  },
+  {
+   "title": "c_dtc_sav_3",
+   "type": "constant",
+   "file": "0x704A4",
+   "size": 2,
+   "categories": [
+    "Diagnostic Trouble Codes"
+   ]
+  },
+  {
+   "title": "-----Softwareversion-----",
+   "type": "table",
+   "file": "0x70042",
+   "size": 6,
+   "categories": []
+  },
+  {
+   "title": "id_fac_ti_rpl__cycnr",
+   "type": "table",
+   "file": "0x7595C",
+   "size": 16,
+   "categories": [
+    "Injection"
+   ]
+  },
+  {
+   "title": "ldp_id_maf_tab_2",
+   "type": "table",
+   "file": "0x740B2",
+   "size": 16,
+   "categories": [
+    "Axis"
+   ]
+  },
+  {
+   "title": "ldp_nr_pat__pat_fcut",
+   "type": "table",
+   "file": "0x74115",
+   "size": 14,
+   "categories": [
+    "Axis"
+   ]
+  },
+  {
+   "title": "ldp_v_saf_2",
+   "type": "table",
+   "file": "0x74147",
+   "size": 16,
+   "categories": [
+    "Axis"
+   ]
+  }
+ ],
+ "xdf_only_weak_refs": [
+  {
+   "title": "id_knkwb_1__n__maf",
+   "type": "table",
+   "file": "0x759DC",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_knkwb_2__n__maf",
+   "type": "table",
+   "file": "0x75A1C",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_knkwb_3__n__maf",
+   "type": "table",
+   "file": "0x75A5C",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_knkwb_4__n__maf",
+   "type": "table",
+   "file": "0x75A9C",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_knkwb_5__n__maf",
+   "type": "table",
+   "file": "0x75ADC",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_knkwe_0__n__maf",
+   "type": "table",
+   "file": "0x75B1C",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_knkwe_1__n__maf",
+   "type": "table",
+   "file": "0x75B5C",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_knkwe_2__n__maf",
+   "type": "table",
+   "file": "0x75B9C",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_knkwe_3__n__maf",
+   "type": "table",
+   "file": "0x75BDC",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_knkwe_4__n__maf",
+   "type": "table",
+   "file": "0x75C1C",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_knkwe_5__n__maf",
+   "type": "table",
+   "file": "0x75C5C",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "id_maf_tab__v_maf",
+   "type": "table",
+   "file": "0x70EC6",
+   "size": 512,
+   "categories": [
+    "Sensor Definitions"
+   ]
+  },
+  {
+   "title": "id_maf_tab__v_maf_1__v_maf_2",
+   "type": "table",
+   "file": "0x70EC6",
+   "size": 512,
+   "categories": [
+    "Sensor Definitions"
+   ]
+  },
+  {
+   "title": "id_saf_tab__v_saf",
+   "type": "table",
+   "file": "0x70EC6",
+   "size": 512,
+   "categories": [
+    "Sensor Definitions"
+   ]
+  },
+  {
+   "title": "id_saf_tab__v_saf_1__v_saf_2",
+   "type": "table",
+   "file": "0x710C6",
+   "size": 512,
+   "categories": [
+    "Sensor Definitions"
+   ]
+  },
+  {
+   "title": "ip_cppwm_min_cat_var__n__maf",
+   "type": "table",
+   "file": "0x7978C",
+   "size": 240,
+   "categories": [
+    "Canister Purge"
+   ]
+  },
+  {
+   "title": "ip_fac_knk_1__n__maf",
+   "type": "table",
+   "file": "0x7691B",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "ip_fac_knk_2__n__maf",
+   "type": "table",
+   "file": "0x7695B",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "ip_fac_knk_3__n__maf",
+   "type": "table",
+   "file": "0x7699B",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "ip_fac_knk_4__n__maf",
+   "type": "table",
+   "file": "0x769DB",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "ip_fac_knk_5__n__maf",
+   "type": "table",
+   "file": "0x76A1B",
+   "size": 64,
+   "categories": [
+    "Knock"
+   ]
+  },
+  {
+   "title": "ip_maf_min_cop_ron__n__iga_dif",
+   "type": "table",
+   "file": "0x77A4C",
+   "size": 60,
+   "categories": [
+    "Catalyst"
+   ]
+  },
+  {
+   "title": "ip_maf_vo_2__map__n",
+   "type": "table",
+   "file": "0x7AE36",
+   "size": 192,
+   "categories": [
+    "Airflow Meter"
+   ]
+  },
+  {
+   "title": "ip_maf_vo_3__map__n",
+   "type": "table",
+   "file": "0x7AEF6",
+   "size": 192,
+   "categories": [
+    "Airflow Meter"
+   ]
+  },
+  {
+   "title": "ip_maf_vo_4__map__n",
+   "type": "table",
+   "file": "0x7AFB6",
+   "size": 192,
+   "categories": [
+    "Airflow Meter"
+   ]
+  },
+  {
+   "title": "ip_maf_vo_5__map__n",
+   "type": "table",
+   "file": "0x7B076",
+   "size": 192,
+   "categories": [
+    "Airflow Meter"
+   ]
+  },
+  {
+   "title": "ip_maf_vo_6__map__n",
+   "type": "table",
+   "file": "0x7B136",
+   "size": 192,
+   "categories": [
+    "Airflow Meter"
+   ]
+  },
+  {
+   "title": "ip_maf_vo_7__map__n",
+   "type": "table",
+   "file": "0x7B1F6",
+   "size": 192,
+   "categories": [
+    "Airflow Meter"
+   ]
+  },
+  {
+   "title": "ip_maf_vo_8__map__n",
+   "type": "table",
+   "file": "0x7B2B6",
+   "size": 192,
+   "categories": [
+    "Airflow Meter"
+   ]
+  },
+  {
+   "title": "ip_pvs_min_at_2_ef__n_32",
+   "type": "table",
+   "file": "0x78000",
+   "size": 5,
+   "categories": [
+    "Exhaust Flap"
+   ]
+  },
+  {
+   "title": "ip_pvs_min_at_3_ef__n_32",
+   "type": "table",
+   "file": "0x78005",
+   "size": 5,
+   "categories": [
+    "Exhaust Flap"
+   ]
+  },
+  {
+   "title": "ip_pvs_min_at_4_ef__n_32",
+   "type": "table",
+   "file": "0x7800A",
+   "size": 5,
+   "categories": [
+    "Exhaust Flap"
+   ]
+  },
+  {
+   "title": "ip_pvs_min_at_5_ef__n_32",
+   "type": "table",
+   "file": "0x7800F",
+   "size": 5,
+   "categories": [
+    "Exhaust Flap"
+   ]
+  },
+  {
+   "title": "ip_ti_cop_nr_1_2__n__maf",
+   "type": "table",
+   "file": "0x78803",
+   "size": 80,
+   "categories": [
+    "Injection"
+   ]
+  },
+  {
+   "title": "ip_ti_cop_nr_2_1__n__maf",
+   "type": "table",
+   "file": "0x78853",
+   "size": 80,
+   "categories": [
+    "Injection"
+   ]
+  },
+  {
+   "title": "ip_ti_cop_nr_2_2__n__maf",
+   "type": "table",
+   "file": "0x788A3",
+   "size": 80,
+   "categories": [
+    "Injection"
+   ]
+  },
+  {
+   "title": "ip_ti_cop_nr_3_1__n__maf",
+   "type": "table",
+   "file": "0x788F3",
+   "size": 80,
+   "categories": [
+    "Injection"
+   ]
+  },
+  {
+   "title": "ip_ti_cop_nr_3_2__n__maf",
+   "type": "table",
+   "file": "0x78943",
+   "size": 80,
+   "categories": [
+    "Injection"
+   ]
+  },
+  {
+   "title": "ip_ti_cop_nr_4_1__n__maf",
+   "type": "table",
+   "file": "0x78993",
+   "size": 80,
+   "categories": [
+    "Injection"
+   ]
+  },
+  {
+   "title": "ip_ti_cop_nr_4_2__n__maf",
+   "type": "table",
+   "file": "0x789E3",
+   "size": 80,
+   "categories": [
+    "Injection"
+   ]
+  },
+  {
+   "title": "ip_ti_cop_nr_5_1__n__maf",
+   "type": "table",
+   "file": "0x78A33",
+   "size": 80,
+   "categories": [
+    "Injection"
+   ]
+  },
+  {
+   "title": "ip_ti_cop_nr_5_2__n__maf",
+   "type": "table",
+   "file": "0x78A83",
+   "size": 80,
+   "categories": [
+    "Injection"
+   ]
+  }
+ ],
+ "xdf": "Siemens_MS43_430069_512K.xdf",
+ "refs_from": "Siemens_MS43_MS430069_E46_M54B25_EU4_LHD.bin",
+ "label": "430069",
+ "cross_version": {
+  "430066_vs_430069_512K": {
+   "xdf": "Siemens_MS43_430069_512K.xdf",
+   "refs_from": "MS43_private_430066_512KB.bin",
+   "counts": {
+    "xdf_items": 3703,
+    "xdf_items_in_cal": 3703,
+    "code_refs_in_cal": 4283,
+    "code_refs_strong": 3694,
+    "uncovered": 138,
+    "uncovered_by_kind": {
+     "pointer-arg": 5,
+     "scalar": 96,
+     "dtc-code": 20,
+     "indexed": 4,
+     "axis": 5,
+     "curve": 7,
+     "map": 1
+    },
+    "uncovered_bytes": 321,
+    "partially_covered": 487,
+    "mismatches": 254,
+    "xdf_unreferenced": 61,
+    "xdf_weak_only": 41
+   },
+   "byte_coverage": {
+    "cal_area": "0x70000-0x7FFFF",
+    "total": 65536,
+    "non_ff": 49231,
+    "xdf": {
+     "bytes": 45242,
+     "non_ff": 44260
+    },
+    "code": {
+     "bytes": 40516,
+     "non_ff": 39535
+    },
+    "xdf_and_code": {
+     "bytes": 39111,
+     "non_ff": 38188
+    },
+    "xdf_only": {
+     "bytes": 6131,
+     "non_ff": 6072
+    },
+    "code_only": {
+     "bytes": 1405,
+     "non_ff": 1347
+    },
+    "neither": {
+     "bytes": 18889,
+     "non_ff": 3624
+    },
+    "neither_but_weak_pointer": {
+     "bytes": 18,
+     "non_ff": 16
+    }
+   },
+   "uncovered_top": [
+    {
+     "file": "0x7BBB0",
+     "kind": "map",
+     "size": 48,
+     "elem": 2,
+     "nx": 6,
+     "ny": 4,
+     "code": [
+      "0x0B7CF6",
+      "0x0B7F3A"
+     ],
+     "functions": [
+      "0x0B7B40"
+     ],
+     "routines": [
+      "0D049A"
+     ],
+     "neighbours": [
+      "ip_pvs_tqi__n__tqi",
+      "ip_saf_cor_vb__vb"
+     ],
+     "same_function_uses": [
+      "c_obd_diag_state",
+      "c_pvs_grd_bol_rpl",
+      "c_saf_diag_max",
+      "c_state_clu_amt_open",
+      "c_sum_trig_aj",
+      "c_temp_cur_on_down_ls_min",
+      "c_temp_cur_on_up_ls_max",
+      "c_temp_cur_on_up_ls_min"
+     ]
+    },
+    {
+     "file": "0x7EB74",
+     "kind": "curve",
+     "size": 16,
+     "elem": 2,
+     "nx": 8,
+     "ny": 1,
+     "code": [
+      "0x0AFF40"
+     ],
+     "functions": [
+      "0x0AFECE"
+     ],
+     "routines": [
+      "0D022A"
+     ],
+     "neighbours": [
+      "ip_vol_im_neg_is__n__maf_mes",
+      "id_map_grd_iga_tra__n"
+     ],
+     "same_function_uses": [
+      "c_dly_er_rr",
+      "c_vs_fil_amt",
+      "c_vs_min_aj_amt",
+      "c_vs_min_vld_tam_err",
+      "ldp_vs__wheel_grd_thd_rr",
+      "ldpm_maf_mes_2"
+     ]
+    },
+    {
+     "file": "0x7550A",
+     "kind": "axis",
+     "size": 14,
+     "elem": 2,
+     "n": 6,
+     "code": [
+      "0x0B7CF6",
+      "0x0B7F3A"
+     ],
+     "functions": [
+      "0x0B7B40"
+     ],
+     "routines": [
+      "0D049A"
+     ],
+     "neighbours": [
+      "ldpm_tqi_1",
+      "ldp_t_es__rest"
+     ],
+     "same_function_uses": [
+      "c_obd_diag_state",
+      "c_pvs_grd_bol_rpl",
+      "c_saf_diag_max",
+      "c_state_clu_amt_open",
+      "c_sum_trig_aj",
+      "c_temp_cur_on_down_ls_min",
+      "c_temp_cur_on_up_ls_max",
+      "c_temp_cur_on_up_ls_min"
+     ]
+    },
+    {
+     "file": "0x7B6AC",
+     "kind": "curve",
+     "size": 12,
+     "elem": 2,
+     "nx": 6,
+     "ny": 1,
+     "code": [
+      "0x092DB8",
+      "0x092E46",
+      "0x092ECC",
+      "0x092F22",
+      "0x092FE0",
+      "0x093038"
+     ],
+     "functions": [
+      "0x092BC4"
+     ],
+     "routines": [
+      "0D022A"
+     ],
+     "neighbours": [
+      "ip_nr_ti_cop__iga_dif",
+      "ip_pvs_av_lih_max__n"
+     ],
+     "same_function_uses": [
+      "c_pvs_grd_sum_max",
+      "c_r_ls_gnd_down_max_diag",
+      "c_r_ls_gnd_up_max_diag",
+      "c_t_max_ip_aj",
+      "c_v_pvs_min_diag_1",
+      "c_v_pvs_min_diag_min_2",
+      "c_v_pvs_thd_hys_kd",
+      "c_v_tps_ad_bol_ini_2"
+     ]
+    },
+    {
+     "file": "0x75500",
+     "kind": "axis",
+     "size": 10,
+     "elem": 2,
+     "n": 4,
+     "code": [
+      "0x0B7D22",
+      "0x0B7D4E"
+     ],
+     "functions": [
+      "0x0B7B40"
+     ],
+     "routines": [
+      "0D049A"
+     ],
+     "neighbours": [
+      "ldpm_tqi_1",
+      "ldp_t_es__rest"
+     ],
+     "same_function_uses": [
+      "c_obd_diag_state",
+      "c_pvs_grd_bol_rpl",
+      "c_saf_diag_max",
+      "c_state_clu_amt_open",
+      "c_sum_trig_aj",
+      "c_temp_cur_on_down_ls_min",
+      "c_temp_cur_on_up_ls_max",
+      "c_temp_cur_on_up_ls_min"
+     ]
+    },
+    {
+     "file": "0x75518",
+     "kind": "axis",
+     "size": 10,
+     "elem": 2,
+     "n": 4,
+     "code": [
+      "0x0B7CF6",
+      "0x0B7F3A"
+     ],
+     "functions": [
+      "0x0B7B40"
+     ],
+     "routines": [
+      "0D049A"
+     ],
+     "neighbours": [
+      "ldpm_tqi_1",
+      "ldp_t_es__rest"
+     ],
+     "same_function_uses": [
+      "c_obd_diag_state",
+      "c_pvs_grd_bol_rpl",
+      "c_saf_diag_max",
+      "c_state_clu_amt_open",
+      "c_sum_trig_aj",
+      "c_temp_cur_on_down_ls_min",
+      "c_temp_cur_on_up_ls_max",
+      "c_temp_cur_on_up_ls_min"
+     ]
+    },
+    {
+     "file": "0x7A82E",
+     "kind": "curve",
+     "size": 8,
+     "elem": 2,
+     "nx": 4,
+     "ny": 1,
+     "code": [
+      "0x0C3B12"
+     ],
+     "functions": [
+      "0x0C39B6"
+     ],
+     "routines": [
+      "0D022A"
+     ],
+     "neighbours": [
+      "ip_isapwm_sp_st__tco__n",
+      "ip_isapwm_tia_add__tia"
+     ],
+     "same_function_uses": [
+      "id_fac_iga_ch_km__km_ctr",
+      "id_fac_knks_thd__tia",
+      "ip_eoi_tipr__tco",
+      "ip_fac_cam_sp_ex_is__tco__tco_st",
+      "ip_fac_cam_sp_ex_pl__tco__tco_st",
+      "ip_fac_cam_sp_in_is__tco__tco_st",
+      "ip_fac_cam_sp_in_pl__tco__tco_st",
+      "ip_fac_iga_cs_is__n_dif"
+     ]
+    },
+    {
+     "file": "0x749D2",
+     "kind": "axis",
+     "size": 6,
+     "elem": 1,
+     "n": 5,
+     "code": [
+      "0x0BCE06"
+     ],
+     "functions": [
+      "0x0BCC7C"
+     ],
+     "routines": [
+      "0D05B2"
+     ],
+     "neighbours": [
+      "ldpm_n_32_47",
+      "ldp_fac_pvs_mdres_pl__toil_pl_mr"
+     ],
+     "same_function_uses": [
+      "c_pvs_slop_2",
+      "c_r_ls_down_dly_max",
+      "c_tco_st_dmtl_min",
+      "c_tco_stop_plaus_max",
+      "c_thr_is_hys",
+      "c_ti_ad_add_max",
+      "ip_amp_fac_mres__n__fac_pvs_mdres_pl",
+      "ip_amp_pl_mres__amp_mes__fac_pvs_mdres_pl"
+     ]
+    },
+    {
+     "file": "0x78482",
+     "kind": "curve",
+     "size": 6,
+     "elem": 1,
+     "nx": 6,
+     "ny": 1,
+     "code": [
+      "0x0C2BBA"
+     ],
+     "functions": [
+      "0x0C2A58"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_tco_raw__v_tco",
+      "ip_tco_sub_inc__maf_kgh"
+     ],
+     "same_function_uses": [
+      "c_abc_inc_lsh_down",
+      "c_abc_inc_tout_etcu_1",
+      "c_abc_max_knk",
+      "c_abc_max_tout_asr_3",
+      "c_cur_dmtl_cor_fil_ofs_amp",
+      "c_n_min_puc_diag",
+      "c_t_iga_amt",
+      "c_t_ref_leak_mes_max"
+     ]
+    },
+    {
+     "file": "0x745A4",
+     "kind": "axis",
+     "size": 5,
+     "elem": 1,
+     "n": 4,
+     "code": [
+      "0x0B1E28"
+     ],
+     "functions": [
+      "0x0B1C86"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "neighbours": [
+      "ldp_iga_dif_ch_1__isapwm_ch_iga",
+      "ldp_n_grd__isapwm_d_is"
+     ],
+     "same_function_uses": [
+      "c_fac_ac_pos_cru",
+      "c_isapwm_accin_vs_i_max_is",
+      "c_isapwm_accin_vs_i_min_is",
+      "c_isapwm_i_max",
+      "c_isapwm_i_max_is",
+      "c_isapwm_i_min_is",
+      "c_isapwm_lgrd_ecf",
+      "c_isapwm_min_ad_is"
+     ]
+    },
+    {
+     "file": "0x7783A",
+     "kind": "curve",
+     "size": 4,
+     "elem": 1,
+     "nx": 4,
+     "ny": 1,
+     "code": [
+      "0x0B1E34"
+     ],
+     "functions": [
+      "0x0B1C86"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_igab_is__n__maf",
+      "ip_isapwm_d_is__n_grd"
+     ],
+     "same_function_uses": [
+      "c_fac_ac_pos_cru",
+      "c_isapwm_accin_vs_i_max_is",
+      "c_isapwm_accin_vs_i_min_is",
+      "c_isapwm_i_max",
+      "c_isapwm_i_max_is",
+      "c_isapwm_i_min_is",
+      "c_isapwm_lgrd_ecf",
+      "c_isapwm_min_ad_is"
+     ]
+    },
+    {
+     "file": "0x78488",
+     "kind": "curve",
+     "size": 4,
+     "elem": 1,
+     "nx": 4,
+     "ny": 1,
+     "code": [
+      "0x0C2CCC"
+     ],
+     "functions": [
+      "0x0C2A58"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_tco_raw__v_tco",
+      "ip_tco_sub_inc__maf_kgh"
+     ],
+     "same_function_uses": [
+      "c_abc_inc_lsh_down",
+      "c_abc_inc_tout_etcu_1",
+      "c_abc_max_knk",
+      "c_abc_max_tout_asr_3",
+      "c_cur_dmtl_cor_fil_ofs_amp",
+      "c_n_min_puc_diag",
+      "c_t_iga_amt",
+      "c_t_ref_leak_mes_max"
+     ]
+    },
+    {
+     "file": "0x75F99",
+     "kind": "curve",
+     "size": 3,
+     "elem": 1,
+     "nx": 3,
+     "ny": 1,
+     "code": [
+      "0x0B686E",
+      "0x0B68A4"
+     ],
+     "functions": [
+      "0x0B5C84"
+     ],
+     "routines": [
+      "0D06D6"
+     ],
+     "neighbours": [
+      "id_vls_down_crlc__maf_kgh",
+      "ip_add_iga_dif__n_32"
+     ],
+     "same_function_uses": [
+      "c_cam_ini_in",
+      "c_dyw_cycnr_is",
+      "c_eff_iga_lim_mon2",
+      "c_hys_ftl_dmtl",
+      "c_iga_lgrd_fac_2_ch_2",
+      "c_iga_maf_lgrd",
+      "c_iga_max_ad",
+      "c_iga_min_ad"
+     ]
+    },
+    {
+     "file": "0x70406",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED9D0"
+     ],
+     "neighbours": [
+      "c_dtc_mtc_dr_3",
+      "c_dtc_pvs_1_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70408",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED9D2"
+     ],
+     "neighbours": [
+      "c_dtc_mtc_dr_3",
+      "c_dtc_pvs_1_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x7040A",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED9D4"
+     ],
+     "neighbours": [
+      "c_dtc_mtc_dr_3",
+      "c_dtc_pvs_1_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x7040C",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED9D6"
+     ],
+     "neighbours": [
+      "c_dtc_mtc_dr_3",
+      "c_dtc_pvs_1_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x7041E",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED90A"
+     ],
+     "neighbours": [
+      "c_dtc_pvs_2_3",
+      "c_dtc_pvs_bls_bts_plaus_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70420",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED90C"
+     ],
+     "neighbours": [
+      "c_dtc_pvs_2_3",
+      "c_dtc_pvs_bls_bts_plaus_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70422",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED90E"
+     ],
+     "neighbours": [
+      "c_dtc_pvs_2_3",
+      "c_dtc_pvs_bls_bts_plaus_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70424",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED910"
+     ],
+     "neighbours": [
+      "c_dtc_pvs_2_3",
+      "c_dtc_pvs_bls_bts_plaus_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x704CE",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0EDDF0"
+     ],
+     "neighbours": [
+      "c_dtc_tam_can_3",
+      "c_dtc_tco_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x704D0",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0EDDF2"
+     ],
+     "neighbours": [
+      "c_dtc_tam_can_3",
+      "c_dtc_tco_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x704D2",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0EDDF4"
+     ],
+     "neighbours": [
+      "c_dtc_tam_can_3",
+      "c_dtc_tco_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x704D4",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0EDDF6"
+     ],
+     "neighbours": [
+      "c_dtc_tam_can_3",
+      "c_dtc_tco_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x704FE",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED122"
+     ],
+     "neighbours": [
+      "c_dtc_tco_stuck_3",
+      "c_dtc_teg_down_2_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70500",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED124"
+     ],
+     "neighbours": [
+      "c_dtc_tco_stuck_3",
+      "c_dtc_teg_down_2_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70502",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED126"
+     ],
+     "neighbours": [
+      "c_dtc_tco_stuck_3",
+      "c_dtc_teg_down_2_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70504",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED128"
+     ],
+     "neighbours": [
+      "c_dtc_tco_stuck_3",
+      "c_dtc_teg_down_2_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x7054E",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED768"
+     ],
+     "neighbours": [
+      "c_dtc_tout_asr_3_3",
+      "c_dtc_tout_etcu_1_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70550",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED76A"
+     ],
+     "neighbours": [
+      "c_dtc_tout_asr_3_3",
+      "c_dtc_tout_etcu_1_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70552",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED76C"
+     ],
+     "neighbours": [
+      "c_dtc_tout_asr_3_3",
+      "c_dtc_tout_etcu_1_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70554",
+     "kind": "dtc-code",
+     "size": 2,
+     "code": [
+      "0x0ED76E"
+     ],
+     "neighbours": [
+      "c_dtc_tout_asr_3_3",
+      "c_dtc_tout_etcu_1_0"
+     ],
+     "same_function_uses": []
+    },
+    {
+     "file": "0x70756",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0B918E"
+     ],
+     "functions": [
+      "0x0B8F34"
+     ],
+     "neighbours": [
+      "c_maf_int_vls_down",
+      "c_maf_kgh_diag_ini"
+     ],
+     "same_function_uses": [
+      "c_maf_int_dly_sap_max",
+      "c_maf_int_lam_dly_i",
+      "c_maf_kgh_max_lsh_diag",
+      "c_pvs_grd_bol_rpl",
+      "c_t_cp_2",
+      "c_tia_hys_ect",
+      "c_tia_max_diag",
+      "c_vls_ini_max"
+     ]
+    },
+    {
+     "file": "0x70758",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0BC0E2",
+      "0x0D892C",
+      "0x0D8932"
+     ],
+     "functions": [
+      "0x0BBF8A",
+      "0x0D873C"
+     ],
+     "neighbours": [
+      "c_maf_int_vls_down",
+      "c_maf_kgh_diag_ini"
+     ],
+     "same_function_uses": [
+      "c_abc_max_cps",
+      "c_abc_max_crk",
+      "c_acr_diag_cppwm_max",
+      "c_acr_diag_cppwm_min",
+      "c_conf_n_hys_puc",
+      "c_hys_ini_ivvt",
+      "c_icl_2_cycnr_max",
+      "c_maf_kgh_diag_ini"
+     ]
+    },
+    {
+     "file": "0x70764",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0B7C28"
+     ],
+     "functions": [
+      "0x0B7B40"
+     ],
+     "neighbours": [
+      "c_maf_kgh_min_puc_down_diag",
+      "c_maf_kgh_r_ls_mes_max"
+     ],
+     "same_function_uses": [
+      "c_obd_diag_state",
+      "c_pvs_grd_bol_rpl",
+      "c_saf_diag_max",
+      "c_state_clu_amt_open",
+      "c_sum_trig_aj",
+      "c_temp_cur_on_down_ls_min",
+      "c_temp_cur_on_up_ls_max",
+      "c_temp_cur_on_up_ls_min"
+     ]
+    },
+    {
+     "file": "0x70766",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0BC28C"
+     ],
+     "functions": [
+      "0x0BBF8A"
+     ],
+     "neighbours": [
+      "c_maf_kgh_min_puc_down_diag",
+      "c_maf_kgh_r_ls_mes_max"
+     ],
+     "same_function_uses": [
+      "c_abc_max_cps",
+      "c_abc_max_crk",
+      "c_acr_diag_cppwm_max",
+      "c_acr_diag_cppwm_min",
+      "c_hys_ini_ivvt",
+      "c_icl_2_cycnr_max",
+      "c_maf_kgh_diag_ini",
+      "c_maf_lam_dly_p_max"
+     ]
+    },
+    {
+     "file": "0x7077C",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09D5D2"
+     ],
+     "functions": [
+      "0x09D342"
+     ],
+     "neighbours": [
+      "c_maf_min_int_cdn_tia_plaus",
+      "c_maf_min_vls_diag"
+     ],
+     "same_function_uses": [
+      "c_conf_ef",
+      "c_n_max_cyl_lam",
+      "c_n_min_knk_diag",
+      "c_nr_cam_1_edge_ebr_det",
+      "c_t_cam_sp_lgrd_ch_2",
+      "c_tco_min_diagcps",
+      "c_vs_max_ch_2_intr",
+      "c_vs_min_ef_mt"
+     ]
+    },
+    {
+     "file": "0x7078A",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0D726A",
+      "0x0D72F8",
+      "0x0D7386",
+      "0x0D7414",
+      "0x0D74A2",
+      "0x0D7530"
+     ],
+     "functions": [
+      "0x0D6ACC"
+     ],
+     "neighbours": [
+      "c_mis_b_min_nr",
+      "c_mtcpwm_i_add"
+     ],
+     "same_function_uses": [
+      "c_abc_inc_ad_mec_ref_ivvt",
+      "c_abc_inc_amp",
+      "c_abc_inc_tout_asr_1",
+      "c_abc_max_pvs_sp_2",
+      "c_abc_max_tout_amt_1",
+      "c_crk_dif_max_er",
+      "c_dif_max_t_seg_ad_er",
+      "c_fac_amp_min"
+     ]
+    },
+    {
+     "file": "0x707D0",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0B5F4E",
+      "0x0B5F8A",
+      "0x0B5FA4"
+     ],
+     "functions": [
+      "0x0B5C84"
+     ],
+     "neighbours": [
+      "c_nl_min",
+      "c_pvs_av_bls_not_plaus"
+     ],
+     "same_function_uses": [
+      "c_cam_ini_in",
+      "c_dyw_cycnr_is",
+      "c_eff_iga_lim_mon2",
+      "c_hys_ftl_dmtl",
+      "c_iga_lgrd_fac_2_ch_2",
+      "c_iga_maf_lgrd",
+      "c_iga_max_ad",
+      "c_iga_min_ad"
+     ]
+    }
+   ],
+   "mismatches": [
+    {
+     "file": "0x7011C",
+     "kind": "scalar",
+     "size": 1,
+     "code": [
+      "0x0B5BB6",
+      "0x0B6B5C",
+      "0x0B6B82",
+      "0x0B6B98"
+     ],
+     "functions": [
+      "0x0B5B78",
+      "0x0B69DA"
+     ],
+     "xdf_title": "c_cycnr_ad_adc_knk",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e2",
+     "issues": [
+      "size xdf=2 code=1 (code reads only part)"
+     ]
+    },
+    {
+     "file": "0x7011E",
+     "kind": "scalar",
+     "size": 1,
+     "code": [
+      "0x0B5BBE",
+      "0x0B6B34",
+      "0x0B6B7A",
+      "0x0B6B90"
+     ],
+     "functions": [
+      "0x0B5B78",
+      "0x0B69DA"
+     ],
+     "xdf_title": "c_cycnr_ad_rtd_knk",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e2",
+     "issues": [
+      "size xdf=2 code=1 (code reads only part)"
+     ]
+    },
+    {
+     "file": "0x70886",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0AA95C",
+      "0x0AA9D0"
+     ],
+     "functions": [
+      "0x0AA3E4"
+     ],
+     "covered_bytes": 1,
+     "xdf": [
+      "c_t_dly_fuc_can_on"
+     ],
+     "xdf_title": "c_t_dly_fuc_can_on",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A38",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0D78F6"
+     ],
+     "functions": [
+      "0x0D6ACC"
+     ],
+     "xdf_title": "c_abc_inc_ad_mec_ref_ivvt",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x712DC",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0D3884"
+     ],
+     "functions": [
+      "0x0D35D8"
+     ],
+     "xdf_title": "c_abc_inc_amt_mon",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x712DE",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0D3892"
+     ],
+     "functions": [
+      "0x0D35D8"
+     ],
+     "xdf_title": "c_abc_inc_cru_mon",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x712E0",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0D28AC"
+     ],
+     "functions": [
+      "0x0D2684"
+     ],
+     "xdf_title": "c_abc_inc_msr_mon",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x74183",
+     "kind": "axis",
+     "size": 9,
+     "elem": 1,
+     "n": 8,
+     "code": [
+      "0x0BDE70",
+      "0x0BE118"
+     ],
+     "functions": [
+      "0x0BDDA8"
+     ],
+     "routines": [
+      "0D0462"
+     ],
+     "covered_bytes": 7,
+     "xdf": [
+      "ldp_tam_tia_plaus_diag",
+      "ldp_tco__t_sap_on"
+     ],
+     "xdf_title": "ldp_tam_tia_plaus_diag",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=8"
+     ]
+    },
+    {
+     "file": "0x7419A",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0C964A",
+      "0x0C981C"
+     ],
+     "functions": [
+      "0x0C9628",
+      "0x0C97CE"
+     ],
+     "routines": [
+      "0D0B4A"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_tco__t_tco_puc_deacc",
+      "ldp_vb__t_tooth_max"
+     ],
+     "xdf_title": "ldp_tco__t_tco_puc_deacc",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x741D1",
+     "kind": "axis",
+     "size": 9,
+     "elem": 1,
+     "n": 8,
+     "code": [
+      "0x0C4A38"
+     ],
+     "functions": [
+      "0x0C4114"
+     ],
+     "routines": [
+      "0D0462"
+     ],
+     "covered_bytes": 7,
+     "xdf": [
+      "ldp_n_32__ti_cor_cyl_off",
+      "ldpm_n_32_49"
+     ],
+     "xdf_title": "ldp_n_32__ti_cor_cyl_off",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=8"
+     ]
+    },
+    {
+     "file": "0x7420E",
+     "kind": "axis",
+     "size": 4,
+     "elem": 1,
+     "n": 3,
+     "code": [
+      "0x0B686E",
+      "0x0B68A4"
+     ],
+     "functions": [
+      "0x0B5C84"
+     ],
+     "routines": [
+      "0D06D6"
+     ],
+     "xdf_title": "ldpm_iga_dif_3",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=3"
+     ]
+    },
+    {
+     "file": "0x74217",
+     "kind": "axis",
+     "size": 6,
+     "elem": 1,
+     "n": 5,
+     "code": [
+      "0x0BCDDE"
+     ],
+     "functions": [
+      "0x0BCC7C"
+     ],
+     "routines": [
+      "0D0C72"
+     ],
+     "covered_bytes": 4,
+     "xdf": [
+      "ldpm_tq_accin_can_1"
+     ],
+     "xdf_title": "ldpm_tq_accin_can_1",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=5"
+     ]
+    },
+    {
+     "file": "0x74223",
+     "kind": "axis",
+     "size": 9,
+     "elem": 1,
+     "n": 8,
+     "code": [
+      "0x0D3E6A"
+     ],
+     "functions": [
+      "0x0D3D00"
+     ],
+     "routines": [
+      "0D0D96"
+     ],
+     "covered_bytes": 7,
+     "xdf": [
+      "ldp_fac_pvs_mdres_pl__amp_pl_mre",
+      "ldp_vs__amp_raw_cor"
+     ],
+     "xdf_title": "ldp_fac_pvs_mdres_pl__amp_pl_mre",
+     "xdf_type": "table",
+     "xdf_shape": "5x1 e1",
+     "issues": [
+      "count xdf=5 code=8"
+     ]
+    },
+    {
+     "file": "0x74244",
+     "kind": "axis",
+     "size": 3,
+     "elem": 1,
+     "n": 2,
+     "code": [
+      "0x0AC60C",
+      "0x0B3A50"
+     ],
+     "functions": [
+      "0x0AC2D8",
+      "0x0B2C92"
+     ],
+     "routines": [
+      "0D05B2"
+     ],
+     "xdf_title": "ldpm_isapwm_2",
+     "xdf_type": "table",
+     "xdf_shape": "5x1 e1",
+     "issues": [
+      "count xdf=5 code=2"
+     ]
+    },
+    {
+     "file": "0x7429B",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0BBBB2"
+     ],
+     "functions": [
+      "0x0BBA7A"
+     ],
+     "routines": [
+      "0D05B2"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_n_32__crlc_maf_ivvt",
+      "ldpm_n_32_44"
+     ],
+     "xdf_title": "ldpm_n_32_44",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x742C2",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0ABCC6"
+     ],
+     "functions": [
+      "0x0ABC42"
+     ],
+     "routines": [
+      "0D05B2"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_n_32__cur_igc_sp",
+      "ldp_toil__cur_cns_st"
+     ],
+     "xdf_title": "ldp_toil__cur_cns_st",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x74350",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0B3154",
+      "0x0B38AC",
+      "0x0B5244"
+     ],
+     "functions": [
+      "0x0B2C92",
+      "0x0B4C8C"
+     ],
+     "routines": [
+      "0D0060",
+      "0D06D6"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldpm_n_32_22",
+      "ldpm_t_ctl_cru_1"
+     ],
+     "xdf_title": "ldpm_t_ctl_cru_1",
+     "xdf_type": "table",
+     "xdf_shape": "5x1 e1",
+     "issues": [
+      "count xdf=5 code=6"
+     ]
+    },
+    {
+     "file": "0x7437C",
+     "kind": "axis",
+     "size": 4,
+     "elem": 1,
+     "n": 3,
+     "code": [
+      "0x0C3AC6"
+     ],
+     "functions": [
+      "0x0C39B6"
+     ],
+     "routines": [
+      "0D0002"
+     ],
+     "xdf_title": "ldp_tia__fac_iga_tra",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=3"
+     ]
+    },
+    {
+     "file": "0x743B1",
+     "kind": "axis",
+     "size": 9,
+     "elem": 1,
+     "n": 8,
+     "code": [
+      "0x0D9B5C",
+      "0x0DB90E",
+      "0x0DC008",
+      "0x0DCF12"
+     ],
+     "functions": [
+      "0x0D983E",
+      "0x0DB854",
+      "0x0DBFE6",
+      "0x0DCD9A"
+     ],
+     "routines": [
+      "0D0002"
+     ],
+     "covered_bytes": 7,
+     "xdf": [
+      "ldp_tco__fac_knk_diag",
+      "ldpm_maf_4"
+     ],
+     "xdf_title": "ldp_tco__fac_knk_diag",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=8"
+     ]
+    },
+    {
+     "file": "0x743EE",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0C358A"
+     ],
+     "functions": [
+      "0x0C34B2"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_tco__fac_tco_tqi",
+      "ldpm_n_32_52"
+     ],
+     "xdf_title": "ldpm_n_32_52",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x74413",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0D6654"
+     ],
+     "functions": [
+      "0x0D640A"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_iga_ch_3__fac_thd_er_ch_3",
+      "ldp_iga_mv_12__fac_thd_er_is"
+     ],
+     "xdf_title": "ldp_iga_ch_3__fac_thd_er_ch_3",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x74443",
+     "kind": "axis",
+     "size": 9,
+     "elem": 1,
+     "n": 8,
+     "code": [
+      "0x091414",
+      "0x091438"
+     ],
+     "functions": [
+      "0x090F24"
+     ],
+     "routines": [
+      "0D06D6"
+     ],
+     "covered_bytes": 7,
+     "xdf": [
+      "ldp_t_acc__fac_tq_loss_acc_off",
+      "ldp_toil__fac_toil_facron"
+     ],
+     "xdf_title": "ldp_toil__fac_toil_facron",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=8"
+     ]
+    },
+    {
+     "file": "0x74464",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0AC932"
+     ],
+     "functions": [
+      "0x0AC2D8"
+     ],
+     "routines": [
+      "0D0C72"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_pq_turb_sys__fac_turb",
+      "ldp_tqi_amt_can__fac_tqd_cor"
+     ],
+     "xdf_title": "ldp_tqi_amt_can__fac_tqd_cor",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x74485",
+     "kind": "axis",
+     "size": 9,
+     "elem": 1,
+     "n": 8,
+     "code": [
+      "0x09D794"
+     ],
+     "functions": [
+      "0x09D63E"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "covered_bytes": 7,
+     "xdf": [
+      "ldp_toil__iga_add_pste",
+      "ldpm_n_32_53"
+     ],
+     "xdf_title": "ldp_toil__iga_add_pste",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=8"
+     ]
+    },
+    {
+     "file": "0x744B7",
+     "kind": "axis",
+     "size": 11,
+     "elem": 1,
+     "n": 10,
+     "code": [
+      "0x0AC900",
+      "0x0AC91A"
+     ],
+     "functions": [
+      "0x0AC2D8"
+     ],
+     "routines": [
+      "0D06D6"
+     ],
+     "covered_bytes": 9,
+     "xdf": [
+      "ldp_n_32__iga_ch_is",
+      "ldpm_cam_dif_1"
+     ],
+     "xdf_title": "ldp_n_32__iga_ch_is",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=10"
+     ]
+    },
+    {
+     "file": "0x744D5",
+     "kind": "axis",
+     "size": 9,
+     "elem": 1,
+     "n": 8,
+     "code": [
+      "0x0AD52E",
+      "0x0B5DD2"
+     ],
+     "functions": [
+      "0x0AD49E",
+      "0x0B5C84"
+     ],
+     "routines": [
+      "0D0002"
+     ],
+     "covered_bytes": 7,
+     "xdf": [
+      "ldpm_maf_14",
+      "ldpm_tco_8"
+     ],
+     "xdf_title": "ldpm_tco_8",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=8"
+     ]
+    },
+    {
+     "file": "0x744E3",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0AC370"
+     ],
+     "functions": [
+      "0x0AC2D8"
+     ],
+     "routines": [
+      "0D05B2"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_cycnr_st__iga_lgrd_fac_st",
+      "ldp_tco__iga_lgrd_fac_st"
+     ],
+     "xdf_title": "ldp_tco__iga_lgrd_fac_st",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x744F4",
+     "kind": "axis",
+     "size": 9,
+     "elem": 1,
+     "n": 8,
+     "code": [
+      "0x0AC744"
+     ],
+     "functions": [
+      "0x0AC2D8"
+     ],
+     "routines": [
+      "0D05B2"
+     ],
+     "covered_bytes": 7,
+     "xdf": [
+      "ldp_n_32__iga_maf_n",
+      "ldpm_n_32_54"
+     ],
+     "xdf_title": "ldpm_n_32_54",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=8"
+     ]
+    },
+    {
+     "file": "0x7450E",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0AD4E4"
+     ],
+     "functions": [
+      "0x0AD49E"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_maf_iga__iga_maf_n_is",
+      "ldp_n_32__iga_maf_n_toil_is"
+     ],
+     "xdf_title": "ldp_maf_iga__iga_maf_n_is",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x7456E",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x090710",
+      "0x0908AC",
+      "0x0B0EB2",
+      "0x0BBADE"
+     ],
+     "functions": [
+      "0x090000",
+      "0x0B0560",
+      "0x0BBA7A"
+     ],
+     "routines": [
+      "0D0002",
+      "0D0D96"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_tam__isapwm_accin",
+      "ldpm_pq_turb_sys_1"
+     ],
+     "xdf_title": "ldp_tam__isapwm_accin",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x74581",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0B060C",
+      "0x0B0684"
+     ],
+     "functions": [
+      "0x0B0560"
+     ],
+     "routines": [
+      "0D0888"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_toil__isapwm_add_pste",
+      "ldp_tq_conv_can__isapwm_add_tqco"
+     ],
+     "xdf_title": "ldp_toil__isapwm_add_pste",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x745A9",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x09F31E"
+     ],
+     "functions": [
+      "0x09F0AE"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_ecfpwm_ecf__isapwm_ecf_add",
+      "ldp_n_grd__isapwm_d_is"
+     ],
+     "xdf_title": "ldp_n_grd__isapwm_d_is",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x745B5",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0C35AE"
+     ],
+     "functions": [
+      "0x0C35A2"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_n_32__isapwm_hpa",
+      "ldp_n_dif_spi__isapwm_n_sp_add_s"
+     ],
+     "xdf_title": "ldp_n_32__isapwm_hpa",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x745C1",
+     "kind": "axis",
+     "size": 13,
+     "elem": 1,
+     "n": 12,
+     "code": [
+      "0x09B10E",
+      "0x09B164"
+     ],
+     "functions": [
+      "0x09AF9A"
+     ],
+     "routines": [
+      "0D0002"
+     ],
+     "covered_bytes": 11,
+     "xdf": [
+      "ldp_n_32__isapwm_n_sp_min",
+      "ldpm_n_32_3"
+     ],
+     "xdf_title": "ldp_n_32__isapwm_n_sp_min",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=12"
+     ]
+    },
+    {
+     "file": "0x745D8",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0B12A0"
+     ],
+     "functions": [
+      "0x0B123A"
+     ],
+     "routines": [
+      "0D0888"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_fac_amp__isapwm_sp_amp_cor_s",
+      "ldpm_n_32_11"
+     ],
+     "xdf_title": "ldpm_n_32_11",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x745E4",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0C3A86"
+     ],
+     "functions": [
+      "0x0C39B6"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_tia__isapwm_tia_add",
+      "ldpm_tia_1"
+     ],
+     "xdf_title": "ldp_tia__isapwm_tia_add",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x74600",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0B31C0",
+      "0x0B5A36",
+      "0x0D85B4"
+     ],
+     "functions": [
+      "0x0B2C92",
+      "0x0B57A6",
+      "0x0D8500"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_vs__isapwm_vs_at",
+      "ldpm_tmag_1"
+     ],
+     "xdf_title": "ldp_vs__isapwm_vs_at",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x7460C",
+     "kind": "axis",
+     "size": 6,
+     "elem": 1,
+     "n": 5,
+     "code": [
+      "0x0A0F80",
+      "0x0A1320",
+      "0x0DC1A2"
+     ],
+     "functions": [
+      "0x0A0F1C",
+      "0x0A1264",
+      "0x0DC17E"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "covered_bytes": 4,
+     "xdf": [
+      "ldp_vb__ivvthpwm"
+     ],
+     "xdf_title": "ldp_vb__ivvthpwm",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=5"
+     ]
+    },
+    {
+     "file": "0x74618",
+     "kind": "axis",
+     "size": 3,
+     "elem": 1,
+     "n": 2,
+     "code": [
+      "0x0DB8AE",
+      "0x0DBE70"
+     ],
+     "functions": [
+      "0x0DB854",
+      "0x0DBE4E"
+     ],
+     "routines": [
+      "0D0002"
+     ],
+     "xdf_title": "ldp_maf__lam_dif_max_cp",
+     "xdf_type": "table",
+     "xdf_shape": "5x1 e1",
+     "issues": [
+      "count xdf=5 code=2"
+     ]
+    },
+    {
+     "file": "0x7469F",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0AA534"
+     ],
+     "functions": [
+      "0x0AA3E4"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_n_32__maf_mmv_pu",
+      "ldpm_tco_24"
+     ],
+     "xdf_title": "ldpm_tco_24",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    }
+   ]
+  },
+  "430066_vs_430064_512K": {
+   "xdf": "Siemens_MS43_430064_512K.xdf",
+   "refs_from": "MS43_private_430066_512KB.bin",
+   "counts": {
+    "xdf_items": 3615,
+    "xdf_items_in_cal": 3615,
+    "code_refs_in_cal": 4283,
+    "code_refs_strong": 3694,
+    "uncovered": 269,
+    "uncovered_by_kind": {
+     "pointer-arg": 5,
+     "scalar": 196,
+     "dtc-code": 20,
+     "indexed": 4,
+     "axis": 14,
+     "curve": 17,
+     "map": 13
+    },
+    "uncovered_bytes": 1257,
+    "partially_covered": 393,
+    "mismatches": 196,
+    "xdf_unreferenced": 196,
+    "xdf_weak_only": 39
+   },
+   "byte_coverage": {
+    "cal_area": "0x70000-0x7FFFF",
+    "total": 65536,
+    "non_ff": 49231,
+    "xdf": {
+     "bytes": 44914,
+     "non_ff": 43896
+    },
+    "code": {
+     "bytes": 40516,
+     "non_ff": 39535
+    },
+    "xdf_and_code": {
+     "bytes": 37787,
+     "non_ff": 36886
+    },
+    "xdf_only": {
+     "bytes": 7127,
+     "non_ff": 7010
+    },
+    "code_only": {
+     "bytes": 2729,
+     "non_ff": 2649
+    },
+    "neither": {
+     "bytes": 17893,
+     "non_ff": 2686
+    },
+    "neither_but_weak_pointer": {
+     "bytes": 17,
+     "non_ff": 14
+    }
+   },
+   "uncovered_top": [
+    {
+     "file": "0x7C000",
+     "kind": "map",
+     "size": 128,
+     "elem": 2,
+     "nx": 8,
+     "ny": 8,
+     "code": [
+      "0x0DB92A"
+     ],
+     "functions": [
+      "0x0DB854"
+     ],
+     "routines": [
+      "0D0168"
+     ],
+     "neighbours": [
+      "ip_t_dly_tco_2_is_2__n__maf",
+      "ip_t_iga_ch__tco_st__km_ctr"
+     ],
+     "same_function_uses": [
+      "ip_fac_t_dly__tco__tco_st",
+      "ip_fac_tco_tqi__tco",
+      "ip_fac_thd_er_ch_2__iga_ch_2",
+      "ip_fac_thd_er_ch_3__iga_ch_3",
+      "ip_fac_thd_er_is__iga_mv_12",
+      "ip_fac_thd_er_is_diag__tco",
+      "ip_fac_ti_cat_var__tco",
+      "ip_fac_ti_map_wf__map"
+     ]
+    },
+    {
+     "file": "0x7C080",
+     "kind": "map",
+     "size": 128,
+     "elem": 2,
+     "nx": 8,
+     "ny": 8,
+     "code": [
+      "0x0DB94A"
+     ],
+     "functions": [
+      "0x0DB854"
+     ],
+     "routines": [
+      "0D0168"
+     ],
+     "neighbours": [
+      "ip_t_dly_tco_2_is_2__n__maf",
+      "ip_t_iga_ch__tco_st__km_ctr"
+     ],
+     "same_function_uses": [
+      "ip_fac_t_dly__tco__tco_st",
+      "ip_fac_tco_tqi__tco",
+      "ip_fac_thd_er_ch_2__iga_ch_2",
+      "ip_fac_thd_er_ch_3__iga_ch_3",
+      "ip_fac_thd_er_is__iga_mv_12",
+      "ip_fac_thd_er_is_diag__tco",
+      "ip_fac_ti_cat_var__tco",
+      "ip_fac_ti_map_wf__map"
+     ]
+    },
+    {
+     "file": "0x780E8",
+     "kind": "map",
+     "size": 80,
+     "elem": 1,
+     "nx": 8,
+     "ny": 10,
+     "code": [
+      "0x0C493C"
+     ],
+     "functions": [
+      "0x0C4114"
+     ],
+     "routines": [
+      "0D029A"
+     ],
+     "neighbours": [
+      "ip_sum_ign_mpl_st__tco",
+      "ip_t_dly_add_ivvt_adc_ex__toil"
+     ],
+     "same_function_uses": [
+      "c_fac_crlc_wall_inc_down_1",
+      "c_state_clu_amt_close",
+      "c_t_max_lam_ld",
+      "c_tps_sp_stop_max",
+      "c_tps_sp_tol",
+      "c_tq_loss_hpa",
+      "c_tqi_amt_can_lgrd_neg_diag",
+      "c_vls_tol_open_diag"
+     ]
+    },
+    {
+     "file": "0x7ED3A",
+     "kind": "map",
+     "size": 64,
+     "elem": 1,
+     "nx": 8,
+     "ny": 8,
+     "code": [
+      "0x0D3AEA"
+     ],
+     "functions": [
+      "0x0D3A3A"
+     ],
+     "routines": [
+      "0D029A"
+     ],
+     "neighbours": [
+      "ip_maf_max_isa_mon"
+     ],
+     "same_function_uses": [
+      "ip_pq_main_col_tq_mon"
+     ]
+    },
+    {
+     "file": "0x7ED7A",
+     "kind": "map",
+     "size": 64,
+     "elem": 1,
+     "nx": 8,
+     "ny": 8,
+     "code": [
+      "0x0D3ABC"
+     ],
+     "functions": [
+      "0x0D3A3A"
+     ],
+     "routines": [
+      "0D029A"
+     ],
+     "neighbours": [
+      "ip_maf_max_isa_mon"
+     ],
+     "same_function_uses": [
+      "ip_pq_main_col_tq_mon"
+     ]
+    },
+    {
+     "file": "0x7EDCA",
+     "kind": "map",
+     "size": 64,
+     "elem": 1,
+     "nx": 16,
+     "ny": 4,
+     "code": [
+      "0x0D24BE"
+     ],
+     "functions": [
+      "0x0D23AE"
+     ],
+     "routines": [
+      "0D029A"
+     ],
+     "neighbours": [
+      "ip_maf_max_isa_mon"
+     ],
+     "same_function_uses": [
+      "ip_iga_ref_mon",
+      "ip_maf_sub_mon",
+      "ip_tq_loss_mon",
+      "ip_tq_max_mon",
+      "ip_tqi_dif_max_mon"
+     ]
+    },
+    {
+     "file": "0x78494",
+     "kind": "map",
+     "size": 48,
+     "elem": 1,
+     "nx": 8,
+     "ny": 6,
+     "code": [
+      "0x098B3E"
+     ],
+     "functions": [
+      "0x0989F4"
+     ],
+     "routines": [
+      "0D029A"
+     ],
+     "neighbours": [
+      "ip_temp_fac_tam__tempmmvsubexxi",
+      "ip_temp_fac_toil__temp_sp_toil_d"
+     ],
+     "same_function_uses": [
+      "c_dew_wall",
+      "c_fac_ron_ad_hot",
+      "c_iga_knk_ad_max_ron",
+      "c_t_mis_min_puc",
+      "c_t_mtcpwm_close_act_max",
+      "c_t_puc_deacc_vs",
+      "c_tia_max_ect",
+      "c_tps_maf_dif_mmv_thd"
+     ]
+    },
+    {
+     "file": "0x7D214",
+     "kind": "map",
+     "size": 48,
+     "elem": 2,
+     "nx": 4,
+     "ny": 6,
+     "code": [
+      "0x0D65C6"
+     ],
+     "functions": [
+      "0x0D640A"
+     ],
+     "routines": [
+      "0D0168"
+     ],
+     "neighbours": [
+      "ip_ti_ad_cyl__vls_dif_val",
+      "ip_ti_amp_cor__fac_amp"
+     ],
+     "same_function_uses": [
+      "c_pvs_av_low_n",
+      "c_pvs_cor_bol_at",
+      "ip_fac_tia_tco__tco__tia",
+      "ip_fac_tia_tco_is__tco__tia",
+      "ip_mres_iga__fac_iga_mdres_pl__n",
+      "ip_mres_pvs__fac_pvs_mdres_pl__n",
+      "ip_n_sp_add_cha_cdn_bat__cha_cdn",
+      "ip_n_sp_add_cs__toil"
+     ]
+    },
+    {
+     "file": "0x764FF",
+     "kind": "map",
+     "size": 36,
+     "elem": 1,
+     "nx": 6,
+     "ny": 6,
+     "code": [
+      "0x0ABCC6"
+     ],
+     "functions": [
+      "0x0ABC42"
+     ],
+     "routines": [
+      "0D05B2"
+     ],
+     "neighbours": [
+      "ip_cycnr_dly_st_er__tco_st",
+      "ip_ectpwm_i__tco_dif"
+     ],
+     "same_function_uses": [
+      "c_cur_igc_dec",
+      "c_cur_igc_fac_max",
+      "c_cur_igc_fac_min",
+      "c_cur_igc_inc",
+      "c_hys_ini_ivvt",
+      "c_r_fac_max",
+      "ldp_tco_st__cycnr_dly_st_er",
+      "ldp_tco_st__dist"
+     ]
+    },
+    {
+     "file": "0x7D244",
+     "kind": "map",
+     "size": 32,
+     "elem": 2,
+     "nx": 4,
+     "ny": 4,
+     "code": [
+      "0x0A9A74"
+     ],
+     "functions": [
+      "0x0A9A00"
+     ],
+     "routines": [
+      "0D0168"
+     ],
+     "neighbours": [
+      "ip_ti_ad_cyl__vls_dif_val",
+      "ip_ti_amp_cor__fac_amp"
+     ],
+     "same_function_uses": [
+      "c_fac_temp_wall_ecf_down_1",
+      "ldp_cyc__ti_cr_cast",
+      "ldp_cyc__ti_cr_cst",
+      "ldp_fac_amp__ti_amp_cor",
+      "ldpm_maf_11"
+     ]
+    },
+    {
+     "file": "0x7EDBA",
+     "kind": "map",
+     "size": 16,
+     "elem": 1,
+     "nx": 4,
+     "ny": 4,
+     "code": [
+      "0x0D256E"
+     ],
+     "functions": [
+      "0x0D2518"
+     ],
+     "routines": [
+      "0D029A"
+     ],
+     "neighbours": [
+      "ip_maf_max_isa_mon"
+     ],
+     "same_function_uses": [
+      "ip_tq_loss_mon"
+     ]
+    },
+    {
+     "file": "0x74E3A",
+     "kind": "axis",
+     "size": 14,
+     "elem": 2,
+     "n": 6,
+     "code": [
+      "0x0A1620"
+     ],
+     "functions": [
+      "0x0A15D2"
+     ],
+     "routines": [
+      "0D0E22"
+     ],
+     "neighbours": [
+      "ldp_maf_kgh__fac_maf_2_cyl_lam",
+      "ldp_isapwm__fac_pq_isa"
+     ],
+     "same_function_uses": [
+      "c_abc_inc_knk",
+      "c_abc_inc_lsh_down",
+      "c_ac_neg_cru_ac",
+      "c_cur_cns",
+      "c_fac_crlc_wall_dec_down_2",
+      "c_isapwm_dyw_n_dif",
+      "c_t_dly_iga_tra",
+      "c_tps_sp_rst_chk"
+     ]
+    },
+    {
+     "file": "0x74E48",
+     "kind": "axis",
+     "size": 14,
+     "elem": 2,
+     "n": 6,
+     "code": [
+      "0x0A1642"
+     ],
+     "functions": [
+      "0x0A15D2"
+     ],
+     "routines": [
+      "0D0E22"
+     ],
+     "neighbours": [
+      "ldp_maf_kgh__fac_maf_2_cyl_lam",
+      "ldp_isapwm__fac_pq_isa"
+     ],
+     "same_function_uses": [
+      "c_abc_inc_knk",
+      "c_abc_inc_lsh_down",
+      "c_ac_neg_cru_ac",
+      "c_cur_cns",
+      "c_fac_crlc_wall_dec_down_2",
+      "c_isapwm_dyw_n_dif",
+      "c_t_dly_iga_tra",
+      "c_tps_sp_rst_chk"
+     ]
+    },
+    {
+     "file": "0x754CA",
+     "kind": "axis",
+     "size": 14,
+     "elem": 2,
+     "n": 6,
+     "code": [
+      "0x09349C"
+     ],
+     "functions": [
+      "0x093162"
+     ],
+     "routines": [
+      "0D0AC8"
+     ],
+     "neighbours": [
+      "ldpm_tqi_1",
+      "ldp_t_es__rest"
+     ],
+     "same_function_uses": [
+      "c_abc_max_sav",
+      "c_abc_max_spi",
+      "c_abc_max_t_seg_diag",
+      "c_accin_dly_5",
+      "c_acr_diag_n_max",
+      "c_acr_diag_set_is_max",
+      "c_acr_diag_set_is_min",
+      "c_amp_crlc"
+     ]
+    },
+    {
+     "file": "0x7EE0A",
+     "kind": "curve",
+     "size": 12,
+     "elem": 2,
+     "nx": 6,
+     "ny": 1,
+     "code": [
+      "0x0D3096"
+     ],
+     "functions": [
+      "0x0D2E70"
+     ],
+     "routines": [
+      "0D022A"
+     ],
+     "neighbours": [
+      "ip_maf_max_isa_mon"
+     ],
+     "same_function_uses": [
+      "ip_iga_ref_mon",
+      "ip_maf_max_isa_mon",
+      "ip_maf_sub_mmv_thd_mon",
+      "ip_maf_sub_mon",
+      "ip_pq_main_col_tq_mon",
+      "ip_tq_loss_mon",
+      "ip_tq_max_mon",
+      "ip_tqi_dif_max_mon"
+     ]
+    },
+    {
+     "file": "0x754B6",
+     "kind": "axis",
+     "size": 10,
+     "elem": 2,
+     "n": 4,
+     "code": [
+      "0x0BD30E"
+     ],
+     "functions": [
+      "0x0BD1FE"
+     ],
+     "routines": [
+      "0D0AC8"
+     ],
+     "neighbours": [
+      "ldpm_tqi_1",
+      "ldp_t_es__rest"
+     ],
+     "same_function_uses": [
+      "c_r_ls_open_down_min_diag",
+      "c_sum_cyc_min_diag",
+      "ip_pvs_cor_max_rpl_3__npvscor",
+      "ip_pvs_cor_max_rpl_4__npvscor",
+      "ip_pvs_cor_rpl_lgrd_1__npvscor",
+      "ip_pvs_cor_rpl_lgrd_2__npvscor",
+      "ip_pvs_tqi__n__tqi",
+      "ip_t_pvs_cor_rpl_4__npvscor"
+     ]
+    },
+    {
+     "file": "0x754C0",
+     "kind": "axis",
+     "size": 10,
+     "elem": 2,
+     "n": 4,
+     "code": [
+      "0x09C4EE"
+     ],
+     "functions": [
+      "0x09BE7E"
+     ],
+     "routines": [
+      "0D0114"
+     ],
+     "neighbours": [
+      "ldpm_tqi_1",
+      "ldp_t_es__rest"
+     ],
+     "same_function_uses": [
+      "c_abc_inc_t_seg_diag",
+      "c_abc_inc_tco",
+      "c_abc_inc_tout_amt_1",
+      "c_abc_inc_tout_asr_1",
+      "c_abc_inc_tps_1",
+      "c_abc_inc_tps_2",
+      "c_ac_neg_cru_deacc",
+      "c_ac_neg_cru_tip"
+     ]
+    },
+    {
+     "file": "0x74748",
+     "kind": "axis",
+     "size": 9,
+     "elem": 1,
+     "n": 8,
+     "code": [
+      "0x0BF450"
+     ],
+     "functions": [
+      "0x0BF442"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "neighbours": [
+      "ldpm_vls_down_1",
+      "ldp_ecfpwm_ecf__pow_loss_ecf"
+     ],
+     "same_function_uses": [
+      "c_n_perc_ecf_lgrd",
+      "c_pvs_av_bol_ssg",
+      "c_v_pvs_ofs_1",
+      "id_saf_kgh_diag_max__n__maf",
+      "ip_add_iga_dif__n_32",
+      "ip_amp_fac_mres__n__fac_pvs_mdres_pl",
+      "ip_amp_pl_mres__amp_mes__fac_pvs_mdres_pl",
+      "ip_pvs_cor_max_rpl_1__npvscor"
+     ]
+    },
+    {
+     "file": "0x76523",
+     "kind": "curve",
+     "size": 8,
+     "elem": 1,
+     "nx": 8,
+     "ny": 1,
+     "code": [
+      "0x0AAF78"
+     ],
+     "functions": [
+      "0x0AA3E4"
+     ],
+     "routines": [
+      "0D06D6"
+     ],
+     "neighbours": [
+      "ip_cycnr_dly_st_er__tco_st",
+      "ip_ectpwm_i__tco_dif"
+     ],
+     "same_function_uses": [
+      "c_conf_ef",
+      "c_cycnr_hys_puc",
+      "c_fac_temp_sub_wall_ivvt_fl_down",
+      "c_iga_dif_max_er",
+      "c_isapwm_accin_lgrd",
+      "c_isapwm_ad_min_isa",
+      "c_isapwm_i_max",
+      "c_isapwm_lgrd_ecf"
+     ]
+    },
+    {
+     "file": "0x78138",
+     "kind": "curve",
+     "size": 8,
+     "elem": 1,
+     "nx": 8,
+     "ny": 1,
+     "code": [
+      "0x0AD98A"
+     ],
+     "functions": [
+      "0x0AD91A"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_sum_ign_mpl_st__tco",
+      "ip_t_dly_add_ivvt_adc_ex__toil"
+     ],
+     "same_function_uses": [
+      "c_fac_cam_sp_in_isapwm_min",
+      "c_fac_cam_sp_pl_cat_var",
+      "c_sum_cyc_cam_ex_diag",
+      "c_toil_max_diag",
+      "c_toil_min_cyl_lam",
+      "c_tqi_amt_can_es",
+      "c_tqi_msr_ofs_mon2",
+      "ip_temp_fac_ti_dif_up__n__fac_ti"
+     ]
+    },
+    {
+     "file": "0x78260",
+     "kind": "curve",
+     "size": 8,
+     "elem": 1,
+     "nx": 8,
+     "ny": 1,
+     "code": [
+      "0x0C3C64"
+     ],
+     "functions": [
+      "0x0C39B6"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_t_on_dew_up__tam_dew",
+      "ip_t_sum_min_ivvt_adc_ex__n__toi"
+     ],
+     "same_function_uses": [
+      "id_iga_igc_mon2__idx",
+      "ip_fac_cam_sp_ex_is__tco__tco_st",
+      "ip_fac_cam_sp_ex_pl__tco__tco_st",
+      "ip_fac_cam_sp_in_is__tco__tco_st",
+      "ip_fac_cam_sp_in_pl__tco__tco_st",
+      "ip_fac_ctl_cc_cru_ac__t_ctl_cru",
+      "ip_fac_ctl_cc_cru_deacc__tctlcru",
+      "ip_fac_ctl_cru_ac__t_ctl_cru"
+     ]
+    },
+    {
+     "file": "0x78268",
+     "kind": "curve",
+     "size": 8,
+     "elem": 1,
+     "nx": 8,
+     "ny": 1,
+     "code": [
+      "0x0C3C34"
+     ],
+     "functions": [
+      "0x0C39B6"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_t_on_dew_up__tam_dew",
+      "ip_t_sum_min_ivvt_adc_ex__n__toi"
+     ],
+     "same_function_uses": [
+      "id_iga_igc_mon2__idx",
+      "ip_fac_cam_sp_ex_is__tco__tco_st",
+      "ip_fac_cam_sp_ex_pl__tco__tco_st",
+      "ip_fac_cam_sp_in_is__tco__tco_st",
+      "ip_fac_cam_sp_in_pl__tco__tco_st",
+      "ip_fac_ctl_cc_cru_ac__t_ctl_cru",
+      "ip_fac_ctl_cc_cru_deacc__tctlcru",
+      "ip_fac_ctl_cru_ac__t_ctl_cru"
+     ]
+    },
+    {
+     "file": "0x78280",
+     "kind": "curve",
+     "size": 8,
+     "elem": 1,
+     "nx": 8,
+     "ny": 1,
+     "code": [
+      "0x0C3C54"
+     ],
+     "functions": [
+      "0x0C39B6"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_t_on_dew_up__tam_dew",
+      "ip_t_sum_min_ivvt_adc_ex__n__toi"
+     ],
+     "same_function_uses": [
+      "id_iga_igc_mon2__idx",
+      "ip_fac_cam_sp_ex_is__tco__tco_st",
+      "ip_fac_cam_sp_ex_pl__tco__tco_st",
+      "ip_fac_cam_sp_in_is__tco__tco_st",
+      "ip_fac_cam_sp_in_pl__tco__tco_st",
+      "ip_fac_ctl_cc_cru_ac__t_ctl_cru",
+      "ip_fac_ctl_cc_cru_deacc__tctlcru",
+      "ip_fac_ctl_cru_ac__t_ctl_cru"
+     ]
+    },
+    {
+     "file": "0x78288",
+     "kind": "curve",
+     "size": 8,
+     "elem": 1,
+     "nx": 8,
+     "ny": 1,
+     "code": [
+      "0x0C3C44"
+     ],
+     "functions": [
+      "0x0C39B6"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_t_on_dew_up__tam_dew",
+      "ip_t_sum_min_ivvt_adc_ex__n__toi"
+     ],
+     "same_function_uses": [
+      "id_iga_igc_mon2__idx",
+      "ip_fac_cam_sp_ex_is__tco__tco_st",
+      "ip_fac_cam_sp_ex_pl__tco__tco_st",
+      "ip_fac_cam_sp_in_is__tco__tco_st",
+      "ip_fac_cam_sp_in_pl__tco__tco_st",
+      "ip_fac_ctl_cc_cru_ac__t_ctl_cru",
+      "ip_fac_ctl_cc_cru_deacc__tctlcru",
+      "ip_fac_ctl_cru_ac__t_ctl_cru"
+     ]
+    },
+    {
+     "file": "0x78290",
+     "kind": "curve",
+     "size": 8,
+     "elem": 1,
+     "nx": 8,
+     "ny": 1,
+     "code": [
+      "0x0B23FA"
+     ],
+     "functions": [
+      "0x0B2230"
+     ],
+     "routines": [
+      "0D06D6"
+     ],
+     "neighbours": [
+      "ip_t_on_dew_up__tam_dew",
+      "ip_t_sum_min_ivvt_adc_ex__n__toi"
+     ],
+     "same_function_uses": [
+      "c_isapwm_ad_min_isa",
+      "c_pvs_cor_max_rpl",
+      "c_pvs_grd_dly_er",
+      "c_t_cop_step_2",
+      "c_t_cru_asr_off",
+      "c_t_cru_esp_brake_off",
+      "c_t_tqi_lim",
+      "c_tam_min_tco_ex_plaus_diag"
+     ]
+    },
+    {
+     "file": "0x7C100",
+     "kind": "map",
+     "size": 8,
+     "elem": 2,
+     "nx": 2,
+     "ny": 2,
+     "code": [
+      "0x0DB8CA"
+     ],
+     "functions": [
+      "0x0DB854"
+     ],
+     "routines": [
+      "0D0168"
+     ],
+     "neighbours": [
+      "ip_t_dly_tco_2_is_2__n__maf",
+      "ip_t_iga_ch__tco_st__km_ctr"
+     ],
+     "same_function_uses": [
+      "ip_fac_t_dly__tco__tco_st",
+      "ip_fac_tco_tqi__tco",
+      "ip_fac_thd_er_ch_2__iga_ch_2",
+      "ip_fac_thd_er_ch_3__iga_ch_3",
+      "ip_fac_thd_er_is__iga_mv_12",
+      "ip_fac_thd_er_is_diag__tco",
+      "ip_fac_ti_cat_var__tco",
+      "ip_fac_ti_map_wf__map"
+     ]
+    },
+    {
+     "file": "0x7C108",
+     "kind": "map",
+     "size": 8,
+     "elem": 2,
+     "nx": 2,
+     "ny": 2,
+     "code": [
+      "0x0DB8EA"
+     ],
+     "functions": [
+      "0x0DB854"
+     ],
+     "routines": [
+      "0D0168"
+     ],
+     "neighbours": [
+      "ip_t_dly_tco_2_is_2__n__maf",
+      "ip_t_iga_ch__tco_st__km_ctr"
+     ],
+     "same_function_uses": [
+      "ip_fac_t_dly__tco__tco_st",
+      "ip_fac_tco_tqi__tco",
+      "ip_fac_thd_er_ch_2__iga_ch_2",
+      "ip_fac_thd_er_ch_3__iga_ch_3",
+      "ip_fac_thd_er_is__iga_mv_12",
+      "ip_fac_thd_er_is_diag__tco",
+      "ip_fac_ti_cat_var__tco",
+      "ip_fac_ti_map_wf__map"
+     ]
+    },
+    {
+     "file": "0x7482E",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0C2BAE"
+     ],
+     "functions": [
+      "0x0C2A58"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "neighbours": [
+      "ldpm_tam_dew_1",
+      "ldpm_fac_ti_dif_i_1"
+     ],
+     "same_function_uses": [
+      "c_abc_max_lsh_up",
+      "c_abc_max_tout_icl_2",
+      "c_acr_diag_ivvt_pos_ex_min",
+      "c_cam_dif_ad_max_knk",
+      "c_sum_p_sa_diag",
+      "c_t_dly_i_max",
+      "c_t_sawup_on_is",
+      "c_tco_tmot_sta"
+     ]
+    },
+    {
+     "file": "0x74835",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0976A6"
+     ],
+     "functions": [
+      "0x0970A4"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "neighbours": [
+      "ldpm_tam_dew_1",
+      "ldpm_fac_ti_dif_i_1"
+     ],
+     "same_function_uses": [
+      "c_dew_wall",
+      "c_fac_ron_ad_hot",
+      "c_ivvtpwm_adc_ex",
+      "c_ivvtpwm_adc_in",
+      "c_ivvtpwm_rtd_ex",
+      "c_ivvtpwm_rtd_in",
+      "c_lam_ctl_conf",
+      "c_lam_cycnr_max"
+     ]
+    },
+    {
+     "file": "0x74878",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0A9F82",
+      "0x0C9B3E",
+      "0x0D5CCC",
+      "0x0D5EEE"
+     ],
+     "functions": [
+      "0x0A9B6A",
+      "0x0C9B16",
+      "0x0D599C",
+      "0x0D5E96"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "neighbours": [
+      "ldpm_vs_17",
+      "ldp_n_32__thd_at_er"
+     ],
+     "same_function_uses": [
+      "c_abc_max_vcc_poti",
+      "c_abc_max_vdmtl",
+      "c_cam_op_in",
+      "c_cam_sp_dif_max",
+      "c_fac_crlc_inc_down_2",
+      "c_fac_crlc_wall_dec_down_1",
+      "c_fac_crlc_wall_dec_down_2",
+      "c_fac_crlc_wall_dec_puc_down_1"
+     ]
+    },
+    {
+     "file": "0x7487F",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0A9F98",
+      "0x0C9B54",
+      "0x0D5CE2",
+      "0x0D5F04"
+     ],
+     "functions": [
+      "0x0A9B6A",
+      "0x0C9B16",
+      "0x0D599C",
+      "0x0D5E96"
+     ],
+     "routines": [
+      "0D0002"
+     ],
+     "neighbours": [
+      "ldpm_vs_17",
+      "ldp_n_32__thd_at_er"
+     ],
+     "same_function_uses": [
+      "c_abc_max_vcc_poti",
+      "c_abc_max_vdmtl",
+      "c_cam_op_in",
+      "c_cam_sp_dif_max",
+      "c_fac_crlc_inc_down_2",
+      "c_fac_crlc_wall_dec_down_1",
+      "c_fac_crlc_wall_dec_down_2",
+      "c_fac_crlc_wall_dec_puc_down_1"
+     ]
+    },
+    {
+     "file": "0x75366",
+     "kind": "axis",
+     "size": 6,
+     "elem": 2,
+     "n": 2,
+     "code": [
+      "0x0B9FC8"
+     ],
+     "functions": [
+      "0x0B9F78"
+     ],
+     "routines": [
+      "0D0114"
+     ],
+     "neighbours": [
+      "ldp_vls_cat_o2_sum__o2_cat_int_m",
+      "ldp_mtc_sum__pq_main_col_tq"
+     ],
+     "same_function_uses": [
+      "c_state_clu_amt_crp",
+      "ip_pq_main_col_tq__n__tps_sum",
+      "ldp_cycnr__n_min_dif_er"
+     ]
+    },
+    {
+     "file": "0x764F4",
+     "kind": "curve",
+     "size": 6,
+     "elem": 1,
+     "nx": 6,
+     "ny": 1,
+     "code": [
+      "0x0B2912"
+     ],
+     "functions": [
+      "0x0B28BE"
+     ],
+     "routines": [
+      "0D0E22"
+     ],
+     "neighbours": [
+      "ip_cycnr_dly_st_er__tco_st",
+      "ip_ectpwm_i__tco_dif"
+     ],
+     "same_function_uses": [
+      "c_fac_dly_ivvt_hld",
+      "c_fac_iga_aj_2",
+      "c_fac_iga_aj_3",
+      "c_fac_ron_ad_hot",
+      "c_t_dly_i_min",
+      "c_vs_ac_min_cru",
+      "c_vs_dif_dly_cru_pos",
+      "ip_cppwm_max__n__maf"
+     ]
+    },
+    {
+     "file": "0x77E51",
+     "kind": "curve",
+     "size": 6,
+     "elem": 1,
+     "nx": 6,
+     "ny": 1,
+     "code": [
+      "0x0BD6AC"
+     ],
+     "functions": [
+      "0x0BD57C"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_soi_tco_1_is__n__ti",
+      "ip_soi_tco_1_pl__n__ti"
+     ],
+     "same_function_uses": [
+      "c_state_clu_amt_dft",
+      "c_sum_cycnr_min_diag",
+      "c_sum_p_sa_diag_1",
+      "c_t_err_wheel",
+      "c_t_is_ivvt_ch_2_red",
+      "c_tco_min_ch_3_cat_var",
+      "id_saf_kgh_diag_max__n__maf",
+      "ip_soi_tco_1_is__n__ti"
+     ]
+    },
+    {
+     "file": "0x78298",
+     "kind": "curve",
+     "size": 6,
+     "elem": 1,
+     "nx": 6,
+     "ny": 1,
+     "code": [
+      "0x0BB0AC"
+     ],
+     "functions": [
+      "0x0BB020"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_t_on_dew_up__tam_dew",
+      "ip_t_sum_min_ivvt_adc_ex__n__toi"
+     ],
+     "same_function_uses": [
+      "ldp_ftl__t_small_leak_test",
+      "ldpm_maf_12",
+      "ldpm_n_32_50",
+      "ldpm_toil_4"
+     ]
+    },
+    {
+     "file": "0x7829E",
+     "kind": "curve",
+     "size": 6,
+     "elem": 1,
+     "nx": 6,
+     "ny": 1,
+     "code": [
+      "0x0BB062"
+     ],
+     "functions": [
+      "0x0BB020"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_t_on_dew_up__tam_dew",
+      "ip_t_sum_min_ivvt_adc_ex__n__toi"
+     ],
+     "same_function_uses": [
+      "ldp_ftl__t_small_leak_test",
+      "ldpm_maf_12",
+      "ldpm_n_32_50",
+      "ldpm_toil_4"
+     ]
+    },
+    {
+     "file": "0x7ED34",
+     "kind": "curve",
+     "size": 6,
+     "elem": 1,
+     "nx": 6,
+     "ny": 1,
+     "code": [
+      "0x0D2180"
+     ],
+     "functions": [
+      "0x0D2088"
+     ],
+     "routines": [
+      "0D0262"
+     ],
+     "neighbours": [
+      "ip_maf_max_isa_mon"
+     ],
+     "same_function_uses": [
+      "ip_pq_main_col_tq_mon"
+     ]
+    },
+    {
+     "file": "0x743E9",
+     "kind": "axis",
+     "size": 5,
+     "elem": 1,
+     "n": 4,
+     "code": [
+      "0x0B6956",
+      "0x0B6994"
+     ],
+     "functions": [
+      "0x0B5C84"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "neighbours": [
+      "ldp_tco__fac_tco_tqi",
+      "ldp_tco__thd_er"
+     ],
+     "same_function_uses": [
+      "c_icl_3_cycnr_max",
+      "c_iga_knk_ad_max",
+      "c_isapwm_slow_pu_dec",
+      "c_n_dif_crlc",
+      "c_n_lam_dly_p_min",
+      "c_n_max_aj",
+      "c_n_max_amt_add",
+      "c_n_max_bol_st"
+     ]
+    },
+    {
+     "file": "0x7486E",
+     "kind": "axis",
+     "size": 5,
+     "elem": 1,
+     "n": 4,
+     "code": [
+      "0x0C5160",
+      "0x0C527E"
+     ],
+     "functions": [
+      "0x0C5030"
+     ],
+     "routines": [
+      "0D06D6"
+     ],
+     "neighbours": [
+      "ldpm_vs_17",
+      "ldp_n_32__thd_at_er"
+     ],
+     "same_function_uses": [
+      "c_n_perc_act_ecf",
+      "c_tam_min_hys_ect",
+      "ip_maf_min_diag_sa__fac_amp",
+      "ip_maf_min_er__n_32",
+      "ip_maf_min_knk__n__tco",
+      "ip_maf_min_knk_ron__n__tco",
+      "ip_maf_mmv_pu__n",
+      "ip_maf_tco_cor__tco"
+     ]
+    },
+    {
+     "file": "0x74873",
+     "kind": "axis",
+     "size": 5,
+     "elem": 1,
+     "n": 4,
+     "code": [
+      "0x0C5170",
+      "0x0C528E"
+     ],
+     "functions": [
+      "0x0C5030"
+     ],
+     "routines": [
+      "0D06D6"
+     ],
+     "neighbours": [
+      "ldpm_vs_17",
+      "ldp_n_32__thd_at_er"
+     ],
+     "same_function_uses": [
+      "c_n_perc_act_ecf",
+      "c_tam_min_hys_ect",
+      "ip_maf_min_diag_sa__fac_amp",
+      "ip_maf_min_er__n_32",
+      "ip_maf_min_knk__n__tco",
+      "ip_maf_min_knk_ron__n__tco",
+      "ip_maf_mmv_pu__n",
+      "ip_maf_tco_cor__tco"
+     ]
+    }
+   ],
+   "mismatches": [
+    {
+     "file": "0x7011C",
+     "kind": "scalar",
+     "size": 1,
+     "code": [
+      "0x0B5BB6",
+      "0x0B6B5C",
+      "0x0B6B82",
+      "0x0B6B98"
+     ],
+     "functions": [
+      "0x0B5B78",
+      "0x0B69DA"
+     ],
+     "xdf_title": "c_cycnr_ad_adc_knk",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e2",
+     "issues": [
+      "size xdf=2 code=1 (code reads only part)"
+     ]
+    },
+    {
+     "file": "0x7011E",
+     "kind": "scalar",
+     "size": 1,
+     "code": [
+      "0x0B5BBE",
+      "0x0B6B34",
+      "0x0B6B7A",
+      "0x0B6B90"
+     ],
+     "functions": [
+      "0x0B5B78",
+      "0x0B69DA"
+     ],
+     "xdf_title": "c_cycnr_ad_rtd_knk",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e2",
+     "issues": [
+      "size xdf=2 code=1 (code reads only part)"
+     ]
+    },
+    {
+     "file": "0x7084A",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0C7CC8"
+     ],
+     "functions": [
+      "0x0C6E68"
+     ],
+     "covered_bytes": 1,
+     "xdf": [
+      "c_t_dly_fuc_can_off"
+     ],
+     "xdf_title": "c_t_dly_fuc_can_off",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x7084C",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0AAF56"
+     ],
+     "functions": [
+      "0x0AA3E4"
+     ],
+     "covered_bytes": 1,
+     "xdf": [
+      "c_t_dly_fuc_can_on"
+     ],
+     "xdf_title": "c_t_dly_fuc_can_on",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x709F4",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09AA7C"
+     ],
+     "functions": [
+      "0x09A8BA"
+     ],
+     "xdf_title": "c_abc_inc_ad_mec_ref_ivvt",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x709F6",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0D3D2E"
+     ],
+     "functions": [
+      "0x0D3D00"
+     ],
+     "xdf_title": "c_abc_inc_bls",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x709F8",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0ADBB0"
+     ],
+     "functions": [
+      "0x0ADB96"
+     ],
+     "xdf_title": "c_abc_inc_cam_ex",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x709FA",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0C73FE"
+     ],
+     "functions": [
+      "0x0C6E68"
+     ],
+     "xdf_title": "c_abc_inc_cps",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A04",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09ED68",
+      "0x09EE28",
+      "0x09EEB2"
+     ],
+     "functions": [
+      "0x09EC24"
+     ],
+     "xdf_title": "c_abc_inc_isa_1",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A06",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09ED72",
+      "0x09ED9E",
+      "0x09EE08",
+      "0x09EE30",
+      "0x09EE8A",
+      "0x09EEAA"
+     ],
+     "functions": [
+      "0x09EC24"
+     ],
+     "xdf_title": "c_abc_inc_iv",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A08",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0A17D8",
+      "0x0A182A"
+     ],
+     "functions": [
+      "0x0A15D2"
+     ],
+     "xdf_title": "c_abc_inc_knk",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A0A",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09EA7A",
+      "0x09EA94",
+      "0x09EB28",
+      "0x09EB64",
+      "0x09EBD6",
+      "0x09EC12"
+     ],
+     "functions": [
+      "0x09E80C"
+     ],
+     "xdf_title": "c_abc_inc_lsh_up",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A0C",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09EA70",
+      "0x09EB14",
+      "0x09EB5C",
+      "0x09EBC2",
+      "0x09EC0A"
+     ],
+     "functions": [
+      "0x09E80C"
+     ],
+     "xdf_title": "c_abc_inc_msw_2",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A1A",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09C516",
+      "0x09C530",
+      "0x09C540"
+     ],
+     "functions": [
+      "0x09BE7E"
+     ],
+     "xdf_title": "c_abc_inc_t_seg_diag",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A1C",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0AFF04",
+      "0x0DD13C",
+      "0x0DD170",
+      "0x0DD214"
+     ],
+     "functions": [
+      "0x0AFECE",
+      "0x0DD128"
+     ],
+     "xdf_title": "c_abc_inc_tco_ex",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A1E",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0D4B12"
+     ],
+     "functions": [
+      "0x0D43F4"
+     ],
+     "xdf_title": "c_abc_inc_tia",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A20",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09C61C",
+      "0x09C648"
+     ],
+     "functions": [
+      "0x09BE7E"
+     ],
+     "xdf_title": "c_abc_inc_tout_amt_1",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A22",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0DD35A"
+     ],
+     "functions": [
+      "0x0DD128"
+     ],
+     "xdf_title": "c_abc_inc_tout_asr_3",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A24",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0BC7C2",
+      "0x0BC808"
+     ],
+     "functions": [
+      "0x0BC5DA"
+     ],
+     "xdf_title": "c_abc_inc_tout_icl_2",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A26",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0BC6FE",
+      "0x0BC74C"
+     ],
+     "functions": [
+      "0x0BC5DA"
+     ],
+     "xdf_title": "c_abc_inc_tout_imob",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A28",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09BAFC",
+      "0x09BB16",
+      "0x09C026",
+      "0x09C02C",
+      "0x09C0EA",
+      "0x09C0F0"
+     ],
+     "functions": [
+      "0x09B3FC",
+      "0x09BE7E"
+     ],
+     "xdf_title": "c_abc_inc_tps_1",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A2A",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0D8F72"
+     ],
+     "functions": [
+      "0x0D8F4C"
+     ],
+     "xdf_title": "c_abc_inc_tps_ad_bol",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A2C",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09B826"
+     ],
+     "functions": [
+      "0x09B3FC"
+     ],
+     "xdf_title": "c_abc_inc_tqi_av_mon2",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A2E",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x09BDA6",
+      "0x09BDAC"
+     ],
+     "functions": [
+      "0x09BD2C"
+     ],
+     "xdf_title": "c_abc_inc_vcc_poti",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A30",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0AFF84"
+     ],
+     "functions": [
+      "0x0AFECE"
+     ],
+     "xdf_title": "c_abc_inc_vim",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A34",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x092734",
+      "0x0997EA"
+     ],
+     "functions": [
+      "0x09229A",
+      "0x09965C"
+     ],
+     "xdf_title": "c_abc_inc_vls_up",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A36",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0D7908"
+     ],
+     "functions": [
+      "0x0D6ACC"
+     ],
+     "xdf_title": "c_abc_max_amp",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70A38",
+     "kind": "scalar",
+     "size": 2,
+     "code": [
+      "0x0D78F6"
+     ],
+     "functions": [
+      "0x0D6ACC"
+     ],
+     "xdf_title": "c_abc_max_cam",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e1",
+     "issues": [
+      "size xdf=1 code=2 (code reads more)"
+     ]
+    },
+    {
+     "file": "0x70DF6",
+     "kind": "scalar",
+     "size": 1,
+     "code": [
+      "0x09D56C",
+      "0x09D742",
+      "0x09D898",
+      "0x09D8FA"
+     ],
+     "functions": [
+      "0x09D342",
+      "0x09D63E",
+      "0x09D872",
+      "0x09D8BE"
+     ],
+     "xdf_title": "c_isapwm_vs_i_min_is",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e2",
+     "issues": [
+      "size xdf=2 code=1 (code reads only part)"
+     ]
+    },
+    {
+     "file": "0x70E3C",
+     "kind": "scalar",
+     "size": 1,
+     "code": [
+      "0x0DC880"
+     ],
+     "functions": [
+      "0x0DC7A0"
+     ],
+     "xdf_title": "c_t_dly_i_max",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e4",
+     "issues": [
+      "size xdf=4 code=1 (code reads only part)"
+     ]
+    },
+    {
+     "file": "0x70E40",
+     "kind": "scalar",
+     "size": 1,
+     "code": [
+      "0x0D5C82",
+      "0x0D5C90",
+      "0x0D5EB8",
+      "0x0D5EC6"
+     ],
+     "functions": [
+      "0x0D599C",
+      "0x0D5E96"
+     ],
+     "xdf_title": "c_t_dly_i_min",
+     "xdf_type": "constant",
+     "xdf_shape": "1x1 e4",
+     "issues": [
+      "size xdf=4 code=1 (code reads only part)"
+     ]
+    },
+    {
+     "file": "0x742A9",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0DDF8A",
+      "0x0DDFD2",
+      "0x0DE022",
+      "0x0DE15C",
+      "0x0DE172"
+     ],
+     "functions": [
+      "0x0DDF78",
+      "0x0DDFBC",
+      "0x0DE00C",
+      "0x0DE05C"
+     ],
+     "routines": [
+      "0D0B4A"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_ecfpwm_ecf__cur_cnf_ecf"
+     ],
+     "xdf_title": "ldp_ecfpwm_ecf__cur_cnf_ecf",
+     "xdf_type": "table",
+     "xdf_shape": "5x1 e1",
+     "issues": [
+      "count xdf=5 code=6"
+     ]
+    },
+    {
+     "file": "0x742B0",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0DDF8A",
+      "0x0DDFD2",
+      "0x0DE022",
+      "0x0DE15C",
+      "0x0DE172"
+     ],
+     "functions": [
+      "0x0DDF78",
+      "0x0DDFBC",
+      "0x0DE00C",
+      "0x0DE05C"
+     ],
+     "routines": [
+      "0D0B4A"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_n_32__cur_igc_sp",
+      "ldp_toil__cur_cns_st"
+     ],
+     "xdf_title": "ldp_toil__cur_cns_st",
+     "xdf_type": "table",
+     "xdf_shape": "4x1 e1",
+     "issues": [
+      "count xdf=4 code=6"
+     ]
+    },
+    {
+     "file": "0x742C2",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0ABCC6"
+     ],
+     "functions": [
+      "0x0ABC42"
+     ],
+     "routines": [
+      "0D05B2"
+     ],
+     "xdf_title": "ldp_tco_st__cycnr_dly_st_er",
+     "xdf_type": "table",
+     "xdf_shape": "8x1 e1",
+     "issues": [
+      "count xdf=8 code=6"
+     ]
+    },
+    {
+     "file": "0x74321",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0C48A4"
+     ],
+     "functions": [
+      "0x0C4114"
+     ],
+     "routines": [
+      "0D05B2"
+     ],
+     "xdf_title": "ldpm_tco_3",
+     "xdf_type": "table",
+     "xdf_shape": "8x1 e1",
+     "issues": [
+      "count xdf=8 code=6"
+     ]
+    },
+    {
+     "file": "0x74357",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0D707A"
+     ],
+     "functions": [
+      "0x0D6ACC"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "xdf_title": "ldpm_tco_6",
+     "xdf_type": "table",
+     "xdf_shape": "8x1 e1",
+     "issues": [
+      "count xdf=8 code=6"
+     ]
+    },
+    {
+     "file": "0x7436E",
+     "kind": "axis",
+     "size": 9,
+     "elem": 1,
+     "n": 8,
+     "code": [
+      "0x0902CE",
+      "0x090C94",
+      "0x090CB0"
+     ],
+     "functions": [
+      "0x090000"
+     ],
+     "routines": [
+      "0D0D96"
+     ],
+     "covered_bytes": 7,
+     "xdf": [
+      "ldp_fac_ron__fac_iga_tra",
+      "ldp_vs__fac_iga_tra_gear"
+     ],
+     "xdf_title": "ldp_fac_ron__fac_iga_tra",
+     "xdf_type": "table",
+     "xdf_shape": "3x1 e1",
+     "issues": [
+      "count xdf=3 code=8"
+     ]
+    },
+    {
+     "file": "0x74395",
+     "kind": "axis",
+     "size": 7,
+     "elem": 1,
+     "n": 6,
+     "code": [
+      "0x0B3C3E"
+     ],
+     "functions": [
+      "0x0B2C92"
+     ],
+     "routines": [
+      "0D05B2"
+     ],
+     "covered_bytes": 5,
+     "xdf": [
+      "ldp_tia__fac_knk_diag",
+      "ldp_vb__fac_ivvtpwm_vb"
+     ],
+     "xdf_title": "ldp_vb__fac_ivvtpwm_vb",
+     "xdf_type": "table",
+     "xdf_shape": "3x1 e1",
+     "issues": [
+      "count xdf=3 code=6"
+     ]
+    },
+    {
+     "file": "0x743A3",
+     "kind": "axis",
+     "size": 4,
+     "elem": 1,
+     "n": 3,
+     "code": [
+      "0x0B31A0",
+      "0x0D858C"
+     ],
+     "functions": [
+      "0x0B2C92",
+      "0x0D8500"
+     ],
+     "routines": [
+      "0D0060"
+     ],
+     "xdf_title": "ldpm_maf_4",
+     "xdf_type": "table",
+     "xdf_shape": "8x1 e1",
+     "issues": [
+      "count xdf=8 code=3"
+     ]
+    },
+    {
+     "file": "0x743AC",
+     "kind": "axis",
+     "size": 5,
+     "elem": 1,
+     "n": 4,
+     "code": [
+      "0x0C3A66"
+     ],
+     "functions": [
+      "0x0C39B6"
+     ],
+     "routines": [
+      "0D0002"
+     ],
+     "covered_bytes": 3,
+     "xdf": [
+      "ldp_tco__fac_lam_pu"
+     ],
+     "xdf_title": "ldp_tco__fac_lam_pu",
+     "xdf_type": "table",
+     "xdf_shape": "3x1 e1",
+     "issues": [
+      "count xdf=3 code=4"
+     ]
+    }
+   ]
+  }
+ }
+}

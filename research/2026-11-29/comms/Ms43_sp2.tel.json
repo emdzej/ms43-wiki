@@ -1,0 +1,126 @@
+{
+ "INITIALISIERUNG": {
+  "sent": [],
+  "origins": []
+ },
+ "INFO": {
+  "sent": [],
+  "origins": []
+ },
+ "IDENT": {
+  "sent": [
+   "12 04 00"
+  ],
+  "origins": [
+   "12 04 00"
+  ]
+ },
+ "STATUS_MAX_EINGRIFF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_MAX_ZEITEINGRIFF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_ANZAHL_EINGRIFFE": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_MOTORDREHZAHL_EINGRIFF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_MOTORTEMP_EINGRIFF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_PEDALWERT_EINGRIFF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_DK_WERT_EINGRIFF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LL_STELLER_EINGRIFF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LMM_MASSE_EINGRIFF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_LUFTDRUCK_EINGRIFF": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_FUSSHEBELFEHLBETAETIGUNG": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_MAX_UEBERDREHZAHL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_BETRIEB_UEBERDREHZAHL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "STATUS_ZAEHLER_UEBERDREHZAHL": {
+  "sent": [
+   "?"
+  ],
+  "origins": []
+ },
+ "MOMENTEN_EINGRIFF_LOESCHEN": {
+  "sent": [
+   "12 04 44"
+  ],
+  "origins": [
+   "12 04 44"
+  ]
+ },
+ "FUSSHEBELFEHLBEDIENUNG_LOESCHEN": {
+  "sent": [
+   "12 05 44 02"
+  ],
+  "origins": [
+   "12 05 44 02"
+  ]
+ },
+ "DIAGNOSE_ENDE": {
+  "sent": [
+   "12 04 9F"
+  ],
+  "origins": [
+   "12 04 9F"
+  ]
+ }
+}

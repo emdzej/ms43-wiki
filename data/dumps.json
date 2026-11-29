@@ -1,0 +1,836 @@
+{
+ "generated": "2026-11-29",
+ "tool": "tools/ms43_checksum.py",
+ "dumps": [
+  {
+   "file": "MS43_private_430066_512KB-JMGF-tunex.bin",
+   "size": 524288,
+   "md5": "e880e28e6daf8921050b85ed88fd3551",
+   "sha256": "b2769d71891a87d54e10a57d4aa78b3bc6ce5f6cc2ccb9e9a4c89bf939688454",
+   "format": "512 KB full flash",
+   "same_as": [
+    "MS43_private_430066_512KB-JMGF.bin"
+   ],
+   "sw": "430066",
+   "cal_ident": "c666f52843006601",
+   "cal_dataset": "ca430066.DAT",
+   "checksums": {
+    "Boot": {
+     "at": "0x03C24",
+     "stored": "0xC6D5",
+     "computed": "0xC6D5",
+     "ok": true,
+     "ranges": [
+      [
+       "0x00000",
+       "0x0308D"
+      ]
+     ]
+    },
+    "Boot block (add)": {
+     "at": "0x0BFF8",
+     "stored": "0x12335EC6",
+     "computed": "0x12335EC6",
+     "ok": true,
+     "ranges": [
+      [
+       "0x08000",
+       "0x0BFF8"
+      ]
+     ]
+    },
+    "Program": {
+     "at": "0x6FDE0",
+     "stored": "0xA2ED",
+     "computed": "0xA2ED",
+     "ok": true,
+     "ranges": [
+      [
+       "0x10000",
+       "0x1FFFF"
+      ],
+      [
+       "0x20000",
+       "0x2FFFD"
+      ],
+      [
+       "0x30000",
+       "0x3FBC5"
+      ],
+      [
+       "0x40000",
+       "0x4A7F3"
+      ],
+      [
+       "0x50000",
+       "0x5FFFF"
+      ],
+      [
+       "0x60000",
+       "0x6EFFF"
+      ]
+     ]
+    },
+    "Calibration": {
+     "at": "0x73FE0",
+     "stored": "0xEA53",
+     "computed": "0xEA53",
+     "ok": true,
+     "ranges": [
+      [
+       "0x70000",
+       "0x72FFF"
+      ],
+      [
+       "0x74000",
+       "0x7EE17"
+      ]
+     ]
+    },
+    "Program (add)": {
+     "at": "0x6FDAE",
+     "stored": "0xB3D92978",
+     "computed": "0xB3D92978",
+     "ok": true,
+     "ranges": [
+      [
+       "0x50000",
+       "0x53BF8"
+      ],
+      [
+       "0x6E86E",
+       "0x6E870"
+      ]
+     ]
+    },
+    "Calibration (add)": {
+     "at": "0x72FFC",
+     "stored": "0xA6202B49",
+     "computed": "0xA6202B49",
+     "ok": true,
+     "ranges": [
+      [
+       "0x712CC",
+       "0x7131C"
+      ],
+      [
+       "0x7EB94",
+       "0x7EE16"
+      ]
+     ]
+    }
+   },
+   "note": "Byte-identical to the -JMGF image (same MD5). Despite the name, no calibration change.",
+   "checksums_valid": true,
+   "program_ident": "432810104300666577355116--111430536601111430536601111430536601",
+   "hw_numbers_program": "7545150754515075451507545150754515075451501915608101",
+   "boot_factory_ident": "5WK90026--0944310553MS43041043221715426577357604a-6577355116--",
+   "boot_part_ident": "6577355201----111430531114305311143053",
+   "boot_block_ident_0x3F50": "6577355404--",
+   "boot_block2_ident_0x869A": "6577355404--",
+   "isn_area_0x3ED4": "present (redacted)",
+   "uif_slots_used": [
+    1
+   ],
+   "uif1_sw_byte": "0x66"
+  },
+  {
+   "file": "MS43_private_430066_512KB-JMGF.bin",
+   "size": 524288,
+   "md5": "e880e28e6daf8921050b85ed88fd3551",
+   "sha256": "b2769d71891a87d54e10a57d4aa78b3bc6ce5f6cc2ccb9e9a4c89bf939688454",
+   "format": "512 KB full flash",
+   "same_as": [
+    "MS43_private_430066_512KB-JMGF-tunex.bin"
+   ],
+   "sw": "430066",
+   "cal_ident": "c666f52843006601",
+   "cal_dataset": "ca430066.DAT",
+   "checksums": {
+    "Boot": {
+     "at": "0x03C24",
+     "stored": "0xC6D5",
+     "computed": "0xC6D5",
+     "ok": true,
+     "ranges": [
+      [
+       "0x00000",
+       "0x0308D"
+      ]
+     ]
+    },
+    "Boot block (add)": {
+     "at": "0x0BFF8",
+     "stored": "0x12335EC6",
+     "computed": "0x12335EC6",
+     "ok": true,
+     "ranges": [
+      [
+       "0x08000",
+       "0x0BFF8"
+      ]
+     ]
+    },
+    "Program": {
+     "at": "0x6FDE0",
+     "stored": "0xA2ED",
+     "computed": "0xA2ED",
+     "ok": true,
+     "ranges": [
+      [
+       "0x10000",
+       "0x1FFFF"
+      ],
+      [
+       "0x20000",
+       "0x2FFFD"
+      ],
+      [
+       "0x30000",
+       "0x3FBC5"
+      ],
+      [
+       "0x40000",
+       "0x4A7F3"
+      ],
+      [
+       "0x50000",
+       "0x5FFFF"
+      ],
+      [
+       "0x60000",
+       "0x6EFFF"
+      ]
+     ]
+    },
+    "Calibration": {
+     "at": "0x73FE0",
+     "stored": "0xEA53",
+     "computed": "0xEA53",
+     "ok": true,
+     "ranges": [
+      [
+       "0x70000",
+       "0x72FFF"
+      ],
+      [
+       "0x74000",
+       "0x7EE17"
+      ]
+     ]
+    },
+    "Program (add)": {
+     "at": "0x6FDAE",
+     "stored": "0xB3D92978",
+     "computed": "0xB3D92978",
+     "ok": true,
+     "ranges": [
+      [
+       "0x50000",
+       "0x53BF8"
+      ],
+      [
+       "0x6E86E",
+       "0x6E870"
+      ]
+     ]
+    },
+    "Calibration (add)": {
+     "at": "0x72FFC",
+     "stored": "0xA6202B49",
+     "computed": "0xA6202B49",
+     "ok": true,
+     "ranges": [
+      [
+       "0x712CC",
+       "0x7131C"
+      ],
+      [
+       "0x7EB94",
+       "0x7EE16"
+      ]
+     ]
+    }
+   },
+   "note": "Owner's 430066 image with boot-sector edits only (664 bytes in 0x3C6E-0x3F63): UIF slots 2-14 erased, 0x3F00-0x3F1F filled with an FFFE pattern, 'REGENSBU' written at 0x3F20 and '6577355404--' + 8 bytes at 0x3F50. Program and calibration byte-identical to the base read. All checksums unchanged.",
+   "checksums_valid": true,
+   "program_ident": "432810104300666577355116--111430536601111430536601111430536601",
+   "hw_numbers_program": "7545150754515075451507545150754515075451501915608101",
+   "boot_factory_ident": "5WK90026--0944310553MS43041043221715426577357604a-6577355116--",
+   "boot_part_ident": "6577355201----111430531114305311143053",
+   "boot_block_ident_0x3F50": "6577355404--",
+   "boot_block2_ident_0x869A": "6577355404--",
+   "isn_area_0x3ED4": "present (redacted)",
+   "uif_slots_used": [
+    1
+   ],
+   "uif1_sw_byte": "0x66"
+  },
+  {
+   "file": "MS43_private_430066_512KB.bin",
+   "size": 524288,
+   "md5": "6abdf9564886682534e2ef09b12861ea",
+   "sha256": "87e662335dd37fa926daa30ab5dfe3682560f06a7c64b064b5ccc9469a7fc045",
+   "format": "512 KB full flash",
+   "same_as": [],
+   "sw": "430066",
+   "cal_ident": "c666f52843006601",
+   "cal_dataset": "ca430066.DAT",
+   "checksums": {
+    "Boot": {
+     "at": "0x03C24",
+     "stored": "0xC6D5",
+     "computed": "0xC6D5",
+     "ok": true,
+     "ranges": [
+      [
+       "0x00000",
+       "0x0308D"
+      ]
+     ]
+    },
+    "Boot block (add)": {
+     "at": "0x0BFF8",
+     "stored": "0x12335EC6",
+     "computed": "0x12335EC6",
+     "ok": true,
+     "ranges": [
+      [
+       "0x08000",
+       "0x0BFF8"
+      ]
+     ]
+    },
+    "Program": {
+     "at": "0x6FDE0",
+     "stored": "0xA2ED",
+     "computed": "0xA2ED",
+     "ok": true,
+     "ranges": [
+      [
+       "0x10000",
+       "0x1FFFF"
+      ],
+      [
+       "0x20000",
+       "0x2FFFD"
+      ],
+      [
+       "0x30000",
+       "0x3FBC5"
+      ],
+      [
+       "0x40000",
+       "0x4A7F3"
+      ],
+      [
+       "0x50000",
+       "0x5FFFF"
+      ],
+      [
+       "0x60000",
+       "0x6EFFF"
+      ]
+     ]
+    },
+    "Calibration": {
+     "at": "0x73FE0",
+     "stored": "0xEA53",
+     "computed": "0xEA53",
+     "ok": true,
+     "ranges": [
+      [
+       "0x70000",
+       "0x72FFF"
+      ],
+      [
+       "0x74000",
+       "0x7EE17"
+      ]
+     ]
+    },
+    "Program (add)": {
+     "at": "0x6FDAE",
+     "stored": "0xB3D92978",
+     "computed": "0xB3D92978",
+     "ok": true,
+     "ranges": [
+      [
+       "0x50000",
+       "0x53BF8"
+      ],
+      [
+       "0x6E86E",
+       "0x6E870"
+      ]
+     ]
+    },
+    "Calibration (add)": {
+     "at": "0x72FFC",
+     "stored": "0xA6202B49",
+     "computed": "0xA6202B49",
+     "ok": true,
+     "ranges": [
+      [
+       "0x712CC",
+       "0x7131C"
+      ],
+      [
+       "0x7EB94",
+       "0x7EE16"
+      ]
+     ]
+    }
+   },
+   "note": "Owner's ECU, 430066, full read. Only dump with an ISN (0x3ED4). Boot ident block 0x3F20-0x3F63 is erased apart from the date string at 0x3F64.",
+   "checksums_valid": true,
+   "program_ident": "432810104300666577355116--111430536601111430536601111430536601",
+   "hw_numbers_program": "7545150754515075451507545150754515075451501915608101",
+   "boot_factory_ident": "5WK90026--0944310553MS43041043221715426577357604a-6577355116--",
+   "boot_part_ident": "6577355201----111430531114305311143053",
+   "boot_block_ident_0x3F50": "............",
+   "boot_block2_ident_0x869A": "6577355404--",
+   "isn_area_0x3ED4": "present (redacted)",
+   "uif_slots_used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "uif1_sw_byte": "0x66"
+  },
+  {
+   "file": "MS43_private_430066_64KB.bin",
+   "size": 65536,
+   "md5": "ee0064a0fc91be10e39f0702ffd77edb",
+   "sha256": "70c94f8b2b0285bbfdfaac226ac2fbe90fcc3d079d3937dd008e42da9c9fcfa8",
+   "format": "64 KB calibration (file 0 = flash 0x70000)",
+   "same_as": [
+    "MS43_calibration.bin",
+    "test.bin"
+   ],
+   "sw": "430066",
+   "cal_ident": "c666f52843006601",
+   "cal_dataset": "ca430066.DAT",
+   "checksums": {
+    "Calibration": {
+     "at": "0x73FE0",
+     "stored": "0xEA53",
+     "computed": "0xEA53",
+     "ok": true,
+     "ranges": [
+      [
+       "0x70000",
+       "0x72FFF"
+      ],
+      [
+       "0x74000",
+       "0x7EE17"
+      ]
+     ]
+    },
+    "Calibration (add)": {
+     "at": "0x72FFC",
+     "stored": "0xA6202B49",
+     "computed": "0xA6202B49",
+     "ok": true,
+     "ranges": [
+      [
+       "0x712CC",
+       "0x7131C"
+      ],
+      [
+       "0x7EB94",
+       "0x7EE16"
+      ]
+     ]
+    }
+   },
+   "note": "64 KB calibration of the owner's ECU; equals 0x70000-0x7FFFF of the 430066 512 KB read byte for byte.",
+   "checksums_valid": true
+  },
+  {
+   "file": "MS43_private_430069_CC.512KB.bin",
+   "size": 524288,
+   "md5": "9773254ec48e4e80b7e4cbab83146bd4",
+   "sha256": "acad345103e378553962bbd6f085b8a237b8f9daed84329c27f1c93a79605188",
+   "format": "512 KB full flash",
+   "same_as": [],
+   "sw": "430069",
+   "cal_ident": "C769751843006901",
+   "cal_dataset": "ca430069.DAT",
+   "checksums": {
+    "Boot": {
+     "at": "0x03C24",
+     "stored": "0xC6D5",
+     "computed": "0xC6D5",
+     "ok": true,
+     "ranges": [
+      [
+       "0x00000",
+       "0x0308D"
+      ]
+     ]
+    },
+    "Boot block (add)": {
+     "at": "0x0BFF8",
+     "stored": "0x120619E5",
+     "computed": "0x120619E5",
+     "ok": true,
+     "ranges": [
+      [
+       "0x08000",
+       "0x0BFF8"
+      ]
+     ]
+    },
+    "Program": {
+     "at": "0x6FDE0",
+     "stored": "0x727E",
+     "computed": "0x727E",
+     "ok": true,
+     "ranges": [
+      [
+       "0x10000",
+       "0x1FFFF"
+      ],
+      [
+       "0x20000",
+       "0x2FFFB"
+      ],
+      [
+       "0x30000",
+       "0x3FCB9"
+      ],
+      [
+       "0x40000",
+       "0x4A8CB"
+      ],
+      [
+       "0x50000",
+       "0x5FFF7"
+      ],
+      [
+       "0x60000",
+       "0x6EFFF"
+      ]
+     ]
+    },
+    "Calibration": {
+     "at": "0x73FE0",
+     "stored": "0x5ADF",
+     "computed": "0x5ADF",
+     "ok": true,
+     "ranges": [
+      [
+       "0x70000",
+       "0x72FFF"
+      ],
+      [
+       "0x74000",
+       "0x7EE17"
+      ]
+     ]
+    },
+    "Program (add)": {
+     "at": "0x6FDAE",
+     "stored": "0xB3DAAD17",
+     "computed": "0xB3DAAD17",
+     "ok": true,
+     "ranges": [
+      [
+       "0x50000",
+       "0x53BF8"
+      ],
+      [
+       "0x6E876",
+       "0x6E878"
+      ]
+     ]
+    },
+    "Calibration (add)": {
+     "at": "0x72FFC",
+     "stored": "0xA6202B49",
+     "computed": "0xA6202B49",
+     "ok": true,
+     "ranges": [
+      [
+       "0x712C6",
+       "0x71316"
+      ],
+      [
+       "0x7EB94",
+       "0x7EE16"
+      ]
+     ]
+    }
+   },
+   "note": "Stock 430069 with UIF slots 2-14 (0x3C6E-0x3EA2) erased to FF. Program, calibration and every other byte identical to the stock 430069 image, including the donor ECU boot-sector idents (5WK90027) and the erased ISN area. Not a tune.",
+   "checksums_valid": true,
+   "program_ident": "432900104300696577355117--111430536901111430536901111430536901",
+   "hw_numbers_program": "7551615755161575516157551615755161575516151915609001",
+   "boot_factory_ident": "5WK90027--0102341359MS43000624141549126577357601f-6577355105--",
+   "boot_part_ident": "6577355201----111430531114305311143053",
+   "boot_block_ident_0x3F50": "6577355402--",
+   "boot_block2_ident_0x869A": "6577355402--",
+   "isn_area_0x3ED4": "erased",
+   "uif_slots_used": [
+    1
+   ],
+   "uif1_sw_byte": "0x69"
+  },
+  {
+   "file": "MS43_calibration.bin",
+   "size": 65536,
+   "md5": "ee0064a0fc91be10e39f0702ffd77edb",
+   "sha256": "70c94f8b2b0285bbfdfaac226ac2fbe90fcc3d079d3937dd008e42da9c9fcfa8",
+   "format": "64 KB calibration (file 0 = flash 0x70000)",
+   "same_as": [
+    "MS43_private_430066_64KB.bin",
+    "test.bin"
+   ],
+   "sw": "430066",
+   "cal_ident": "c666f52843006601",
+   "cal_dataset": "ca430066.DAT",
+   "checksums": {
+    "Calibration": {
+     "at": "0x73FE0",
+     "stored": "0xEA53",
+     "computed": "0xEA53",
+     "ok": true,
+     "ranges": [
+      [
+       "0x70000",
+       "0x72FFF"
+      ],
+      [
+       "0x74000",
+       "0x7EE17"
+      ]
+     ]
+    },
+    "Calibration (add)": {
+     "at": "0x72FFC",
+     "stored": "0xA6202B49",
+     "computed": "0xA6202B49",
+     "ok": true,
+     "ranges": [
+      [
+       "0x712CC",
+       "0x7131C"
+      ],
+      [
+       "0x7EB94",
+       "0x7EE16"
+      ]
+     ]
+    }
+   },
+   "note": "Same file as MS43_private_430066_64KB.bin (same MD5).",
+   "checksums_valid": true
+  },
+  {
+   "file": "Siemens_MS43_MS430069_E46_M54B25_EU4_LHD.bin",
+   "size": 524288,
+   "md5": "7e9a0bd8f8bd0b0e49607afff90f8e04",
+   "sha256": "5054a5c5c4f0f385fd5d673ae49fc5afe71c1c39d93c35c088a26273673ff950",
+   "format": "512 KB full flash",
+   "same_as": [],
+   "sw": "430069",
+   "cal_ident": "C769751843006901",
+   "cal_dataset": "ca430069.DAT",
+   "checksums": {
+    "Boot": {
+     "at": "0x03C24",
+     "stored": "0xC6D5",
+     "computed": "0xC6D5",
+     "ok": true,
+     "ranges": [
+      [
+       "0x00000",
+       "0x0308D"
+      ]
+     ]
+    },
+    "Boot block (add)": {
+     "at": "0x0BFF8",
+     "stored": "0x120619E5",
+     "computed": "0x120619E5",
+     "ok": true,
+     "ranges": [
+      [
+       "0x08000",
+       "0x0BFF8"
+      ]
+     ]
+    },
+    "Program": {
+     "at": "0x6FDE0",
+     "stored": "0x727E",
+     "computed": "0x727E",
+     "ok": true,
+     "ranges": [
+      [
+       "0x10000",
+       "0x1FFFF"
+      ],
+      [
+       "0x20000",
+       "0x2FFFB"
+      ],
+      [
+       "0x30000",
+       "0x3FCB9"
+      ],
+      [
+       "0x40000",
+       "0x4A8CB"
+      ],
+      [
+       "0x50000",
+       "0x5FFF7"
+      ],
+      [
+       "0x60000",
+       "0x6EFFF"
+      ]
+     ]
+    },
+    "Calibration": {
+     "at": "0x73FE0",
+     "stored": "0x5ADF",
+     "computed": "0x5ADF",
+     "ok": true,
+     "ranges": [
+      [
+       "0x70000",
+       "0x72FFF"
+      ],
+      [
+       "0x74000",
+       "0x7EE17"
+      ]
+     ]
+    },
+    "Program (add)": {
+     "at": "0x6FDAE",
+     "stored": "0xB3DAAD17",
+     "computed": "0xB3DAAD17",
+     "ok": true,
+     "ranges": [
+      [
+       "0x50000",
+       "0x53BF8"
+      ],
+      [
+       "0x6E876",
+       "0x6E878"
+      ]
+     ]
+    },
+    "Calibration (add)": {
+     "at": "0x72FFC",
+     "stored": "0xA6202B49",
+     "computed": "0xA6202B49",
+     "ok": true,
+     "ranges": [
+      [
+       "0x712C6",
+       "0x71316"
+      ],
+      [
+       "0x7EB94",
+       "0x7EE16"
+      ]
+     ]
+    }
+   },
+   "note": "Community stock 430069 image (E46 M54B25 EU4 LHD). Reference for the 430069 XDFs and the patchlist: every patch base value matches. ISN area 0x3ED4-0x3F1F is erased (FF).",
+   "checksums_valid": true,
+   "program_ident": "432900104300696577355117--111430536901111430536901111430536901",
+   "hw_numbers_program": "7551615755161575516157551615755161575516151915609001",
+   "boot_factory_ident": "5WK90027--0102341359MS43000624141549126577357601f-6577355105--",
+   "boot_part_ident": "6577355201----111430531114305311143053",
+   "boot_block_ident_0x3F50": "6577355402--",
+   "boot_block2_ident_0x869A": "6577355402--",
+   "isn_area_0x3ED4": "erased",
+   "uif_slots_used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "uif1_sw_byte": "0x69"
+  },
+  {
+   "file": "test.bin",
+   "size": 65536,
+   "md5": "ee0064a0fc91be10e39f0702ffd77edb",
+   "sha256": "70c94f8b2b0285bbfdfaac226ac2fbe90fcc3d079d3937dd008e42da9c9fcfa8",
+   "format": "64 KB calibration (file 0 = flash 0x70000)",
+   "same_as": [
+    "MS43_private_430066_64KB.bin",
+    "MS43_calibration.bin"
+   ],
+   "sw": "430066",
+   "cal_ident": "c666f52843006601",
+   "cal_dataset": "ca430066.DAT",
+   "checksums": {
+    "Calibration": {
+     "at": "0x73FE0",
+     "stored": "0xEA53",
+     "computed": "0xEA53",
+     "ok": true,
+     "ranges": [
+      [
+       "0x70000",
+       "0x72FFF"
+      ],
+      [
+       "0x74000",
+       "0x7EE17"
+      ]
+     ]
+    },
+    "Calibration (add)": {
+     "at": "0x72FFC",
+     "stored": "0xA6202B49",
+     "computed": "0xA6202B49",
+     "ok": true,
+     "ranges": [
+      [
+       "0x712CC",
+       "0x7131C"
+      ],
+      [
+       "0x7EB94",
+       "0x7EE16"
+      ]
+     ]
+    }
+   },
+   "note": "Same file as MS43_private_430066_64KB.bin (same MD5).",
+   "checksums_valid": true
+  }
+ ]
+}

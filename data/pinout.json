@@ -1,0 +1,1228 @@
+{
+ "meta": {
+  "source": "BMW WDS (E46), component A6000 pin assignment pages, extracted to wdsx/.data/info/E46_PA6000{E,F,J,K}.md",
+  "base_variant": "E46_PA6000E: manual, up to 2001/09",
+  "variant_pages": {
+   "E46_PA6000E": "manual, up to 2001/09",
+   "E46_PA6000F": "automatic, up to 2001/09",
+   "E46_PA6000J": "manual, from 2001/09",
+   "E46_PA6000K": "automatic, from 2001/09"
+  },
+  "type_legend": {
+   "E": "input (Eingang)",
+   "A": "output (Ausgang)",
+   "E/A": "bidirectional",
+   "M": "ground (Masse)"
+  },
+  "notes": [
+   "types are copied verbatim from WDS and are not always consistent (e.g. injector outputs are listed as E)"
+  ]
+ },
+ "connectors": [
+  {
+   "id": "X60001",
+   "pins": 9,
+   "module": 1
+  },
+  {
+   "id": "X60002",
+   "pins": 24,
+   "module": 2
+  },
+  {
+   "id": "X60003",
+   "pins": 52,
+   "module": 3
+  },
+  {
+   "id": "X60004",
+   "pins": 40,
+   "module": 4
+  },
+  {
+   "id": "X60005",
+   "pins": 9,
+   "module": 5
+  }
+ ],
+ "pins": [
+  {
+   "connector": "X60001",
+   "pin": 1,
+   "type": "A",
+   "signal": "Terminal 15",
+   "connects_to": "Relay, fuel injectors",
+   "variants": {}
+  },
+  {
+   "connector": "X60001",
+   "pin": 2,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60001",
+   "pin": 3,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60001",
+   "pin": 4,
+   "type": "M",
+   "signal": "Ground",
+   "connects_to": "Ground point",
+   "variants": {
+    "automatic, up to 2001/09": {
+     "type": "M",
+     "signal": "Ground",
+     "connects_to": "Ground connector"
+    },
+    "automatic, from 2001/09": {
+     "type": "M",
+     "signal": "Ground",
+     "connects_to": "Ground connector"
+    }
+   }
+  },
+  {
+   "connector": "X60001",
+   "pin": 5,
+   "type": "M",
+   "signal": "Ground",
+   "connects_to": "Ground connector",
+   "variants": {}
+  },
+  {
+   "connector": "X60001",
+   "pin": 6,
+   "type": "M",
+   "signal": "Ground",
+   "connects_to": "Ground connector",
+   "variants": {}
+  },
+  {
+   "connector": "X60001",
+   "pin": 7,
+   "type": "E",
+   "signal": "Terminal 30",
+   "connects_to": "B+ terminal",
+   "variants": {}
+  },
+  {
+   "connector": "X60001",
+   "pin": 8,
+   "type": "E",
+   "signal": "Voltage supply",
+   "connects_to": "Fuse carrier, engine electronics",
+   "variants": {}
+  },
+  {
+   "connector": "X60001",
+   "pin": 9,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 1,
+   "type": "E",
+   "signal": "Signal Oxygen sensor heater in front of catalytic converter",
+   "connects_to": "Heated oxygen sensor 1 in front of catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 2,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 3,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {
+    "automatic, up to 2001/09": {
+     "type": "A/E",
+     "signal": "Signal CAN bus low",
+     "connects_to": "Transmission control unit"
+    },
+    "automatic, from 2001/09": {
+     "type": "A/E",
+     "signal": "Signal CAN bus low",
+     "connects_to": "Transmission control unit"
+    }
+   }
+  },
+  {
+   "connector": "X60002",
+   "pin": 4,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {
+    "automatic, up to 2001/09": {
+     "type": "A/E",
+     "signal": "Signal CAN bus high",
+     "connects_to": "Transmission control unit"
+    },
+    "automatic, from 2001/09": {
+     "type": "A/E",
+     "signal": "Signal CAN bus high",
+     "connects_to": "Transmission control unit"
+    }
+   }
+  },
+  {
+   "connector": "X60002",
+   "pin": 5,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 6,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {
+    "automatic, up to 2001/09": {
+     "type": "A/E",
+     "signal": "Signal Data link TXD",
+     "connects_to": "Transmission control unit"
+    },
+    "automatic, from 2001/09": {
+     "type": "A/E",
+     "signal": "Signal Data link TXD",
+     "connects_to": "Transmission control unit"
+    }
+   }
+  },
+  {
+   "connector": "X60002",
+   "pin": 7,
+   "type": "E",
+   "signal": "Signal Oxygen sensor heater behind catalytic converter",
+   "connects_to": "Heated oxygen sensor 1 in front of catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 8,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 9,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 10,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 11,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 12,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 13,
+   "type": "E",
+   "signal": "Signal Oxygen sensor heater in front of catalytic converter",
+   "connects_to": "Heated oxygen sensor 2 in front of catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 14,
+   "type": "E",
+   "signal": "Signal Oxygen sensor before catalytic converter",
+   "connects_to": "Heated oxygen sensor 1 in front of catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 15,
+   "type": "E",
+   "signal": "Signal Oxygen sensor before catalytic converter",
+   "connects_to": "Heated oxygen sensor 2 in front of catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 16,
+   "type": "E",
+   "signal": "Signal Oxygen sensor after catalytic converter",
+   "connects_to": "Heated oxygen sensor 1 behind catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 17,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 18,
+   "type": "E",
+   "signal": "Signal Oxygen sensor after catalytic converter",
+   "connects_to": "Heated oxygen sensor 2 behind catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 19,
+   "type": "E",
+   "signal": "Signal Oxygen sensor heater behind catalytic converter",
+   "connects_to": "Heated oxygen sensor 2 behind catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 20,
+   "type": "M",
+   "signal": "Ground Oxygen sensor before catalytic converter",
+   "connects_to": "Heated oxygen sensor 1 in front of catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 21,
+   "type": "M",
+   "signal": "Ground Oxygen sensor before catalytic converter",
+   "connects_to": "Heated oxygen sensor 2 in front of catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 22,
+   "type": "M",
+   "signal": "Ground Oxygen sensor after catalytic converter",
+   "connects_to": "Heated oxygen sensor 1 behind catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60002",
+   "pin": 23,
+   "type": "E",
+   "signal": "Signal Activation, main relay",
+   "connects_to": "DME relay",
+   "variants": {
+    "automatic, from 2001/09": {
+     "type": "A",
+     "signal": "Signal Activation, main relay",
+     "connects_to": "DME relay"
+    }
+   }
+  },
+  {
+   "connector": "X60002",
+   "pin": 24,
+   "type": "M",
+   "signal": "Ground Oxygen sensor after catalytic converter",
+   "connects_to": "Heated oxygen sensor 2 behind catalytic converter",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 1,
+   "type": "E",
+   "signal": "Signal Air mass sensor",
+   "connects_to": "Hot-film mass air flow sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 2,
+   "type": "E",
+   "signal": "Signal Exhaust camshaft sensor 1",
+   "connects_to": "Camshaft position sensor II",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 3,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 4,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 5,
+   "type": "E",
+   "signal": "Signal Inlet camshaft sensor 1",
+   "connects_to": "Camshaft position sensor I",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 6,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 7,
+   "type": "A",
+   "signal": "Voltage supply Electric throttle actuator",
+   "connects_to": "Electric throttle actuator",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 8,
+   "type": "E",
+   "signal": "Signal Crankshaft position sensor",
+   "connects_to": "Crankshaft position sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 9,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 10,
+   "type": "E",
+   "signal": "Signal Electric throttle actuator",
+   "connects_to": "Electric throttle actuator",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 11,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 12,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 13,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 14,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 15,
+   "type": "M",
+   "signal": "Ground Exhaust camshaft sensor 1",
+   "connects_to": "Camshaft position sensor II",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 16,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 17,
+   "type": "M",
+   "signal": "Ground Air mass sensor",
+   "connects_to": "Hot-film mass air flow sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 18,
+   "type": "M",
+   "signal": "Ground Inlet camshaft sensor 1",
+   "connects_to": "Camshaft position sensor I",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 19,
+   "type": "E",
+   "signal": "Signal Electric throttle actuator",
+   "connects_to": "Electric throttle actuator",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 20,
+   "type": "M",
+   "signal": "Ground Electric throttle actuator",
+   "connects_to": "Electric throttle actuator",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 21,
+   "type": "E",
+   "signal": "Ground Crankshaft position sensor",
+   "connects_to": "Crankshaft position sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 22,
+   "type": "A",
+   "signal": "Signal Intake air temperature",
+   "connects_to": "Intake air temperature sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 23,
+   "type": "M",
+   "signal": "Ground Intake air temperature",
+   "connects_to": "Intake air temperature sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 24,
+   "type": "A",
+   "signal": "Signal Coolant temperature",
+   "connects_to": "Engine coolant temperature sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 25,
+   "type": "M",
+   "signal": "Ground Coolant temperature",
+   "connects_to": "Engine coolant temperature sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 26,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 27,
+   "type": "A",
+   "signal": "Signal Engine oil temperature",
+   "connects_to": "Oil temperature sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 28,
+   "type": "M",
+   "signal": "Ground Engine oil temperature",
+   "connects_to": "Oil temperature sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 29,
+   "type": "A",
+   "signal": "Signal Knock sensor",
+   "connects_to": "Knock sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 30,
+   "type": "A",
+   "signal": "Signal Knock sensor",
+   "connects_to": "Knock sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 31,
+   "type": "A",
+   "signal": "Signal Knock sensor",
+   "connects_to": "Knock sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 32,
+   "type": "A",
+   "signal": "Signal Knock sensor",
+   "connects_to": "Knock sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 33,
+   "type": "E",
+   "signal": "Signal Cyl. 1 fuel injection valve",
+   "connects_to": "Cyl. 1 fuel injection valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 34,
+   "type": "E",
+   "signal": "Signal Cyl. 2 fuel injection valve",
+   "connects_to": "Cyl. 2 fuel injection valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 35,
+   "type": "E",
+   "signal": "Signal Cyl. 3 fuel injection valve",
+   "connects_to": "Cyl. 3 fuel injection valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 36,
+   "type": "E",
+   "signal": "Signal Cyl. 4 fuel injection valve",
+   "connects_to": "Cyl. 4 fuel injection valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 37,
+   "type": "E",
+   "signal": "Signal Cyl. 5 fuel injection valve",
+   "connects_to": "Cyl. 5 fuel injection valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 38,
+   "type": "E",
+   "signal": "Signal Cyl. 6 fuel injection valve",
+   "connects_to": "Cyl. 6 fuel injection valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 39,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 40,
+   "type": "E",
+   "signal": "Signal VANOS inlet valve",
+   "connects_to": "VANOS inlet valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 41,
+   "type": "E",
+   "signal": "Signal VANOS outlet valve",
+   "connects_to": "VANOS outlet valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 42,
+   "type": "E",
+   "signal": "Signal Evaporative emission valve",
+   "connects_to": "Evaporative emission valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 43,
+   "type": "E",
+   "signal": "Signal Electric throttle actuator",
+   "connects_to": "Electric throttle actuator",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 44,
+   "type": "E",
+   "signal": "Signal Electric throttle actuator",
+   "connects_to": "Electric throttle actuator",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 45,
+   "type": "E",
+   "signal": "Signal Characteristic map cooling",
+   "connects_to": "Thermostat, characteristic map cooling",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 46,
+   "type": "E",
+   "signal": "Signal Close idle speed control valve",
+   "connects_to": "Idle speed control valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 47,
+   "type": "E",
+   "signal": "Signal Open idle speed control valve",
+   "connects_to": "Idle speed control valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 48,
+   "type": "M",
+   "signal": "Signal Shield, knock sensor",
+   "connects_to": "Shield, knock sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 49,
+   "type": "E",
+   "signal": "Signal Valve, individual control intake system",
+   "connects_to": "Valve, individual control intake system",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 50,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60003",
+   "pin": 51,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {
+    "manual, from 2001/09": {
+     "type": "A",
+     "signal": "Activation, heating for fuel tank leak diagnosis module USA only",
+     "connects_to": "Diagnostic module, fuel tank leakage"
+    },
+    "automatic, from 2001/09": {
+     "type": "A",
+     "signal": "Activation, heating for fuel tank leak diagnosis module USA only",
+     "connects_to": "Diagnostic module, fuel tank leakage"
+    }
+   }
+  },
+  {
+   "connector": "X60003",
+   "pin": 52,
+   "type": "E",
+   "signal": "Signal Secondary air injection pump valve",
+   "connects_to": "Secondary air injection pump valve",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 1,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 2,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 3,
+   "type": "E",
+   "signal": "Signal Secondary air injection pump",
+   "connects_to": "Secondary air injection pump relay",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 4,
+   "type": "E",
+   "signal": "Signal Electric fan",
+   "connects_to": "Electric fan",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 5,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 6,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 7,
+   "type": "M",
+   "signal": "Ground Pedal-position sensor",
+   "connects_to": "Pedal-position sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 8,
+   "type": "E",
+   "signal": "Signal Pedal-position sensor",
+   "connects_to": "Pedal-position sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 9,
+   "type": "A",
+   "signal": "Voltage supply Pedal-position sensor",
+   "connects_to": "Pedal-position sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 10,
+   "type": "E",
+   "signal": "Signal Fuel pump relay 1",
+   "connects_to": "Fuel pump relay 1",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 11,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 12,
+   "type": "M",
+   "signal": "Ground Pedal-position sensor",
+   "connects_to": "Pedal-position sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 13,
+   "type": "E",
+   "signal": "Signal Pedal-position sensor",
+   "connects_to": "Pedal-position sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 14,
+   "type": "A",
+   "signal": "Voltage supply Pedal-position sensor",
+   "connects_to": "Pedal-position sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 15,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 16,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 17,
+   "type": "A",
+   "signal": "Speed signal",
+   "connects_to": "Data link connector",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 18,
+   "type": "A",
+   "signal": "Signal Valve, exhaust flap M54 3.0 l only",
+   "connects_to": "Valve, exhaust flap",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 19,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 20,
+   "type": "A",
+   "signal": "Signal Diagnostic module, fuel tank leakage",
+   "connects_to": "Diagnostic module, fuel tank leakage",
+   "variants": {
+    "manual, from 2001/09": {
+     "type": "A",
+     "signal": "Activation, valve for fuel tank leak diagnosis module USA only",
+     "connects_to": "Diagnostic module, fuel tank leakage"
+    },
+    "automatic, from 2001/09": {
+     "type": "A",
+     "signal": "Activation, valve for fuel tank leak diagnosis module USA only",
+     "connects_to": "Diagnostic module, fuel tank leakage"
+    }
+   }
+  },
+  {
+   "connector": "X60004",
+   "pin": 21,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 22,
+   "type": "E",
+   "signal": "Signal Processed wheel speed, rear right",
+   "connects_to": "ABS/ASC unit ABS/DSC unit",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 23,
+   "type": "A",
+   "signal": "Signal Clutch pedal position switch",
+   "connects_to": "Clutch pedal position switch",
+   "variants": {
+    "automatic, up to 2001/09": {
+     "type": "",
+     "signal": "Not used",
+     "connects_to": ""
+    },
+    "automatic, from 2001/09": {
+     "type": "",
+     "signal": "Not used",
+     "connects_to": ""
+    }
+   }
+  },
+  {
+   "connector": "X60004",
+   "pin": 24,
+   "type": "E",
+   "signal": "Signal Brake light switch",
+   "connects_to": "Light switching center control unit",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 25,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 26,
+   "type": "E",
+   "signal": "Terminal 15",
+   "connects_to": "Fuse F29",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 27,
+   "type": "E",
+   "signal": "Data link MFL",
+   "connects_to": "Volute spring",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 28,
+   "type": "E",
+   "signal": "Signal Brake light switch",
+   "connects_to": "Brake light switch",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 29,
+   "type": "E",
+   "signal": "Signal Relay, A/C compressor",
+   "connects_to": "Relay, A/C compressor",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 30,
+   "type": "A",
+   "signal": "Signal Diagnostic module, fuel tank leakage",
+   "connects_to": "Diagnostic module, fuel tank leakage",
+   "variants": {
+    "manual, from 2001/09": {
+     "type": "A",
+     "signal": "Activation, pump for fuel tank leak diagnosis module USA only",
+     "connects_to": "Diagnostic module, fuel tank leakage"
+    },
+    "automatic, from 2001/09": {
+     "type": "A",
+     "signal": "Activation, pump for fuel tank leak diagnosis module USA only",
+     "connects_to": "Diagnostic module, fuel tank leakage"
+    }
+   }
+  },
+  {
+   "connector": "X60004",
+   "pin": 31,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 32,
+   "type": "E/A",
+   "signal": "Signal Data link TXD",
+   "connects_to": "Data link connector",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 33,
+   "type": "E",
+   "signal": "Electronic vehicle immobilization",
+   "connects_to": "Electronic immobilizer control unit",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 34,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 35,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 36,
+   "type": "E/A",
+   "signal": "Signal CAN bus high",
+   "connects_to": "Connector, CAN bus",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 37,
+   "type": "E/A",
+   "signal": "Signal CAN bus low",
+   "connects_to": "Connector, CAN bus",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 38,
+   "type": "M",
+   "signal": "Ground Coolant outlet temperature",
+   "connects_to": "Temperature sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 39,
+   "type": "A",
+   "signal": "Signal Coolant outlet temperature",
+   "connects_to": "Temperature sensor",
+   "variants": {}
+  },
+  {
+   "connector": "X60004",
+   "pin": 40,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60005",
+   "pin": 1,
+   "type": "E",
+   "signal": "Signal Ignition coil 3",
+   "connects_to": "Ignition coil 3",
+   "variants": {
+    "automatic, from 2001/09": {
+     "type": "E",
+     "signal": "Signal Ignition coil 1",
+     "connects_to": "Ignition coil 1"
+    }
+   }
+  },
+  {
+   "connector": "X60005",
+   "pin": 2,
+   "type": "E",
+   "signal": "Signal Ignition coil 2",
+   "connects_to": "Ignition coil 2",
+   "variants": {}
+  },
+  {
+   "connector": "X60005",
+   "pin": 3,
+   "type": "E",
+   "signal": "Signal Ignition coil 1",
+   "connects_to": "Ignition coil 1",
+   "variants": {
+    "automatic, from 2001/09": {
+     "type": "E",
+     "signal": "Signal Ignition coil 3",
+     "connects_to": "Ignition coil 3"
+    }
+   }
+  },
+  {
+   "connector": "X60005",
+   "pin": 4,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60005",
+   "pin": 5,
+   "type": "M",
+   "signal": "Ground",
+   "connects_to": "Ground connector",
+   "variants": {}
+  },
+  {
+   "connector": "X60005",
+   "pin": 6,
+   "type": "",
+   "signal": "Not used",
+   "connects_to": "",
+   "variants": {}
+  },
+  {
+   "connector": "X60005",
+   "pin": 7,
+   "type": "E",
+   "signal": "Signal Ignition coil 6",
+   "connects_to": "Ignition coil 6",
+   "variants": {}
+  },
+  {
+   "connector": "X60005",
+   "pin": 8,
+   "type": "E",
+   "signal": "Signal Ignition coil 5",
+   "connects_to": "Ignition coil 5",
+   "variants": {}
+  },
+  {
+   "connector": "X60005",
+   "pin": 9,
+   "type": "E",
+   "signal": "Signal Ignition coil 4",
+   "connects_to": "Ignition coil 4",
+   "variants": {}
+  }
+ ]
+}

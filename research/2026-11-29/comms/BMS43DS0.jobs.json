@@ -1,0 +1,3729 @@
+[
+ {
+  "name": "ISN_LESEN",
+  "comment": "",
+  "args": [],
+  "results": [
+   {
+    "name": "ISN_LESEN_WERT",
+    "type": "string",
+    "comment": "ISN als  WERT"
+   },
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [
+   "12 04 00"
+  ],
+  "tables": [
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "JobResult",
+   "SB",
+   "STATUS_TEXT",
+   "OKAY"
+  ],
+  "lines": 228
+ },
+ {
+  "name": "RAM_LESEN",
+  "comment": "Beliebige RAM - Zellen auslesen",
+  "args": [
+   {
+    "name": "RAM_LESEN_ADRESSE",
+    "type": "long",
+    "comment": "Uebergabeparameter, Startadresse High-Middle-Low"
+   },
+   {
+    "name": "RAM_LESEN_ANZAHL_BYTE",
+    "type": "long",
+    "comment": "Uebergabeparameter, Anzahl der auszulesenden BYTES"
+   }
+  ],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": "\"OKAY\", wenn fehlerfrei"
+   },
+   {
+    "name": "RAM_LESEN_WERT",
+    "type": "binary",
+    "comment": "nichts"
+   },
+   {
+    "name": "RAM_LESEN_EINH",
+    "type": "string",
+    "comment": "Einheit HEX"
+   }
+  ],
+  "telegrams": [
+   "12 09 06 03 00 00 00 00",
+   "12 09 06 04 00 00 00 00"
+  ],
+  "tables": [
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "JobResult",
+   "SB",
+   "STATUS_TEXT",
+   "HEX"
+  ],
+  "lines": 234
+ },
+ {
+  "name": "ROM_LESEN",
+  "comment": "Beliebige EPROM - Zellen auslesen",
+  "args": [
+   {
+    "name": "ROM_LESEN_ADRESSE",
+    "type": "long",
+    "comment": "Uebergabeparameter, Startadresse High-Middle-Low"
+   },
+   {
+    "name": "ROM_LESEN_ANZAHL_BYTE",
+    "type": "long",
+    "comment": "Uebergabeparameter, Anzahl der auszulesenden BYTES"
+   }
+  ],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": "\"OKAY\", wenn fehlerfrei"
+   },
+   {
+    "name": "ROM_LESEN_WERT",
+    "type": "binary",
+    "comment": "nichts"
+   },
+   {
+    "name": "ROM_LESEN_EINH",
+    "type": "string",
+    "comment": "Einheit HEX"
+   }
+  ],
+  "telegrams": [
+   "12 09 06 02 00 00 00 00"
+  ],
+  "tables": [
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "JobResult",
+   "SB",
+   "STATUS_TEXT",
+   "HEX"
+  ],
+  "lines": 200
+ },
+ {
+  "name": "IDENT",
+  "comment": "Ident-Daten fuer DME",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": "Status der Kommunikation (z.B. ACK)"
+   },
+   {
+    "name": "ID_BMW_NR",
+    "type": "string",
+    "comment": "BMW-Teilenummer"
+   },
+   {
+    "name": "ID_HW_NR",
+    "type": "int",
+    "comment": "BMW-Hardwarenummer"
+   },
+   {
+    "name": "ID_COD_INDEX",
+    "type": "string",
+    "comment": "Codier-Index"
+   },
+   {
+    "name": "ID_DIAG_INDEX",
+    "type": "string",
+    "comment": "Diagnose-Index"
+   },
+   {
+    "name": "ID_BUS_INDEX",
+    "type": "string",
+    "comment": "Bus-Index"
+   },
+   {
+    "name": "ID_DATUM_KW",
+    "type": "string",
+    "comment": "Herstelldatum KW"
+   },
+   {
+    "name": "ID_DATUM_JAHR",
+    "type": "string",
+    "comment": "Herstelldatum Jahr"
+   },
+   {
+    "name": "ID_LIEF_NR",
+    "type": "string",
+    "comment": "Lieferanten-Nummer"
+   },
+   {
+    "name": "ID_SW_NR",
+    "type": "string",
+    "comment": "Softwarenummer"
+   },
+   {
+    "name": "ID_AI_NR",
+    "type": "string",
+    "comment": "Aenderungsindex"
+   },
+   {
+    "name": "ID_PROD_NR",
+    "type": "string",
+    "comment": "Produktionsnummer"
+   },
+   {
+    "name": "ID_AIF_VORHANDEN",
+    "type": "int",
+    "comment": "Ist ein AIF vorhanden (0 (nein)/ 1 (ja))"
+   },
+   {
+    "name": "ID_MOTOR",
+    "type": "string",
+    "comment": "SG - Identifikation fuer MoTest"
+   },
+   {
+    "name": "ID_LAMBDA_STEREO",
+    "type": "int",
+    "comment": "Parameter fuer MoTest 0=Mono, 1=STEREO"
+   },
+   {
+    "name": "ID_EML",
+    "type": "int",
+    "comment": "Parameter fuer MoTest 0=Kein EML verb, 1=EML M70, 2=EML M73"
+   },
+   {
+    "name": "ID_LU_MESSUNG",
+    "type": "int",
+    "comment": "Parameter fuer MoTest 1=Laufunruhemessung sonst 0"
+   },
+   {
+    "name": "ID_OBD2",
+    "type": "int",
+    "comment": "Parameter fuer MoTest 0=ECE, 1=OBD2-Fahrzeug"
+   },
+   {
+    "name": "ID_SG_HERSTELLER",
+    "type": "int",
+    "comment": "Parameter fuer MoTest 0=Bosch, 1=Siemens-Fahrzeug"
+   },
+   {
+    "name": "ID_EWS_SS",
+    "type": "int",
+    "comment": "Identifikation EWS-Schnittstelle"
+   }
+  ],
+  "telegrams": [
+   "12 04 00"
+  ],
+  "tables": [
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "JobResult",
+   "SB",
+   "STATUS_TEXT",
+   "OKAY",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "M43_BMS43"
+  ],
+  "lines": 750
+ },
+ {
+  "name": "ADAPT_LOESCHEN",
+  "comment": "Adaptionen loeschen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "EDIC_RESET",
+  "comment": "EDIC-Reset",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [
+   "xreset"
+  ],
+  "strings": [
+   "OKAY"
+  ],
+  "lines": 12
+ },
+ {
+  "name": "INITIALISIERUNG",
+  "comment": "Default Init-Job",
+  "args": [],
+  "results": [
+   {
+    "name": "DONE",
+    "type": "int",
+    "comment": "1 wenn job erfolgreich 0 wenn job nicht erfolgreich"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [
+   "xawlen",
+   "xconnect",
+   "xreps",
+   "xsetpar",
+   "xstopf"
+  ],
+  "strings": [],
+  "lines": 43
+ },
+ {
+  "name": "INFO",
+  "comment": "Information SGBD",
+  "args": [],
+  "results": [
+   {
+    "name": "ECU",
+    "type": "string",
+    "comment": "Steuergeraet im Klartext"
+   },
+   {
+    "name": "ORIGIN",
+    "type": "string",
+    "comment": "Steuergeraete-Verantwortlicher"
+   },
+   {
+    "name": "REVISION",
+    "type": "string",
+    "comment": "Versions-Nummer"
+   },
+   {
+    "name": "AUTHOR",
+    "type": "string",
+    "comment": "Name aller Autoren"
+   },
+   {
+    "name": "COMMENT",
+    "type": "string",
+    "comment": "wichtige Hinweise"
+   },
+   {
+    "name": "SPRACHE",
+    "type": "string",
+    "comment": "deutsch, english"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "BMS 43 fuer M43 mit ASC",
+   "BMW TP-421 Weber",
+   "1.10",
+   "BMW EE-30 Astalosch , BMW TP-421 Weber",
+   "",
+   "deutsch"
+  ],
+  "lines": 32
+ },
+ {
+  "name": "STATUS_CODIER_CHECKSUMME",
+  "comment": "Codier - Checksumme abfragen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_CHECKSUMME_WERT",
+    "type": "int",
+    "comment": "Ergebnis"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 23
+ },
+ {
+  "name": "ABGAS_VARIANTE_LESEN",
+  "comment": "Auslesen der Abgasvariante",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "ABGAS_VARIANTE_WERT",
+    "type": "int",
+    "comment": "Abgasvariante 0=KAT-V , 1= KAT"
+   }
+  ],
+  "telegrams": [],
+  "tables": [
+   "bits"
+  ],
+  "calls": [
+   "xor"
+  ],
+  "strings": [
+   "OKAY",
+   "bits",
+   "STATUS_KAT",
+   "STATUS_KAT"
+  ],
+  "lines": 134
+ },
+ {
+  "name": "STATUS_MOTORDREHZAHL",
+  "comment": "Motordrehzahl auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_MOTORDREHZAHL_WERT",
+    "type": "long",
+    "comment": "Ergebnis Motordrehzahl"
+   },
+   {
+    "name": "STAT_MOTORDREHZAHL_WERT",
+    "type": "long",
+    "comment": "Ergebnis Motordrehzahl"
+   },
+   {
+    "name": "STATUS_MOTORDREHZAHL_EINH",
+    "type": "string",
+    "comment": "Einheit Motordrehzahl"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "min^-1"
+  ],
+  "lines": 167
+ },
+ {
+  "name": "STATUS_MOTORTEMPERATUR",
+  "comment": "Motortemperatur auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_MOTORTEMPERATUR_WERT",
+    "type": "real",
+    "comment": "Ergebnis Motortemperatur"
+   },
+   {
+    "name": "STAT_MOTORTEMPERATUR_WERT",
+    "type": "real",
+    "comment": "Ergebnis Motortemperatur"
+   },
+   {
+    "name": "STATUS_MOTORTEMPERATUR_EINH",
+    "type": "string",
+    "comment": "Einheit Motortemperatur"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "0.75",
+   "0.75",
+   "-48",
+   "-48",
+   "Grad C"
+  ],
+  "lines": 124
+ },
+ {
+  "name": "STATUS_AN_LUFTTEMPERATUR",
+  "comment": "Ansauglufttemperatur auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_AN_LUFTTEMPERATUR_WERT",
+    "type": "real",
+    "comment": "Ergebnis Ansauglufttemperatur"
+   },
+   {
+    "name": "STAT_AN_LUFTTEMPERATUR_WERT",
+    "type": "real",
+    "comment": "Ergebnis Ansauglufttemperatur"
+   },
+   {
+    "name": "STATUS_AN_LUFTTEMPERATUR_EINH",
+    "type": "string",
+    "comment": "Einheit Ansauglufttemperatur"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "0.75",
+   "0.75",
+   "-48",
+   "-48",
+   "Grad C"
+  ],
+  "lines": 124
+ },
+ {
+  "name": "STATUS_LAST",
+  "comment": "Lastsignal auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_LAST_WERT",
+    "type": "real",
+    "comment": "Ergebnis Lastsignal TL"
+   },
+   {
+    "name": "STAT_LAST_WERT",
+    "type": "real",
+    "comment": "Ergebnis Lastsignal TL"
+   },
+   {
+    "name": "STATUS_LAST_EINH",
+    "type": "string",
+    "comment": "Einheit Lastsignal TL"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "16.36",
+   "16.36",
+   "256",
+   "256",
+   "ms"
+  ],
+  "lines": 124
+ },
+ {
+  "name": "STATUS_UBATT",
+  "comment": "Batteriespannung auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_UBATT_WERT",
+    "type": "real",
+    "comment": "Ergebnis Batteriespannungr"
+   },
+   {
+    "name": "STAT_UBATT_WERT",
+    "type": "real",
+    "comment": "Ergebnis Batteriespannungr"
+   },
+   {
+    "name": "STATUS_UBATT_EINH",
+    "type": "string",
+    "comment": "Einheit Batteriespannung"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "0.1",
+   "0.1",
+   "V"
+  ],
+  "lines": 100
+ },
+ {
+  "name": "STATUS_GESCHWINDIGKEIT",
+  "comment": "Geschwindigkeit auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_GESCHWINDIGKEIT_WERT",
+    "type": "real",
+    "comment": "Ergebnis Geschwindigkeit"
+   },
+   {
+    "name": "STATUS_GESCHWINDIGKEIT_EINH",
+    "type": "string",
+    "comment": "Einheit Geschwindigkeit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "km/h"
+  ],
+  "lines": 72
+ },
+ {
+  "name": "STATUS_DKP_VOLT",
+  "comment": "Drosselklappenwinkel auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_DKP_VOLT_WERT",
+    "type": "real",
+    "comment": "Ergebnis Drosselklappenwinkel"
+   },
+   {
+    "name": "STATUS_DKP_VOLT_EINH",
+    "type": "string",
+    "comment": "Einheit DKWinkel"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "5",
+   "5",
+   "256",
+   "256",
+   "V"
+  ],
+  "lines": 117
+ },
+ {
+  "name": "STATUS_LASTSIGNAL_RSLT4",
+  "comment": "Lastsignal RSLT4 auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_LASTSIGNAL_RSLT4_WERT",
+    "type": "real",
+    "comment": "Ergebnis Lastsignal RSLT4"
+   },
+   {
+    "name": "STATUS_LASTSIGNAL_RSLT4_EINH",
+    "type": "string",
+    "comment": "Einheit Lastsignal"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "5",
+   "5",
+   "256",
+   "256",
+   "V"
+  ],
+  "lines": 120
+ },
+ {
+  "name": "STATUS_ZUENDWINKEL",
+  "comment": "Zuendwinkel auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_ZUENDWINKEL_WERT",
+    "type": "real",
+    "comment": "Ergebnis Zuendwinkel"
+   },
+   {
+    "name": "STAT_ZUENDWINKEL_WERT",
+    "type": "real",
+    "comment": "Ergebnis Zuendwinkel"
+   },
+   {
+    "name": "STATUS_ZUENDWINKEL_EINH",
+    "type": "string",
+    "comment": "Einheit Zuendwinkel"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "-30",
+   "-30",
+   "0.75",
+   "0.75",
+   "Grad KW"
+  ],
+  "lines": 124
+ },
+ {
+  "name": "STATUS_INT",
+  "comment": "Lambdaregelfaktor auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_INT_WERT",
+    "type": "real",
+    "comment": "Ergebnis Lambdaregelfaktor"
+   },
+   {
+    "name": "STATUS_INT_EINH",
+    "type": "string",
+    "comment": "Einheit Lambdaregelfaktor"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "128",
+   "128",
+   "--"
+  ],
+  "lines": 96
+ },
+ {
+  "name": "STATUS_TE_TASTVERHAELTNIS",
+  "comment": "TE Tastverhaeltnis auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_TE_TASTVERHAELTNIS_WERT",
+    "type": "long",
+    "comment": "Ergebnis TE Tastverhaeltnis"
+   },
+   {
+    "name": "STATUS_TE_TASTVERHAELTNIS_EINH",
+    "type": "string",
+    "comment": "Einheit TE_Tastverhaeltnis"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "%"
+  ],
+  "lines": 141
+ },
+ {
+  "name": "STATUS_EINSPRITZZEIT_P_U",
+  "comment": "Auslesen der Einspritzzeit pro Umdrehung",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_EINSPRITZZEIT_P_U_WERT",
+    "type": "real",
+    "comment": "Ergebnis Einspritzzeit"
+   },
+   {
+    "name": "STATUS_EINSPRITZZEIT_P_U_EINH",
+    "type": "string",
+    "comment": "Einheit Einspritzzeit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "2097",
+   "2097",
+   "524288",
+   "524288",
+   "ms"
+  ],
+  "lines": 141
+ },
+ {
+  "name": "STATUS_LMM",
+  "comment": "Luftmenge lesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_LMM_WERT",
+    "type": "real",
+    "comment": "Ergebnis Luftmenge"
+   },
+   {
+    "name": "STATUS_LMM_EINH",
+    "type": "string",
+    "comment": "Einheit Luftmenge"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "1000",
+   "1000",
+   "65536",
+   "65536",
+   "m^3/h"
+  ],
+  "lines": 141
+ },
+ {
+  "name": "STATUS_LEERLAUFINTEGRATOR",
+  "comment": "Auslesen des Leerlaufintegrators",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_LEERLAUFINTEGRATOR_WERT",
+    "type": "long",
+    "comment": "Ergebnis Leerlaufintegrator"
+   },
+   {
+    "name": "STATUS_LEERLAUFINTEGRATOR_EINH",
+    "type": "string",
+    "comment": "Einheit Leerlaufintegrator"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "m^3/h"
+  ],
+  "lines": 127
+ },
+ {
+  "name": "STATUS_LL_LUFTBEDARF",
+  "comment": "LL Soll LM auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_LL_LUFTBEDARF_WERT",
+    "type": "long",
+    "comment": "Ergebnis LL Soll LM auslesen"
+   },
+   {
+    "name": "STATUS_LL_LUFTBEDARF_EINH",
+    "type": "string",
+    "comment": "Einheit LL Soll LM"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "m^3/h"
+  ],
+  "lines": 119
+ },
+ {
+  "name": "STATUS_ADAP_LEERLAUFLUFT_U",
+  "comment": "Adaption Leerlaufluft lesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_ADAP_LEERLAUFLUFT_WERT",
+    "type": "real",
+    "comment": "Ergebnis Ergebnis Adaption Leerlaufluft"
+   },
+   {
+    "name": "STATUS_ADAP_LEERLAUFLUFT_EINH",
+    "type": "string",
+    "comment": "Einheit Adaption Leerlaufluft"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "1280",
+   "1280",
+   "m^3/h"
+  ],
+  "lines": 125
+ },
+ {
+  "name": "STATUS_MUL",
+  "comment": "Adaption Gemisch multiplikativ auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_MUL_WERT",
+    "type": "real",
+    "comment": "Ergebnis Adaption Gemisch multiplikativ"
+   },
+   {
+    "name": "STATUS_MUL_EINH",
+    "type": "string",
+    "comment": "Einheit Adaption Gemisch multiplikativ"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "128",
+   "128",
+   "[1]"
+  ],
+  "lines": 93
+ },
+ {
+  "name": "STATUS_ADD",
+  "comment": "Adaption Gemisch additiv auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_ADD_WERT",
+    "type": "real",
+    "comment": "Ergebnis Adaption Gemisch additiv"
+   },
+   {
+    "name": "STATUS_ADD_EINH",
+    "type": "string",
+    "comment": "Einheit Adaption Gemisch additiv"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "-256",
+   "-256",
+   "ms"
+  ],
+  "lines": 125
+ },
+ {
+  "name": "STATUS_L_SONDE",
+  "comment": "Lambdasondendifferenzspannung 1",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_L_SONDE_WERT",
+    "type": "real",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_L_SONDE_EINH",
+    "type": "string",
+    "comment": "Einheit V"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "4.88e-3",
+   "4.88e-3",
+   "V"
+  ],
+  "lines": 96
+ },
+ {
+  "name": "STATUS_SOLLDREHZAHL_LLR",
+  "comment": "Solldrehzahl Leerlaufregler auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_SOLLDREHZAHL_LLR_WERT",
+    "type": "real",
+    "comment": "Ergebnis Solldrehzahl"
+   },
+   {
+    "name": "STATUS_SOLLDREHZAHL_LLR_EINH",
+    "type": "string",
+    "comment": "Einheit Solldrehzahl"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "10",
+   "10",
+   "64",
+   "64",
+   "min^-1"
+  ],
+  "lines": 141
+ },
+ {
+  "name": "STATUS_ADAP_DKP_U",
+  "comment": "Adaption Drosselklappenpotentiometer auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_ADAP_DKP_WERT",
+    "type": "real",
+    "comment": "Ergebnis Adaption DKP"
+   },
+   {
+    "name": "STATUS_ADAP_DKP_EINH",
+    "type": "string",
+    "comment": "Einheit Adaption DKP"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "100",
+   "100",
+   "256",
+   "256",
+   "%"
+  ],
+  "lines": 120
+ },
+ {
+  "name": "STATUS_BSZ",
+  "comment": "Betriebsstundenzaehlers auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_BSZ_WERT",
+    "type": "real",
+    "comment": "Ergebnis Batteriespannungr"
+   },
+   {
+    "name": "STATUS_BSZ_EINH",
+    "type": "string",
+    "comment": "Einheit Batteriespannung"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "0.1",
+   "0.1",
+   "h"
+  ],
+  "lines": 114
+ },
+ {
+  "name": "STATUS_DIGITAL",
+  "comment": "Status Schalteingaenge",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STATUS_KL15_EIN",
+    "type": "int",
+    "comment": "Status Klemme 15, 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_AC_EIN",
+    "type": "int",
+    "comment": "Eingang Klimaanforderung, 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STAT_AC_EIN",
+    "type": "int",
+    "comment": "Eingang Klimaanforderung, 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_KO_EIN",
+    "type": "int",
+    "comment": "Eingang Klimaanlage, 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STAT_KO_EIN",
+    "type": "int",
+    "comment": "Eingang Klimaanlage, 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_EL_EIN",
+    "type": "int",
+    "comment": "Eingang Elektroluefter, 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_EWS_OK_EIN",
+    "type": "int",
+    "comment": "EWS erkannt OK, 0=NOK / 1=OK"
+   },
+   {
+    "name": "STATUS_FS_EIN",
+    "type": "int",
+    "comment": "Fahrstufe erkannt ueber CAN, 0=Nein / 1=Ja"
+   },
+   {
+    "name": "STATUS_GE_EIN",
+    "type": "int",
+    "comment": "Getriebeeingriff 0=Nein / 1=Ja"
+   },
+   {
+    "name": "STATUS_ED_FSP_FEHLERZAEHLER_EIN",
+    "type": "int",
+    "comment": "Fehlerlampe 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_START_AKTIV_EIN",
+    "type": "int",
+    "comment": "Start 0=Nein / 1=Ja"
+   },
+   {
+    "name": "STATUS_LL_EIN",
+    "type": "int",
+    "comment": "Leerlauf 0=Nein / 1=Ja"
+   },
+   {
+    "name": "STATUS_TL_EIN",
+    "type": "int",
+    "comment": "Teillast 0=Nein / 1=Ja"
+   },
+   {
+    "name": "STATUS_VL_EIN",
+    "type": "int",
+    "comment": "Vollast 0=Nein / 1=Ja"
+   },
+   {
+    "name": "STATUS_BESCHLANR_AKTIV_EIN",
+    "type": "int",
+    "comment": "Beschleunigungsanreicherung 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_SCHUBAB_AKTIV_EIN",
+    "type": "int",
+    "comment": "Status Schubabschaltung 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_TEV_AKTIV_EIN",
+    "type": "int",
+    "comment": "Status Tankentlueftungsventil 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_LAMBDA_AKTIV_EIN",
+    "type": "int",
+    "comment": "Status Lambdaregelung 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_ASC_KNOWN_EIN",
+    "type": "int",
+    "comment": "ASC erkannt 0=Nein / 1=Ja"
+   },
+   {
+    "name": "STATUS_EGS_KNOWN_EIN",
+    "type": "int",
+    "comment": "EGS erkannt 0=Nein / 1=Ja"
+   },
+   {
+    "name": "STATUS_KAT_EIN",
+    "type": "int",
+    "comment": "Katalysator vorhanden 0=Nein / 1=Ja"
+   },
+   {
+    "name": "STATUS_B_KKO_VERB",
+    "type": "int",
+    "comment": "Klimaanlage verbaut 0=Nein / 1=Ja"
+   },
+   {
+    "name": "STATUS_PORT_C_BIT_6",
+    "type": "int",
+    "comment": "Klimaanlage angesteuert 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_PORT_C_BIT_5",
+    "type": "int",
+    "comment": "Elektroluefter angesteuert 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_KR_EIN",
+    "type": "int",
+    "comment": "Status Klopfregelung 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_PORT_ADB_BIT_0",
+    "type": "int",
+    "comment": "Status EKP softwaremaessig angesteuert 0=Aus / 1=Ein"
+   },
+   {
+    "name": "STATUS_PORT_ADB_BIT_3",
+    "type": "int",
+    "comment": "Status DISA auf langem Saugrohr 0=Aus / 1=Ein"
+   }
+  ],
+  "telegrams": [],
+  "tables": [
+   "bits"
+  ],
+  "calls": [
+   "xor"
+  ],
+  "strings": [
+   "OKAY",
+   "bits",
+   "STATUS_KL15",
+   "STATUS_KL15",
+   "STATUS_AC_R",
+   "STATUS_AC_R",
+   "STATUS_KO_R",
+   "STATUS_KO_R",
+   "STATUS_EL_R",
+   "STATUS_EL_R",
+   "STATUS_EWS",
+   "STATUS_EWS",
+   "STATUS_FS",
+   "STATUS_FS",
+   "STATUS_GE",
+   "STATUS_GE",
+   "STATUS_FSP",
+   "STATUS_FSP",
+   "STATUS_S",
+   "STATUS_S",
+   "STATUS_LL",
+   "STATUS_LL",
+   "STATUS_TL",
+   "STATUS_TL",
+   "STATUS_VL",
+   "STATUS_VL",
+   "STATUS_BESCH",
+   "STATUS_BESCH",
+   "STATUS_SCHUB",
+   "STATUS_SCHUB",
+   "STATUS_TEV",
+   "STATUS_TEV",
+   "STATUS_LAM",
+   "STATUS_LAM",
+   "STATUS_ASC_D",
+   "STATUS_ASC_D",
+   "STATUS_EGS_D",
+   "STATUS_EGS_D",
+   "STATUS_KAT",
+   "STATUS_KAT",
+   "STATUS_B_KKO",
+   "STATUS_B_KKO",
+   "STATUS_AC",
+   "STATUS_AC",
+   "STATUS_EL",
+   "STATUS_EL",
+   "STATUS_B_KR",
+   "STATUS_B_KR",
+   "STATUS_EKP",
+   "STATUS_EKP",
+   "STATUS_DISA",
+   "STATUS_DISA",
+   "OKAY"
+  ],
+  "lines": 1649
+ },
+ {
+  "name": "STEUERN_EV_1",
+  "comment": "EV 1 ansteuern",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_EV_2",
+  "comment": "EV 2 ansteuern",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_EV_3",
+  "comment": "EV 3 ansteuern",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_EV_4",
+  "comment": "EV 4 ansteuern",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_EV_1_AUS",
+  "comment": "EV 1 ausschalten",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_EV_2_AUS",
+  "comment": "EV 2 ausschalten",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_EV_3_AUS",
+  "comment": "EV 3 ausschalten",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_EV_4_AUS",
+  "comment": "EV 4 ausschalten",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_DISA",
+  "comment": "Differenziertere Saugrohranlage ansteuern",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_E_LUEFTER",
+  "comment": "Elektroluefter ansteuern",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_LSH",
+  "comment": "Lambdasondenheizungsrelais ansteuern",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_TEV",
+  "comment": "Tankentlueftungsventil  ansteuern",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_KO",
+  "comment": "Klimakompressor ansteuern",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 178
+ },
+ {
+  "name": "STEUERN_LL_STELLER",
+  "comment": "Einwegdrehsteller ansteuern",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "KEINE ANSTEUERUNG BEI DIESER PIN-NUMMER",
+   "KEINE ANSTEUERUNG DA TASTVERHAELTNIS UNGUELTIG",
+   "KEINE ANSTEUERUNG DA PERIODENDAUER UNGUELTIG",
+   "KEINE ANSTEUERUNG DA ANSTEUERBEDINGUNG NICHT ERFUELLT"
+  ],
+  "lines": 183
+ },
+ {
+  "name": "FS_QUICK_LESEN",
+  "comment": "Auslesen des QUICK Fehlerspeichers",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "F_ANZ_NR",
+    "type": "int",
+    "comment": "Anzahl der gespeicherten Fehler"
+   },
+   {
+    "name": "F_BSZ_AKT",
+    "type": "real",
+    "comment": "Betriebsstundenzahler aktuell"
+   },
+   {
+    "name": "F_BSZ_ALT",
+    "type": "real",
+    "comment": "Betriebsstundenzaehler beim letzten Loeschen"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "0.1",
+   "0.1"
+  ],
+  "lines": 191
+ },
+ {
+  "name": "FS_LESEN",
+  "comment": "Auslesen des Fehlerspeichers",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "F_ART_ANZ",
+    "type": "int",
+    "comment": "Anzahl der Fehlerarten des SG"
+   },
+   {
+    "name": "F_UW_ANZ",
+    "type": "int",
+    "comment": "Anzahl der Umweltbedingungen des einzelnen Fehlers"
+   },
+   {
+    "name": "F_ANZ_NR",
+    "type": "int",
+    "comment": "Anzahl der gespeicherten Fehler"
+   },
+   {
+    "name": "F_ORT_NR",
+    "type": "int",
+    "comment": "Fehlercode des SG als Index"
+   },
+   {
+    "name": "F_ORT_TEXT",
+    "type": "string",
+    "comment": "Fehlercode des SG als Text"
+   },
+   {
+    "name": "F_HFK",
+    "type": "int",
+    "comment": "Haeufigkeit des einzelnen Fehlers"
+   },
+   {
+    "name": "F_LOGISTIK",
+    "type": "int",
+    "comment": "Fehlerlogistikzaehler"
+   },
+   {
+    "name": "F_LZ",
+    "type": "int",
+    "comment": "Fehlerlogistikzaehler"
+   },
+   {
+    "name": "F_ART1_NR",
+    "type": "int",
+    "comment": "Fehlerart 1 Index"
+   },
+   {
+    "name": "F_ART1_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 1 Text"
+   },
+   {
+    "name": "F_ART2_NR",
+    "type": "int",
+    "comment": "Fehlerart 2 Index"
+   },
+   {
+    "name": "F_ART2_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 2 Text"
+   },
+   {
+    "name": "F_ART3_NR",
+    "type": "int",
+    "comment": "Fehlerart 3 Index"
+   },
+   {
+    "name": "F_ART3_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 3 Text"
+   },
+   {
+    "name": "F_ART4_NR",
+    "type": "int",
+    "comment": "Fehlerart 4 Index"
+   },
+   {
+    "name": "F_ART4_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 4 Text"
+   },
+   {
+    "name": "F_ART5_NR",
+    "type": "int",
+    "comment": "Fehlerart 5 Index"
+   },
+   {
+    "name": "F_ART5_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 5 Text"
+   },
+   {
+    "name": "F_ART6_NR",
+    "type": "int",
+    "comment": "Fehlerart 6 Index"
+   },
+   {
+    "name": "F_ART6_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 6 Text"
+   },
+   {
+    "name": "F_ART7_NR",
+    "type": "int",
+    "comment": "Fehlerart 7 Index"
+   },
+   {
+    "name": "F_ART7_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 7 Text"
+   },
+   {
+    "name": "F_ART8_NR",
+    "type": "int",
+    "comment": "Fehlerart 8 Index"
+   },
+   {
+    "name": "F_ART8_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 8  Text"
+   },
+   {
+    "name": "F_ART",
+    "type": "string",
+    "comment": "Fehlerartbyte"
+   },
+   {
+    "name": "F_UW1_NR",
+    "type": "int",
+    "comment": "Satz 1 Umweltbedingung 1 Index"
+   },
+   {
+    "name": "F_UW1_TEXT",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 1 Einheit"
+   },
+   {
+    "name": "F_UW1_EINH",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 1 Text"
+   },
+   {
+    "name": "F_UW1_WERT",
+    "type": "real",
+    "comment": "Satz 1 Umweltbedingung 1 Wert"
+   },
+   {
+    "name": "F_UW2_NR",
+    "type": "int",
+    "comment": "Satz 1 Umweltbedingung 2 Index"
+   },
+   {
+    "name": "F_UW2_TEXT",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 2 Text"
+   },
+   {
+    "name": "F_UW2_EINH",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 2 Einheit"
+   },
+   {
+    "name": "F_UW2_WERT",
+    "type": "real",
+    "comment": "Satz 1 Umweltbedingung 2 Wert"
+   },
+   {
+    "name": "F_UW3_NR",
+    "type": "int",
+    "comment": "Satz 1 Umweltbedingung 3 Index"
+   },
+   {
+    "name": "F_UW3_TEXT",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 3 Text"
+   },
+   {
+    "name": "F_UW3_EINH",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 3 Einheit"
+   },
+   {
+    "name": "F_UW3_WERT",
+    "type": "real",
+    "comment": "Satz 1 Umweltbedingung 3 Wert"
+   },
+   {
+    "name": "F_UW4_NR",
+    "type": "int",
+    "comment": "Satz 1 Umweltbedingung 4 Index"
+   },
+   {
+    "name": "F_UW4_TEXT",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 4 Text"
+   },
+   {
+    "name": "F_UW4_EINH",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 4 Einheit"
+   },
+   {
+    "name": "F_UW4_WERT",
+    "type": "real",
+    "comment": "Satz  1 Umweltbedingung 4  Wert"
+   },
+   {
+    "name": "F_UW5_NR",
+    "type": "int",
+    "comment": "Satz 2 Umweltbedingung 1 Index"
+   },
+   {
+    "name": "F_UW5_TEXT",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 1 Text"
+   },
+   {
+    "name": "F_UW5_EINH",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 1 Einheit"
+   },
+   {
+    "name": "F_UW5_WERT",
+    "type": "real",
+    "comment": "Satz  2 Umweltbedingung 1  Wert"
+   },
+   {
+    "name": "F_UW6_NR",
+    "type": "int",
+    "comment": "Satz 2 Umweltbedingung 2 Index"
+   },
+   {
+    "name": "F_UW6_TEXT",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 2 Text"
+   },
+   {
+    "name": "F_UW6_EINH",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 2 Einheit"
+   },
+   {
+    "name": "F_UW6_WERT",
+    "type": "real",
+    "comment": "Satz  2 Umweltbedingung 2  Wert"
+   },
+   {
+    "name": "F_UW7_NR",
+    "type": "int",
+    "comment": "Satz 2 Umweltbedingung 3 Index"
+   },
+   {
+    "name": "F_UW7_TEXT",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 3 Text"
+   },
+   {
+    "name": "F_UW7_EINH",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 3 Einheit"
+   },
+   {
+    "name": "F_UW7_WERT",
+    "type": "real",
+    "comment": "Satz  2 Umweltbedingung 3  Wert"
+   },
+   {
+    "name": "F_UW8_NR",
+    "type": "int",
+    "comment": "Satz 2 Umweltbedingung 4 Index"
+   },
+   {
+    "name": "F_UW8_TEXT",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 4 Text"
+   },
+   {
+    "name": "F_UW8_EINH",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 4 Einheit"
+   },
+   {
+    "name": "F_UW8_WERT",
+    "type": "real",
+    "comment": "Satz  2 Umweltbedingung 4  Wert"
+   },
+   {
+    "name": "F_UW9_NR",
+    "type": "int",
+    "comment": "Satz 3 Umweltbedingung 1 Index"
+   },
+   {
+    "name": "F_UW9_TEXT",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 1 Text"
+   },
+   {
+    "name": "F_UW9_EINH",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 1 Einheit"
+   },
+   {
+    "name": "F_UW9_WERT",
+    "type": "real",
+    "comment": "Satz 3 Umweltbedingung 1  Wert"
+   },
+   {
+    "name": "F_UW10_NR",
+    "type": "int",
+    "comment": "Satz 3 Umweltbedingung 2 Index"
+   },
+   {
+    "name": "F_UW10_TEXT",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 2 Text"
+   },
+   {
+    "name": "F_UW10_EINH",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 2 Einheit"
+   },
+   {
+    "name": "F_UW10_WERT",
+    "type": "real",
+    "comment": "Satz  3 Umweltbedingung 2  Wert"
+   },
+   {
+    "name": "F_UW11_NR",
+    "type": "int",
+    "comment": "Satz 3 Umweltbedingung 3 Index"
+   },
+   {
+    "name": "F_UW11_TEXT",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 3 Text"
+   },
+   {
+    "name": "F_UW11_EINH",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 3 Einheit"
+   },
+   {
+    "name": "F_UW11_WERT",
+    "type": "real",
+    "comment": "Satz  3 Umweltbedingung 3  Wert"
+   },
+   {
+    "name": "F_UW12_NR",
+    "type": "int",
+    "comment": "Satz 3 Umweltbedingung 4 Index"
+   },
+   {
+    "name": "F_UW12_TEXT",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 4 Text"
+   },
+   {
+    "name": "F_UW12_EINH",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 4 Einheit"
+   },
+   {
+    "name": "F_UW12_WERT",
+    "type": "real",
+    "comment": "Satz 3 Umweltbedingung 4  Wert"
+   },
+   {
+    "name": "F_HEX_CODE",
+    "type": "binary",
+    "comment": "Hexdump des Fehlersatzes"
+   }
+  ],
+  "telegrams": [
+   "12 05 04 01"
+  ],
+  "tables": [
+   "FArtMatrix",
+   "FArtTexte",
+   "FOrtTexte",
+   "FUmweltTexte",
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "OKAY",
+   "JobResult",
+   "SB",
+   "STATUS_TEXT",
+   "OKAY",
+   "FOrtTexte",
+   "ORT",
+   "ORTTEXT",
+   "UW_1",
+   "UW_2",
+   "UW_3",
+   "FArtMatrix",
+   "ORT",
+   "A1_1",
+   "A1_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A2_1",
+   "A2_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A3_1",
+   "A3_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A4_1",
+   "A4_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A5_1",
+   "A5_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A6_1",
+   "A6_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A7_1",
+   "A7_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A8_1",
+   "A8_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "aufgetreten vor (rel. BZ)",
+   "0.1",
+   "0.1",
+   "h",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "aufgetreten vor (rel. BZ)",
+   "0.1",
+   "0.1",
+   "h",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "aufgetreten vor (rel. BZ)",
+   "0.1",
+   "0.1",
+   "h",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "OKAY"
+  ],
+  "lines": 6329
+ },
+ {
+  "name": "FS_SHADOW_LESEN",
+  "comment": "Auslesen des Fehlerspeichers",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "F_ANZ_NR",
+    "type": "int",
+    "comment": "Anzahl der gespeicherten Fehler"
+   },
+   {
+    "name": "F_ORT_NR",
+    "type": "int",
+    "comment": "Fehlercode des SG als Index"
+   },
+   {
+    "name": "F_ORT_TEXT",
+    "type": "string",
+    "comment": "Fehlercode des SG als Text"
+   },
+   {
+    "name": "F_HFK",
+    "type": "int",
+    "comment": "Haeufigkeit des einzelnen Fehlers"
+   },
+   {
+    "name": "F_LOGISTIK",
+    "type": "int",
+    "comment": "Fehlerlogistikzaehler"
+   },
+   {
+    "name": "F_LZ",
+    "type": "int",
+    "comment": "Fehlerlogistikzaehler"
+   },
+   {
+    "name": "F_ART_ANZ",
+    "type": "int",
+    "comment": "Anzahl der Fehlerarten des SG"
+   },
+   {
+    "name": "F_UW_ANZ",
+    "type": "int",
+    "comment": "Anzahl der Umweltbedingungen des einzelnen Fehlers"
+   },
+   {
+    "name": "F_ART1_AKT_NR",
+    "type": "int",
+    "comment": "Fehlerart 1 Index (Aktuell)"
+   },
+   {
+    "name": "F_ART1_AKT_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 1 Text (Aktuell)"
+   },
+   {
+    "name": "F_ART2_AKT_NR",
+    "type": "int",
+    "comment": "Fehlerart 2 Index (Aktuell)"
+   },
+   {
+    "name": "F_ART2_AKT_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 2 Text (Aktuell)"
+   },
+   {
+    "name": "F_ART3_AKT_NR",
+    "type": "int",
+    "comment": "Fehlerart 3 Index (Aktuell)"
+   },
+   {
+    "name": "F_ART3_AKT_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 3 Text (Aktuell)"
+   },
+   {
+    "name": "F_ART4_AKT_NR",
+    "type": "int",
+    "comment": "Fehlerart 4 Index (Aktuell)"
+   },
+   {
+    "name": "F_ART4_AKT_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 4 Text (Aktuell)"
+   },
+   {
+    "name": "F_ART5_AKT_NR",
+    "type": "int",
+    "comment": "Fehlerart 5 Index (Aktuell)"
+   },
+   {
+    "name": "F_ART5_AKT_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 5 Text (Aktuell)"
+   },
+   {
+    "name": "F_ART6_AKT_NR",
+    "type": "int",
+    "comment": "Fehlerart 6 Index (Aktuell)"
+   },
+   {
+    "name": "F_ART6_AKT_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 6 Text (Aktuell)"
+   },
+   {
+    "name": "F_ART7_AKT_NR",
+    "type": "int",
+    "comment": "Fehlerart 7 Index (Aktuell)"
+   },
+   {
+    "name": "F_ART7_AKT_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 7 Text (Aktuell)"
+   },
+   {
+    "name": "F_ART8_AKT_NR",
+    "type": "int",
+    "comment": "Fehlerart 8 Index (Aktuell)"
+   },
+   {
+    "name": "F_ART8_AKT_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 8  Text (Aktuell)"
+   },
+   {
+    "name": "F_ART_AKT",
+    "type": "string",
+    "comment": "Fehlerart (Aktuell)"
+   },
+   {
+    "name": "F_ART1_E_NR",
+    "type": "int",
+    "comment": "Fehlerart 1 Index (Entprellt)"
+   },
+   {
+    "name": "F_ART1_E_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 1 Text (Entprellt)"
+   },
+   {
+    "name": "F_ART2_E_NR",
+    "type": "int",
+    "comment": "Fehlerart 2 Index (Entprellt)"
+   },
+   {
+    "name": "F_ART2_E_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 2 Text (Entprellt)"
+   },
+   {
+    "name": "F_ART3_E_NR",
+    "type": "int",
+    "comment": "Fehlerart 3 Index (Entprellt)"
+   },
+   {
+    "name": "F_ART3_E_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 3 Text (Entprellt)"
+   },
+   {
+    "name": "F_ART4_E_NR",
+    "type": "int",
+    "comment": "Fehlerart 4 Index (Entprellt)"
+   },
+   {
+    "name": "F_ART4_E_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 4 Text (Entprellt)"
+   },
+   {
+    "name": "F_ART5_E_NR",
+    "type": "int",
+    "comment": "Fehlerart 5 Index (Entprellt)"
+   },
+   {
+    "name": "F_ART5_E_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 5 Text (Entprellt)"
+   },
+   {
+    "name": "F_ART6_E_NR",
+    "type": "int",
+    "comment": "Fehlerart 6 Index (Entprellt)"
+   },
+   {
+    "name": "F_ART6_E_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 6 Text (Entprellt)"
+   },
+   {
+    "name": "F_ART7_E_NR",
+    "type": "int",
+    "comment": "Fehlerart 7 Index (Entprellt)"
+   },
+   {
+    "name": "F_ART7_E_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 7 Text (Entprellt)"
+   },
+   {
+    "name": "F_ART8_E_NR",
+    "type": "int",
+    "comment": "Fehlerart 8 Index (Entprellt)"
+   },
+   {
+    "name": "F_ART8_E_TEXT",
+    "type": "string",
+    "comment": "Fehlerart 8 Text (Entprellt)"
+   },
+   {
+    "name": "F_ART_ENT",
+    "type": "string",
+    "comment": "Fehlerart (Entprellt)"
+   },
+   {
+    "name": "F_FILTER_Z",
+    "type": "int",
+    "comment": "Fehlerfilterzaehler"
+   },
+   {
+    "name": "F_UW1_NR",
+    "type": "int",
+    "comment": "Satz 1 Umweltbedingung 1 Index"
+   },
+   {
+    "name": "F_UW1_TEXT",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 1 Einheit"
+   },
+   {
+    "name": "F_UW1_EINH",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 1 Text"
+   },
+   {
+    "name": "F_UW1_WERT",
+    "type": "real",
+    "comment": "Satz 1 Umweltbedingung 1 Wert"
+   },
+   {
+    "name": "F_UW2_NR",
+    "type": "int",
+    "comment": "Satz 1 Umweltbedingung 2 Index"
+   },
+   {
+    "name": "F_UW2_TEXT",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 2 Text"
+   },
+   {
+    "name": "F_UW2_EINH",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 2 Einheit"
+   },
+   {
+    "name": "F_UW2_WERT",
+    "type": "real",
+    "comment": "Satz 1 Umweltbedingung 2 Wert"
+   },
+   {
+    "name": "F_UW3_NR",
+    "type": "int",
+    "comment": "Satz 1 Umweltbedingung 3 Index"
+   },
+   {
+    "name": "F_UW3_TEXT",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 3 Text"
+   },
+   {
+    "name": "F_UW3_EINH",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 3 Einheit"
+   },
+   {
+    "name": "F_UW3_WERT",
+    "type": "real",
+    "comment": "Satz 1 Umweltbedingung 3 Wert"
+   },
+   {
+    "name": "F_UW1_2_NR",
+    "type": "int",
+    "comment": "Satz 2 Umweltbedingung 1 Index"
+   },
+   {
+    "name": "F_UW1_2_TEXT",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 1 Einheit"
+   },
+   {
+    "name": "F_UW1_2_EINH",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 1 Text"
+   },
+   {
+    "name": "F_UW1_2_WERT",
+    "type": "real",
+    "comment": "Satz 2 Umweltbedingung 1 Wert"
+   },
+   {
+    "name": "F_UW2_2_NR",
+    "type": "int",
+    "comment": "Satz 2 Umweltbedingung 2 Index"
+   },
+   {
+    "name": "F_UW2_2_TEXT",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 2 Text"
+   },
+   {
+    "name": "F_UW2_2_EINH",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 2 Einheit"
+   },
+   {
+    "name": "F_UW2_2_WERT",
+    "type": "real",
+    "comment": "Satz 2 Umweltbedingung 2 Wert"
+   },
+   {
+    "name": "F_UW3_2_NR",
+    "type": "int",
+    "comment": "Satz 2 Umweltbedingung 3 Index"
+   },
+   {
+    "name": "F_UW3_2_TEXT",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 3 Text"
+   },
+   {
+    "name": "F_UW3_2_EINH",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 3 Einheit"
+   },
+   {
+    "name": "F_UW3_2_WERT",
+    "type": "real",
+    "comment": "Satz 2 Umweltbedingung 3 Wert"
+   },
+   {
+    "name": "F_UW1_3_NR",
+    "type": "int",
+    "comment": "Satz 3 Umweltbedingung 1 Index"
+   },
+   {
+    "name": "F_UW1_3_TEXT",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 1 Einheit"
+   },
+   {
+    "name": "F_UW1_3_EINH",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 1 Text"
+   },
+   {
+    "name": "F_UW1_3_WERT",
+    "type": "real",
+    "comment": "Satz 3 Umweltbedingung 1 Wert"
+   },
+   {
+    "name": "F_UW2_3_NR",
+    "type": "int",
+    "comment": "Satz 3 Umweltbedingung 2 Index"
+   },
+   {
+    "name": "F_UW2_3_TEXT",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 2 Text"
+   },
+   {
+    "name": "F_UW2_3_EINH",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 2 Einheit"
+   },
+   {
+    "name": "F_UW2_3_WERT",
+    "type": "real",
+    "comment": "Satz 3 Umweltbedingung 2 Wert"
+   },
+   {
+    "name": "F_UW3_3_NR",
+    "type": "int",
+    "comment": "Satz 3 Umweltbedingung 3 Index"
+   },
+   {
+    "name": "F_UW3_3_TEXT",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 3 Text"
+   },
+   {
+    "name": "F_UW3_3_EINH",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 3 Einheit"
+   },
+   {
+    "name": "F_UW3_3_WERT",
+    "type": "real",
+    "comment": "Satz 3 Umweltbedingung 3 Wert"
+   },
+   {
+    "name": "F_UW4_NR",
+    "type": "int",
+    "comment": "Satz 1 Umweltbedingung 4 Index"
+   },
+   {
+    "name": "F_UW4_TEXT",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 4 Text"
+   },
+   {
+    "name": "F_UW4_EINH",
+    "type": "string",
+    "comment": "Satz 1 Umweltbedingung 4 Einheit"
+   },
+   {
+    "name": "F_UW4_WERT",
+    "type": "real",
+    "comment": "Satz  1 Umweltbedingung 4  Wert"
+   },
+   {
+    "name": "F_UW4_2_NR",
+    "type": "int",
+    "comment": "Satz 2 Umweltbedingung 4 Index"
+   },
+   {
+    "name": "F_UW4_2_TEXT",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 4 Text"
+   },
+   {
+    "name": "F_UW4_2_EINH",
+    "type": "string",
+    "comment": "Satz 2 Umweltbedingung 4 Einheit"
+   },
+   {
+    "name": "F_UW4_2_WERT",
+    "type": "real",
+    "comment": "Satz 2 Umweltbedingung 4  Wert"
+   },
+   {
+    "name": "F_UW4_3_NR",
+    "type": "int",
+    "comment": "Satz 3 Umweltbedingung 4 Index"
+   },
+   {
+    "name": "F_UW4_3_TEXT",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 4 Text"
+   },
+   {
+    "name": "F_UW4_3_EINH",
+    "type": "string",
+    "comment": "Satz 3 Umweltbedingung 4 EINH"
+   },
+   {
+    "name": "F_UW4_3_WERT",
+    "type": "real",
+    "comment": "Satz 3 Umweltbedingung 4  Wert"
+   },
+   {
+    "name": "F_HEX",
+    "type": "binary",
+    "comment": "Hex-Dump"
+   }
+  ],
+  "telegrams": [
+   "12 05 14 01"
+  ],
+  "tables": [
+   "FArtMatrix",
+   "FArtTexte",
+   "FOrtTexte",
+   "FUmweltTexte",
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "OKAY",
+   "JobResult",
+   "SB",
+   "STATUS_TEXT",
+   "OKAY",
+   "FOrtTexte",
+   "ORT",
+   "ORTTEXT",
+   "UW_1",
+   "UW_2",
+   "UW_3",
+   "FArtMatrix",
+   "ORT",
+   "A1_1",
+   "A1_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A2_1",
+   "A2_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A3_1",
+   "A3_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A4_1",
+   "A4_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A5_1",
+   "A5_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A6_1",
+   "A6_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A7_1",
+   "A7_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A8_1",
+   "A8_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A1_1",
+   "A1_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A2_1",
+   "A2_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A3_1",
+   "A3_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A4_1",
+   "A4_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A5_1",
+   "A5_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A6_1",
+   "A6_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A7_1",
+   "A7_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FArtMatrix",
+   "ORT",
+   "A8_1",
+   "A8_0",
+   "FArtTexte",
+   "ARTNR",
+   "ARTTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "Reset_Status_Register",
+   "DIV_NULL",
+   "WATCHDOG",
+   "extern_normal",
+   "nicht_definiert",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "rel. Betriebsstundenzaehler",
+   "0.1",
+   "0.1",
+   "h",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "Reset_Status_Register",
+   "DIV_NULL",
+   "WATCHDOG",
+   "extern_normal",
+   "nicht_definiert",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "rel. Betriebstundenzaehler",
+   "0.1",
+   "0.1",
+   "h",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "Reset_Status_Register",
+   "DIV_NULL",
+   "WATCHDOG",
+   "extern_normal",
+   "nicht_definiert",
+   "FUmweltTexte",
+   "UWNR",
+   "UWF_A",
+   "UWF_B",
+   "UWF_C",
+   "FUmweltTexte",
+   "UWNR",
+   "UW_EINH",
+   "FUmweltTexte",
+   "UWNR",
+   "UWTEXT",
+   "rel. Betriebstundenzaehler",
+   "0.1",
+   "0.1",
+   "h",
+   "OKAY"
+  ],
+  "lines": 7542
+ },
+ {
+  "name": "FS_LOESCHEN",
+  "comment": "Loeschen des Fehlerspeichers",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [
+   "12 04 05"
+  ],
+  "tables": [
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "JobResult",
+   "SB",
+   "STATUS_TEXT"
+  ],
+  "lines": 71
+ },
+ {
+  "name": "DIAGNOSE_ERHALTEN",
+  "comment": "Erhalten der Diagnose",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [
+   "12 04 9E"
+  ],
+  "tables": [
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "JobResult",
+   "SB",
+   "STATUS_TEXT"
+  ],
+  "lines": 71
+ },
+ {
+  "name": "DIAGNOSE_ENDE",
+  "comment": "Ende der Diagnose",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [
+   "12 04 9F"
+  ],
+  "tables": [
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "JobResult",
+   "SB",
+   "STATUS_TEXT"
+  ],
+  "lines": 71
+ },
+ {
+  "name": "SYSTEM_ADRESSEN_LESEN",
+  "comment": "Auslesen der System-Adressen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "ADRESSE_UPROG",
+    "type": "string",
+    "comment": "Adresse Programmierspannung"
+   },
+   {
+    "name": "ADRESSE_DATEN_REFERENZ",
+    "type": "string",
+    "comment": "Adresse Daten Referenz"
+   },
+   {
+    "name": "ADRESSE_ZIF_BACKUP",
+    "type": "string",
+    "comment": "Adresse Einfachablage"
+   },
+   {
+    "name": "ADRESSE_LOESCHDAUER",
+    "type": "string",
+    "comment": "Adresse Loeschdauer"
+   },
+   {
+    "name": "ADRESSE_HW_REFERENZ",
+    "type": "string",
+    "comment": "Adresse HW Referenz"
+   },
+   {
+    "name": "ADRESSE_PRG_REFERENZ",
+    "type": "string",
+    "comment": "Adresse Programm Referenz"
+   },
+   {
+    "name": "ADRESSE_AIF",
+    "type": "string",
+    "comment": "Adresse Anwender Info Feld"
+   },
+   {
+    "name": "ADRESSE_MAX_BLOCK_LAENGE",
+    "type": "string",
+    "comment": "Adresse der maximalen Blocklaenge"
+   },
+   {
+    "name": "ADRESSE_HERST_FERT_DATUM",
+    "type": "string",
+    "comment": "Adresse des Hersteller Fertigungsdatum"
+   },
+   {
+    "name": "ADRESSE_EEPROM_SUBSTITUT",
+    "type": "string",
+    "comment": "Adresse des EEPROM-Substituts"
+   }
+  ],
+  "telegrams": [
+   "12 04 0D"
+  ],
+  "tables": [
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "JobResult",
+   "SB",
+   "STATUS_TEXT"
+  ],
+  "lines": 1041
+ },
+ {
+  "name": "AIF_LESEN",
+  "comment": "Auslesen des Anwender-Info-Feldes",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "AIF_FG_NR",
+    "type": "string",
+    "comment": "Fahrgestellnummer"
+   },
+   {
+    "name": "AIF_DATUM",
+    "type": "string",
+    "comment": "Fertigungsdatum"
+   },
+   {
+    "name": "AIF_AENDERUNGS_INDEX",
+    "type": "string",
+    "comment": "Aenderungsindex"
+   },
+   {
+    "name": "AIF_SW_NR",
+    "type": "long",
+    "comment": "Softwarenummer"
+   },
+   {
+    "name": "AIF_BEHOERDEN_NR",
+    "type": "long",
+    "comment": "Behoerdennummer"
+   },
+   {
+    "name": "AIF_ZB_NR",
+    "type": "long",
+    "comment": "Zusbaunummer"
+   },
+   {
+    "name": "AIF_ANZAHL_PROG",
+    "type": "int",
+    "comment": "Anzahl Programmiervorgaenge"
+   }
+  ],
+  "telegrams": [
+   "12 09 06 02 00 00 00 00"
+  ],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY"
+  ],
+  "lines": 222
+ },
+ {
+  "name": "DATENSATZNUMMER_LESEN",
+  "comment": "Auslesen der Datensatznummer",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "DS_NR",
+    "type": "string",
+    "comment": "Datensatznummer"
+   }
+  ],
+  "telegrams": [
+   "12 09 06 02 00 00 00 00"
+  ],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY",
+   "OKAY",
+   "XXXX"
+  ],
+  "lines": 203
+ },
+ {
+  "name": "MAX_BLOCK_LESEN",
+  "comment": "Auslesen der maximalen Blocklaenge",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "MAX_BLOCK_WERT",
+    "type": "int",
+    "comment": "Blocklaenge in Byte"
+   }
+  ],
+  "telegrams": [
+   "12 09 06 02 00 00 00 00"
+  ],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "OKAY"
+  ],
+  "lines": 164
+ },
+ {
+  "name": "UPROG_EIN",
+  "comment": "Programmierspannung einschalten",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": "\"OKAY\", wenn fehlerfrei"
+   },
+   {
+    "name": "STATUS_UPROG_WERT",
+    "type": "real",
+    "comment": "Programmierspannung als Info zurueck"
+   },
+   {
+    "name": "STATUS_UPROG_EINH",
+    "type": "string",
+    "comment": "Einheit V"
+   }
+  ],
+  "telegrams": [
+   "12 09 06 02 00 00 00 00"
+  ],
+  "tables": [],
+  "calls": [
+   "xprog"
+  ],
+  "strings": [
+   "0.0005",
+   "0.0005",
+   "V"
+  ],
+  "lines": 202
+ },
+ {
+  "name": "UPROG_AUS",
+  "comment": "Programmierspannung ausschalten",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": "\"OKAY\", wenn fehlerfrei"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [
+   "xprog"
+  ],
+  "strings": [
+   "OKAY"
+  ],
+  "lines": 16
+ },
+ {
+  "name": "CO_ABGLEICH_LESEN",
+  "comment": "CO-Abgleich lesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": "\"OKAY\", wenn fehlerfrei"
+   },
+   {
+    "name": "STATUS_CO_ABGLEICH_WERT",
+    "type": "int",
+    "comment": "Aktuellen Abgleichwert"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 23
+ },
+ {
+  "name": "CO_ABGLEICH_VERSTELLEN",
+  "comment": "CO-Abgleich lesen",
+  "args": [
+   {
+    "name": "CO_VERSTELL_WERT",
+    "type": "int",
+    "comment": "Neuer Verstellwert"
+   }
+  ],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": "\"OKAY\", wenn fehlerfrei"
+   }
+  ],
+  "telegrams": [
+   "12 06 41 01 00"
+  ],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 32
+ },
+ {
+  "name": "CO_ABGLEICH_PROGRAMMIEREN",
+  "comment": "CO-Abgleich programmieren",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": "\"OKAY\", wenn fehlerfrei"
+   },
+   {
+    "name": "STATUS_CO_PROGRAMMIEREN_WERT",
+    "type": "int",
+    "comment": "Aktuellen Abgleichwert"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 23
+ },
+ {
+  "name": "ADAP_SELEKTIV_ZURUECK",
+  "comment": "Adaptionen loeschen",
+  "args": [
+   {
+    "name": "AUSWAHLBYTE",
+    "type": "long",
+    "comment": "Auswahlbyte fuer das Selektieren"
+   }
+  ],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 25
+ },
+ {
+  "name": "STATUS_LMM_MASSE",
+  "comment": "Luftmenge lesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_LMM_MASSE_WERT",
+    "type": "real",
+    "comment": "Ergebnis Luftmenge"
+   },
+   {
+    "name": "STAT_LMM_MASSE_EINH",
+    "type": "string",
+    "comment": "Einheit Luftmenge"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "1000",
+   "1000",
+   "65536",
+   "65536",
+   "m^3/h"
+  ],
+  "lines": 141
+ },
+ {
+  "name": "STATUS_EINSPRITZZEIT",
+  "comment": "Auslesen der Einspritzzeit pro Umdrehung",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_EINSPRITZZEIT_WERT",
+    "type": "real",
+    "comment": "Ergebnis Einspritzzeit"
+   },
+   {
+    "name": "STAT_EINSPRITZZEIT_EINH",
+    "type": "string",
+    "comment": "Einheit Einspritzzeit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "2097",
+   "2097",
+   "524288",
+   "524288",
+   "ms"
+  ],
+  "lines": 141
+ },
+ {
+  "name": "STATUS_LS_VKAT_SIGNAL_1",
+  "comment": "Lambdasondendifferenzspannung 1",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_LS_VKAT_SIGNAL_1_WERT",
+    "type": "real",
+    "comment": ""
+   },
+   {
+    "name": "STAT_LS_VKAT_SIGNAL_1_EINH",
+    "type": "string",
+    "comment": "Einheit V"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "4.88e-3",
+   "4.88e-3",
+   "V"
+  ],
+  "lines": 96
+ },
+ {
+  "name": "STATUS_LAMBDA_INTEGRATOR_1",
+  "comment": "Lambdaregelfaktor auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_LAMBDA_INTEGRATOR_1_WERT",
+    "type": "real",
+    "comment": "Ergebnis Lambdaregelfaktor"
+   },
+   {
+    "name": "STAT_LAMBDA_INTEGRATOR_1_EINH",
+    "type": "string",
+    "comment": "Einheit Lambdaregelfaktor"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "128",
+   "128",
+   "--"
+  ],
+  "lines": 96
+ },
+ {
+  "name": "STATUS_LAMBDA_ADD_1",
+  "comment": "Adaption Gemisch additiv auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_LAMBDA_ADD_1_WERT",
+    "type": "real",
+    "comment": "Ergebnis Adaption Gemisch additiv"
+   },
+   {
+    "name": "STAT_LAMBDA_ADD_1_EINH",
+    "type": "string",
+    "comment": "Einheit Adaption Gemisch additiv"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "-256",
+   "-256",
+   "ms"
+  ],
+  "lines": 125
+ },
+ {
+  "name": "STATUS_LAMBDA_MUL_1",
+  "comment": "Adaption Gemisch multiplikativ auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_LAMBDA_MUL_1_WERT",
+    "type": "real",
+    "comment": "Ergebnis Adaption Gemisch multiplikativ"
+   },
+   {
+    "name": "STAT_LAMBDA_MUL_1_EINH",
+    "type": "string",
+    "comment": "Einheit Adaption Gemisch multiplikativ"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "OKAY",
+   "128",
+   "128",
+   "[1]"
+  ],
+  "lines": 93
+ },
+ {
+  "name": "ECU_CONFIG",
+  "comment": "Ident-Daten fuer DME",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": "Status der Kommunikation (z.B. ACK)"
+   },
+   {
+    "name": "EGS_VORHANDEN",
+    "type": "int",
+    "comment": "EGS vorhanden 1=ja ,  0=nein , 0xff=nicht unterstuetzt"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "OKAY"
+  ],
+  "lines": 107
+ }
+]

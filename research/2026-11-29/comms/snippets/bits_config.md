@@ -1,0 +1,20 @@
+| Byte | Mask | Value | Name |
+|---|---|---|---|
+| 3 | `0x10` | `0x10` | `CONFIG_GE` |
+| 3 | `0x04` | `0x04` | `CONFIG_KAT` |
+| 3 | `0x02` | `0x02` | `CONFIG_2FL` |
+| 3 | `0x01` | `0x01` | `CONFIG_1FL` |
+| 4 | `0x80` | `0x80` | `CONFIG_KOMBI` |
+| 4 | `0x20` | `0x20` | `CONFIG_SSP` |
+| 4 | `0x10` | `0x10` | `CONFIG_ELUEFTER` |
+| 4 | `0x08` | `0x08` | `CONFIG_MIL` |
+| 4 | `0x04` | `0x04` | `CONFIG_AKLAPPE` |
+| 4 | `0x02` | `0x02` | `CONFIG_AC` |
+| 5 | `0x80` | `0x80` | `CONFIG_REGEL` |
+| 5 | `0x40` | `0x40` | `CONFIG_MONITOR` |
+| 5 | `0x08` | `0x08` | `CONFIG_MFL` |
+| 5 | `0x02` | `0x02` | `CONFIG_ASC` |
+| 5 | `0x20` | `0x20` | `CONFIG_SLP` |
+| 5 | `0x10` | `0x10` | `CONFIG_LDP` |
+| 6 | `0x20` | `0x20` | `CONFIG_P_COIL` |
+| 6 | `0x01` | `0x01` | `CONFIG_DMTL_H` |

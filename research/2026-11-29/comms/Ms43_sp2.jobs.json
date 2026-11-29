@@ -1,0 +1,647 @@
+[
+ {
+  "name": "INITIALISIERUNG",
+  "comment": "Default Init-Job",
+  "args": [],
+  "results": [
+   {
+    "name": "DONE",
+    "type": "int",
+    "comment": "1 wenn job erfolgreich 0 wenn job nicht erfolgreich"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [
+   "xawlen",
+   "xconnect",
+   "xreps",
+   "xsetpar",
+   "xstopf"
+  ],
+  "strings": [],
+  "lines": 43
+ },
+ {
+  "name": "INFO",
+  "comment": "Information SGBD",
+  "args": [],
+  "results": [
+   {
+    "name": "ECU",
+    "type": "string",
+    "comment": "Steuergeraet im Klartext"
+   },
+   {
+    "name": "ORIGIN",
+    "type": "string",
+    "comment": "Steuergeraete-Verantwortlicher"
+   },
+   {
+    "name": "REVISION",
+    "type": "string",
+    "comment": "Versions-Nummer"
+   },
+   {
+    "name": "AUTHOR",
+    "type": "string",
+    "comment": "Name aller Autoren"
+   },
+   {
+    "name": "COMMENT",
+    "type": "string",
+    "comment": "wichtige Hinweise"
+   },
+   {
+    "name": "SPRACHE",
+    "type": "string",
+    "comment": "deutsch, english"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [
+   "MS 43.0 fuer M52 mit EWS 3",
+   "BMW TP-421 Schiefer",
+   "0.01",
+   "BMW TP-423 Schiefer",
+   "",
+   "deutsch"
+  ],
+  "lines": 32
+ },
+ {
+  "name": "IDENT",
+  "comment": "Ident-Daten fuer DME",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": "Status der Kommunikation (z.B. ACK)"
+   },
+   {
+    "name": "ID_BMW_NR",
+    "type": "string",
+    "comment": "BMW-Teilenummer"
+   },
+   {
+    "name": "ID_HW_NR",
+    "type": "int",
+    "comment": "BMW-Hardwarenummer"
+   },
+   {
+    "name": "ID_COD_INDEX",
+    "type": "string",
+    "comment": "Codier-Index"
+   },
+   {
+    "name": "ID_DIAG_INDEX",
+    "type": "string",
+    "comment": "Diagnose-Index"
+   },
+   {
+    "name": "ID_BUS_INDEX",
+    "type": "string",
+    "comment": "Bus-Index"
+   },
+   {
+    "name": "ID_DATUM_KW",
+    "type": "string",
+    "comment": "Herstelldatum KW"
+   },
+   {
+    "name": "ID_DATUM_JAHR",
+    "type": "string",
+    "comment": "Herstelldatum Jahr"
+   },
+   {
+    "name": "ID_LIEF_NR",
+    "type": "string",
+    "comment": "Lieferanten-Nummer"
+   },
+   {
+    "name": "ID_SW_NR",
+    "type": "string",
+    "comment": "Softwarenummer"
+   },
+   {
+    "name": "ID_AI_NR",
+    "type": "string",
+    "comment": "Aenderungsindex"
+   },
+   {
+    "name": "ID_PROD_NR",
+    "type": "string",
+    "comment": "Produktionsnummer"
+   },
+   {
+    "name": "ID_AIF_VORHANDEN",
+    "type": "int",
+    "comment": "Ist ein AIF vorhanden (0 (nein)/ 1 (ja))"
+   },
+   {
+    "name": "ID_MOTOR",
+    "type": "string",
+    "comment": "Parameter fuer MoTest Motorkennung"
+   },
+   {
+    "name": "ID_LAMBDA_STEREO",
+    "type": "int",
+    "comment": "Parameter fuer MoTest 0=Mono, 1=STEREO"
+   },
+   {
+    "name": "ID_EML",
+    "type": "int",
+    "comment": "Parameter fuer MoTest 0=Kein EML verb, 1=EML M70, 2=EML M73"
+   },
+   {
+    "name": "ID_LU_MESSUNG",
+    "type": "int",
+    "comment": "Parameter fuer MoTest 1=Laufunruhemessung sonst 0"
+   },
+   {
+    "name": "ID_OBD2",
+    "type": "int",
+    "comment": "Parameter fuer MoTest 0=ECE, 1=OBD2-Fahrzeug"
+   },
+   {
+    "name": "ID_SG_HERSTELLER",
+    "type": "int",
+    "comment": "Parameter fuer MoTest 0=Bosch, 1=Siemens-Fahrzeug"
+   },
+   {
+    "name": "ID_EWS_SS",
+    "type": "int",
+    "comment": "Identifikation EWS-Schnittstelle"
+   }
+  ],
+  "telegrams": [
+   "12 04 00"
+  ],
+  "tables": [
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "JobResult",
+   "SB",
+   "STATUS_TEXT",
+   "OKAY",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "M54_430"
+  ],
+  "lines": 750
+ },
+ {
+  "name": "STATUS_MAX_EINGRIFF",
+  "comment": "max Momenteneingriff auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_MAX_EINGRIFF_WERT",
+    "type": "real",
+    "comment": "Ergebnis max Momenteneingriff"
+   },
+   {
+    "name": "STAT_MAX_EINGRIFF_EINH",
+    "type": "string",
+    "comment": "Einheit max Momenteneingriff"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_MAX_ZEITEINGRIFF",
+  "comment": "max Momenteneingriff auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_MAX_ZEITEINGRIFF_WERT",
+    "type": "real",
+    "comment": "Ergebnis max Zeiteingriff"
+   },
+   {
+    "name": "STAT_MAX_ZEITEINGRIFF_EINH",
+    "type": "string",
+    "comment": "Einheit max Zeiteingriff"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_ANZAHL_EINGRIFFE",
+  "comment": "Anzahl der Eingriffe auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_ANZAHL_EINGRIFFE_WERT",
+    "type": "real",
+    "comment": "Ergebnis Anzahl der Eingriffe"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_MOTORDREHZAHL_EINGRIFF",
+  "comment": "Motordrehzahl auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_MOTORDREHZAHL_EINGRIFF_WERT",
+    "type": "real",
+    "comment": "Ergebnis Motordrehzahl"
+   },
+   {
+    "name": "STAT_MOTORDREHZAHL_EINGRIFF_EINH",
+    "type": "string",
+    "comment": "Einheit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_MOTORTEMP_EINGRIFF",
+  "comment": "Motortemperatur auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_MOTORTEMP_EINGRIFF_WERT",
+    "type": "real",
+    "comment": "Ergebnis Motortemperatur"
+   },
+   {
+    "name": "STAT_MOTORTEMP_EINGRIFF_EINH",
+    "type": "string",
+    "comment": "Einheit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_PEDALWERT_EINGRIFF",
+  "comment": "Pedalwert auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_PEDALWERT_EINGRIFF_WERT",
+    "type": "real",
+    "comment": "Ergebnis Pedalwert"
+   },
+   {
+    "name": "STAT_PEDALWERT_EINGRIFF_EINH",
+    "type": "string",
+    "comment": "Einheit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_DK_WERT_EINGRIFF",
+  "comment": "DK-Wert auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_DK_WERT_EINGRIFF_WERT",
+    "type": "real",
+    "comment": "Ergebnis DK-Winkel"
+   },
+   {
+    "name": "STAT_DK_WERT_EINGRIFF_EINH",
+    "type": "string",
+    "comment": "Einheit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_LL_STELLER_EINGRIFF",
+  "comment": "LL-Steller-Wert auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_LL_STELLER_EINGRIFF_WERT",
+    "type": "real",
+    "comment": "Ergebnis LL-STeller-Wert"
+   },
+   {
+    "name": "STAT_LL_STELLER_EINGRIFF_EINH",
+    "type": "string",
+    "comment": "Einheit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_LMM_MASSE_EINGRIFF",
+  "comment": "LMM-Masse-Wert auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_LMM_MASSE_EINGRIFF_WERT",
+    "type": "real",
+    "comment": "Ergebnis LMM-Masse-Wert"
+   },
+   {
+    "name": "STAT_LMM_MASSE_EINGRIFF_EINH",
+    "type": "string",
+    "comment": "Einheit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_LUFTDRUCK_EINGRIFF",
+  "comment": "Luftdruck auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_LUFTDRUCK_EINGRIFF_WERT",
+    "type": "real",
+    "comment": "Ergebnis Luftdruck"
+   },
+   {
+    "name": "STAT_LUFTDRUCK_EINGRIFF_EINH",
+    "type": "string",
+    "comment": "Einheit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_FUSSHEBELFEHLBETAETIGUNG",
+  "comment": "Fusshebelfehlbedienung auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_FUSSHEBELFEHLBETAETIGUNG_WERT",
+    "type": "int",
+    "comment": "Ergebnis Fusshebelfehlbedienung"
+   },
+   {
+    "name": "STAT_FUSSHEBELFEHLBETAETIGUNG_KM_MAX_WERT",
+    "type": "long",
+    "comment": "KM_MAX"
+   },
+   {
+    "name": "STAT_FUSSHEBELFEHLBETAETIGUNG_KM_MAX_EINH",
+    "type": "string",
+    "comment": "Einheit"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_MAX_UEBERDREHZAHL",
+  "comment": "Ueberdrehzahl auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_MAX_UEBERDREHZAHL_WERT",
+    "type": "real",
+    "comment": "Ergebnis Ueberdrehzahldrehzahl"
+   },
+   {
+    "name": "STAT_MAX_UEBERDREHZAHL_EINH",
+    "type": "string",
+    "comment": "Einheit Ueberdrehzahl"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_BETRIEB_UEBERDREHZAHL",
+  "comment": "Ueberdrehzahl auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_BETRIEB_UEBERDREHZAHL_WERT",
+    "type": "real",
+    "comment": "Ergebnis Ueberdrehzahldrehzahl"
+   },
+   {
+    "name": "STAT_BETRIEB_UEBERDREHZAHL_EINH",
+    "type": "string",
+    "comment": "Einheit Ueberdrehzahl"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "STATUS_ZAEHLER_UEBERDREHZAHL",
+  "comment": "Ereignisszaehler Ueberdrehzahl auslesen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   },
+   {
+    "name": "STAT_ZAEHLER_UEBERDREHZAHL_WERT",
+    "type": "real",
+    "comment": "Ereignisszaehler Ueberdrehzahldrehzahl"
+   }
+  ],
+  "telegrams": [],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 9
+ },
+ {
+  "name": "MOMENTEN_EINGRIFF_LOESCHEN",
+  "comment": "Groessen Momenteneingriffe loeschen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [
+   "12 04 44"
+  ],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 15
+ },
+ {
+  "name": "FUSSHEBELFEHLBEDIENUNG_LOESCHEN",
+  "comment": "Eintraege Fusshebelfehlbedienung loeschen",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [
+   "12 05 44 02"
+  ],
+  "tables": [],
+  "calls": [],
+  "strings": [],
+  "lines": 15
+ },
+ {
+  "name": "DIAGNOSE_ENDE",
+  "comment": "Diagnose beenden",
+  "args": [],
+  "results": [
+   {
+    "name": "JOB_STATUS",
+    "type": "string",
+    "comment": ""
+   }
+  ],
+  "telegrams": [
+   "12 04 9F"
+  ],
+  "tables": [
+   "JobResult"
+  ],
+  "calls": [
+   "xsend"
+  ],
+  "strings": [
+   "JobResult",
+   "SB",
+   "STATUS_TEXT"
+  ],
+  "lines": 71
+ }
+]
