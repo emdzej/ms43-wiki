@@ -18,6 +18,7 @@ export default defineConfig({
       { text: 'Coverage', link: '/research/coverage' },
       { text: 'nfsx', link: '/tools/nfsx' },
       { text: 'nfsx app ↗', link: 'https://nfsx.bimmerz.app' },
+      { text: 'Emulator ↗', link: 'https://ms43-emu.bimmerz.app' },
     ],
     sidebar: [
       { text: 'ECU', items: [

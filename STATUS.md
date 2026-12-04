@@ -3,7 +3,7 @@
 _Last updated: 2026-11-29._
 
 Wiki for the Siemens **MS43** DME (BMW M54, C167-family, little-endian, 512 KB).
-Site: **https://ms43-wiki.emdzej.pl** (GitHub Pages, repo `emdzej/ms43-wiki`).
+Site: **https://ms43-wiki.bimmerz.app** (GitHub Pages, repo `emdzej/ms43-wiki`).
 Related: **nfsx** (MS43 DS2 read/write), **c166dis** (`../c166dis`, the C166 disassembler;
 own repo, **not yet published**: the owner will publish it separately).
 

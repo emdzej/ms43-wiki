@@ -1,6 +1,6 @@
 # ms43-wiki
 
-Source for **https://ms43-wiki.emdzej.pl**: memory map, checksums, map catalogue,
+Source for **https://ms43-wiki.bimmerz.app**: memory map, checksums, map catalogue,
 code-vs-XDF coverage, DS2, fault codes, pinout and flashing for the Siemens MS43 DME
 (BMW M54).
 
